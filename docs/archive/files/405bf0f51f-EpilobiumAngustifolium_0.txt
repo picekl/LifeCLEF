@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenusSpecies>
+	<ClassId>Epilobium angustifolium</ClassId>
+	<VernacularNames>
+		<Catalan>Cameneri</Catalan>
+		<Dutch>Knikkend Wilgeroosje</Dutch>
+		<English>Fireweed, Great Willowherb, Rosebay Willowherb</English>
+		<French>Épilobe à feuilles étroites, Épilobe en épi, Laurier de saint Antoine, Antoinette, Fausse Lysimaque, Osier de saint Antoine, Osier fleuri, Plante à feu</French>
+		<German>Schmalblättriges Weidenröschen, Staudenfeuerkraut, Wald-Weidenröschen, Waldweidenröschen</German>
+		<Greek>Επιλόβιον στενόφυλλον, Επιλόβιο το στενόφυλλο</Greek>
+		<Italian>Erba di Sant'Antonio, Garofanino maggiore</Italian>
+	</VernacularNames>
+	<GeographicalDistribution>
+		<GeographicalDistributionFile>EpilobiumAngustifoliumGeographicalDistribution.png</GeographicalDistributionFile>
+		<DepartmentIDList>02,03,04,05,06,07,08,09,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,34,35,36,37,38,39,41,42,43,44,45,46,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,83,84,85,86,87,88,89,90,91,92,93,94,95</DepartmentIDList>
+	</GeographicalDistribution>
+	<MorphologicalDescription></MorphologicalDescription>
+	<Taxon>
+		<Regnum>Plantae</Regnum>
+		<Class>Equisetopsida C. Agardh</Class>
+		<Subclass>Magnoliidae NovÃ¡k ex Takht.</Subclass>
+		<Superorder>Rosanae Takht.</Superorder>
+		<Order>Myrtales Juss. ex Bercht. &amp; J. Presl</Order>
+		<Family>Onagraceae Juss.</Family>
+		<Genus>Epilobium L.</Genus>
+		<Species>Epilobium angustifolium L.</Species>
+	</Taxon>
+</GenusSpecies>

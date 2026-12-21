@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FungiCLEF 2025 · LifeCLEF</title>
+<meta name="description" content="Rank fungal species from observations that combine photographs, location, weather and satellite imagery. The focus was on rare species represented by very few training examples.">
+<link rel="icon" href="../../assets/mark.svg"><link rel="stylesheet" href="../../style.css">
+<script defer src="../../site.js"></script></head>
+<body class="inner">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/mark.svg" width="38" height="38" alt="">LifeCLEF</a>
+<nav id="nav" aria-label="Main"><a href="../../index.html#challenges">Challenges</a><a href="../../index.html#schedule">Schedule</a><a href="../../index.html#archive">Archive</a><a href="../../index.html#about">About</a></nav>
+<a class="conference" href="https://clef2027.clef-initiative.eu/">CLEF 2027 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<button id="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 7h20M2 17h20"/></svg></button>
+</div></header>
+<main id="main" tabindex="-1">
+<div class="past-head">
+<div class="wrap">
+<div class="trail" role="navigation" aria-label="Breadcrumb"><a href="../../index.html#archive">← Past editions</a>
+<span aria-hidden="true">/</span><a href="index.html">LifeCLEF 2025</a>
+</div>
+<h1>FungiCLEF <span>2025</span></h1>
+<p>Rank fungal species from observations that combine photographs, location, weather and satellite imagery. The focus was on rare species represented by very few training examples.</p>
+<div class="siblings" role="navigation" aria-label="LifeCLEF 2025 challenges"><a href="index.html"  >Overview</a><a href="animalclef.html"  >AnimalCLEF</a><a href="birdclef.html"  >BirdCLEF+</a><a href="fungiclef.html" class="selected" aria-current="page">FungiCLEF</a><a href="geolifeclef.html"  >GeoLifeCLEF</a><a href="plantclef.html"  >PlantCLEF</a></div>
+</div></div>
+<div class="wrap reading">
+<div class="index-box" role="navigation" aria-labelledby="contents">
+<h2 id="contents">On this page</h2>
+<a href="#facts">Challenge summary</a>
+<a href="#resources">Key resources</a>
+<a href="#papers-section">Publications</a>
+<a href="#record">Original description</a>
+<a href="#section-1">Schedule</a><a href="#section-2">Motivation</a><a href="#section-3">Task Description</a><a href="#section-4">Participation requirements</a><a href="#section-5">Publication Track</a><a href="#section-6">Data</a><a href="#section-7">Evaluation process</a><a href="#section-8">Organizers</a><a href="#section-9">Machine Learning</a><a href="#section-10">Mycology</a><a href="#section-11">Credits</a><a href="#section-12">Acknowledgement</a>
+
+<a class="origin" href="https://www.imageclef.org/FungiCLEF2025">View on ImageCLEF <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+</div>
+<article aria-label="FungiCLEF 2025">
+
+<dl id="facts" aria-label="Challenge summary"><div><dt>Dataset</dt><dd>Mycologists labeled observations submitted to the Atlas of Danish Fungi through 2023. FungiTastic pairs images with habitat, substrate and environmental data.</dd></div><div><dt>Evaluation</dt><dd>Recall@5, the proportion of observations with the correct species among the five highest-ranked predictions.</dd></div><div><dt>Results</dt><dd>Jack Etheredge led with 78.9% top-five accuracy on the private test set, ahead of hard_work at 78.1%.</dd></div></dl>
+<h2 id="resources">Key resources</h2><div class="resource-links"><a href="https://ceur-ws.org/Vol-4038/paper_233.pdf">Results and task overview (PDF) <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://www.kaggle.com/competitions/fungi-clef-2025/">Kaggle competition <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://arxiv.org/pdf/2408.13632">FungiTastic dataset paper <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+<h2 id="papers-section">Publications</h2>
+  <ul class="related" role="list"><li class="paper"><small>2025 · FungiCLEF</small>
+  <a href="https://ceur-ws.org/Vol-4038/paper_233.pdf">Overview of FungiCLEF 2025: Few-Shot Classification With Rare Fungi Species <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Klara Janouskova, Jiří Matas, Lukáš Picek</p></li><li class="paper"><small>2025 · FungiCLEF</small>
+  <a href="https://ceur-ws.org/Vol-4038/paper_236.pdf">I2C-UHU-PEGASUS at FungiCLEF 2025: Multimodal Pipeline for Rare Fungal Species Classification Using Fine-Tuned VLMs and Ecological Context <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Fernando Carrillo García, Victoria Pachón Álvarez, Jacinto Mata Vázquez, Manuel Guerrero García</p></li><li class="paper"><small>2025 · FungiCLEF</small>
+  <a href="https://ceur-ws.org/Vol-4038/paper_239.pdf">Few-Shot Fungi Classification with Prototypical Networks Using Multiple Pretrained Embedding Models <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Jack N. Etheredge</p></li><li class="paper"><small>2025 · FungiCLEF</small>
+  <a href="https://ceur-ws.org/Vol-4038/paper_247.pdf">Few-Shot Classification of Fungi Species Using Contrastive Representation Learning and Multimodal Fusion <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Lianping Lu, Heng Yang, Shuo Li, Fang Liu, Puhua Chen, Wenping Ma</p></li><li class="paper"><small>2025 · FungiCLEF</small>
+  <a href="https://ceur-ws.org/Vol-4038/paper_257.pdf">Transfer Learning and Mixup for Fine-Grained Few-Shot Fungi Classification <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Jason Kahei Tam, Murilo Gustineli, Anthony Miyaguchi</p></li><li class="paper"><small>2025 · FungiCLEF</small>
+  <a href="https://ceur-ws.org/Vol-4038/paper_262.pdf">Improving Fungi Prototype Representations for Few-Shot Classification <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Abdarahmane Traore, Éric Hervet, Andy Couturier</p></li><li class="paper"><small>2025 · FungiCLEF</small>
+  <a href="https://ceur-ws.org/Vol-4038/paper_263.pdf">Mushroom for Improvement: Prototypical Few-Shot Learning with Multimodal Fungal Features <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Tuan-Anh Yang, Minh-Quang Nguyen</p></li></ul>
+  <a class="all-papers" href="../../publications.html#year-2025">All 2025 papers <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
+<h2 id="record">Original description</h2>
+<p class="notice">Archived from 2025. Dates, registration instructions and external links reflect that edition.</p>
+<div class="legacy"><p></p><img alt="SnakeCLEF" loading="lazy" src="../files/ea68b75f5e-banner-fungi-clef-2025.png"/>
+<h3 id="section-1">Schedule</h3>
+<ul>
+<li><strong>December 2024</strong>: Registration opens for all LifeCLEF challenges <a href="https://clef2025-labs-registration.dei.unipd.it/registrationForm.php">Registration is free of charge</a></li>
+<li><strong>7 March 2025</strong>: Competition Start </li>
+<li><strong>19 May 2025</strong>: Competition Deadline</li>
+<li><strong>7 June 2025</strong>: Deadline for submission of working note papers by participants [CEUR-WS proceedings]</li>
+<li><strong>23 June 2025</strong>: Notification of acceptance of working note papers [CEUR-WS proceedings]</li>
+<li><strong>30 June 2025</strong>: Camera-ready deadline for working note papers.</li>
+<li><strong>9-12 Sept 2025</strong>: CLEF 2025 Madrid - Spain</li>
+</ul>
+<p><i>All deadlines are at 11:59 PM CET on a corresponding day unless otherwise noted. The competition organizers reserve the right to update the contest timeline if they deem it necessary.</i></p>
+<h3 id="section-2">Motivation</h3>
+<p>Automatic recognition of fungi species aids mycologists, citizen scientists, and nature enthusiasts in identifying species in the wild while supporting the collection of valuable biodiversity data. To be effective on a large scale, such as in popular citizen science projects, it needs to efficiently predict species with limited resources and handle many classes, some of which have just a few recorded observations. Additionally, rare species are often excluded from training, making it difficult for AI-powered tools to recognize them. Based on our measurements, we recognized that about 20\% of all verified observations (20,000) involve rare or under-recorded species, highlighting the need to accurately identify these species.</p>
+<h3 id="section-3">Task Description</h3>
+<p>The FungiCLEF Challenge focuses on few-shot recognition of fungi species using real-world observational data. Each observation includes multiple photographs of the same specimen, along with metadata (e.g., location, timestamp, substrate, habitat, toxicity), satellite imagery, and meteorological variables.</p>
+<p>The goal of the challenge is to develop a classification model capable of returning a ranked list of predicted species for each observation. A key challenge lies in handling a large number of species consisting of rare and under-recorded taxa with very few training examples.</p>
+<p><b>Input</b>: A list of fungi observations.<br/>
+<b>Output</b>: A list of Top-k predicted fungi species from a predefined set of classes.</p>
+<h3 id="section-4">Participation requirements</h3>
+<ul>
+<li> 1. Subscribe to CLEF (AnimalCLEF task) by filling this <a href="https://clef2025-labs-registration.dei.unipd.it/registrationForm.php"> form</a> </li>
+<li> 2. Submit your solution before the competition deadline. <a href="https://www.kaggle.com/competitions/fungi-clef-2025/"><b>More info on a Kaggle competition platform.</b></a><br/>
+</li>
+</ul>
+<h3 id="section-5"> Publication Track</h3>
+<p>All registered participants are encouraged to submit a working-note paper to peer-reviewed LifeCLEF proceedings (CEUR-WS) after the competition ends.<br/>
+This paper must provide sufficient information to reproduce the final submitted runs.</p>
+<p><b>Only participants who submitted a working-note paper will be part of the officially published ranking used for scientific communication.</b></p>
+<p>The results of the campaign appear in the working notes proceedings published by CEUR Workshop Proceedings (<a href="https://www.CEUR-WS.org">CEUR-WS.org</a>).<br/>
+Selected contributions among the participants will be invited for publication in the Springer Lecture Notes in Computer Science (LNCS) the following year.</p>
+<h3 id="section-6">Data</h3>
+<p>The training and validation dataset is built from fungi observations (i.e., multiple photographs of the same specimen and additional observation metadata) submitted to the Atlas of Danish Fungi before the end of 2023, which were labeled by mycologists. Beyond photographs, the dataset includes a wealth of supplementary data, such as satellite imagery, meteorological records, and structured metadata (e.g., timestamps, GPS coordinates, substrate details, habitat information, and toxicity status). The vast majority of observations have been annotated with most of these attributes.</p>
+<p><a href="https://arxiv.org/pdf/2408.13632"><strong>FungiTastic Dataset Paper</strong></a> describing used data.</p>
+<p><a href="https://www.kaggle.com/c/fungi-clef-2025/"><b>More info on a Kaggle competition platform.</b></a></p>
+<h3 id="section-7">Evaluation process</h3>
+<p>The evaluation metrics for this competition is the standard Recall@k, which is defined as the proportion of instances where the true label is within the top <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>k</mi></mrow></math> predicted labels:</p>
+<p>
+<span class="formula" tabindex="0"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mtext>Top-k Accuracy</mtext><mo>=</mo><mfrac><mrow><msubsup><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>N</mi></msubsup><mrow><mn mathvariant="double-struck">1</mn></mrow><mo stretchy="false">(</mo><msub><mi>y</mi><mi>i</mi></msub><mo>∈</mo><msubsup><mover><mrow><mi>Y</mi></mrow><mo stretchy="false">^</mo></mover><mi>i</mi><mi>k</mi></msubsup><mo stretchy="false">)</mo></mrow><mrow><mi>N</mi></mrow></mfrac><mo>,</mo></mrow></math></span>
+</p>
+<p>where <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>N</mi></mrow></math> is the total number of samples, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>y</mi><mi>i</mi></msub></mrow></math> is the true label for the <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>i</mi></mrow></math>-th sample, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msubsup><mover><mrow><mi>Y</mi></mrow><mo stretchy="false">^</mo></mover><mi>i</mi><mi>k</mi></msubsup></mrow></math> is the set of top <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>k</mi></mrow></math> predicted labels for the <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>i</mi></mrow></math>-th sample, and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mrow><mn mathvariant="double-struck">1</mn></mrow><mo stretchy="false">(</mo><mi>·</mi><mo stretchy="false">)</mo></mrow></math> is the indicator function.</p>
+<p>We set <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>k</mi><mo>=</mo><mn>5</mn></mrow></math> for the main evaluation metric.</p>
+<h3 id="section-8"> Organizers </h3>
+<ul>
+<li><h4 id="section-9">Machine Learning</h4></li>
+<li><a href="https://www.sites.google.com/view/picekl">Lukas Picek</a>, INRIA--Montpellier, France &amp; Dept. of Cybernetics, FAV, University of West Bohemia, Czechia, <a href="mailto:lukaspicek@gmail.com">lukaspicek@gmail.com</a></li>
+<li><a href="https://klarajanouskova.github.io">Klára Janoušková</a>, The Center for Machine Perception Dept. of Cybernetics, FEE, Czech Technical University, Czechia, <a href="mailto:klara.janou@gmail.com">klara.janou@gmail.com</a> </li>
+<li><a href="https://cmp.felk.cvut.cz/~matas/">Jiri Matas</a>, The Center for Machine Perception Dept. of Cybernetics, FEE, Czech Technical University, Czechia, <a href="mailto:matas@cmp.felk.cvut.cz">matas@cmp.felk.cvut.cz</a></li>
+<li><h4 id="section-10">Mycology</h4></li>
+<li><a href="https://globe.ku.dk/staff-list/?pure=en%2Fpersons%2F14882"> Jacob Heilmann-Clausen</a>, Center for Macroecology, Evolution and Climate; University of Copenhagen, Denmark, <a href="mailto:jheilmann-clausen@sund.ku.dk">jheilmann-clausen@sund.ku.dk</a></li>
+</ul>
+<h3 id="section-11">Credits</h3>
+<p></p><a href="https://www.fav.zcu.cz/en/index.html">ZCU-FAV</a>      <a href="https://www.fel.cvut.cz"> <img alt="CTU in Prague" loading="lazy" src="../files/82f91b1ac3-electrical_engeneering.png"/></a>      <a href="https://www.ku.dk/"> <img alt="University of Copenhagen" loading="lazy" src="../files/17210a1fa2-ku_logo_uk_hh.png"/></a>      <a href="https://www.piva-ai.com"> <img alt="PiVa AI" loading="lazy" src="../files/fe31028456-piva_logo.png"/>     </a><a href="https://www.inria.fr/en/"> <img alt="Inria" loading="lazy" src="../files/b380563d44-INRIA_LOGO.jpg"/> </a>
+<h3 id="section-12"> Acknowledgement </h3>
+<p><img alt="TAČR" loading="lazy" src="../files/17e663aa23-Prost-ed-pro-ivot-Programme_red.png"/><img alt="MAMBO" loading="lazy" src="../files/0b5bfaff99-MAMBO_logo.png"/></p></div>
+
+</article>
+</div>
+<div class="wrap adjacent" role="navigation" aria-label="Adjacent editions">
+<a href="../2024/index.html">← LifeCLEF 2024</a>
+<a href="../2026/index.html">LifeCLEF 2026 →</a>
+</div></main>
+<footer><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/mark.svg" width="38" height="38" alt="">LifeCLEF</a> <a href="../../publications.html">Publications</a> <a href="https://www.imageclef.org/LifeCLEF2027">Original LifeCLEF site <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="#main">Back to top ↑</a></div></footer>
+</body></html>

@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FathomNetCLEF 2026 · LifeCLEF</title>
+<meta name="description" content="Teams located marine organisms in underwater images using training examples in which some organisms had no bounding box.">
+<link rel="icon" href="../../assets/mark.svg"><link rel="stylesheet" href="../../style.css">
+<script defer src="../../site.js"></script></head>
+<body class="inner">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/mark.svg" width="38" height="38" alt="">LifeCLEF</a>
+<nav id="nav" aria-label="Main"><a href="../../index.html#challenges">Challenges</a><a href="../../index.html#schedule">Schedule</a><a href="../../index.html#archive">Archive</a><a href="../../index.html#about">About</a></nav>
+<a class="conference" href="https://clef2027.clef-initiative.eu/">CLEF 2027 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<button id="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 7h20M2 17h20"/></svg></button>
+</div></header>
+<main id="main" tabindex="-1">
+<div class="past-head">
+<div class="wrap">
+<div class="trail" role="navigation" aria-label="Breadcrumb"><a href="../../index.html#archive">← Past editions</a>
+<span aria-hidden="true">/</span><a href="index.html">LifeCLEF 2026</a>
+</div>
+<h1>FathomNetCLEF <span>2026</span></h1>
+<p>Teams located marine organisms in underwater images using training examples in which some organisms had no bounding box.</p>
+<div class="siblings" role="navigation" aria-label="LifeCLEF 2026 challenges"><a href="index.html"  >Overview</a><a href="animalclef.html"  >AnimalCLEF</a><a href="birdclef.html"  >BirdCLEF+</a><a href="fathomnetclef.html" class="selected" aria-current="page">FathomNetCLEF</a><a href="pestclef.html"  >PestCLEF</a><a href="plantclef.html"  >PlantCLEF</a></div>
+</div></div>
+<div class="wrap reading">
+<div class="index-box" role="navigation" aria-labelledby="contents">
+<h2 id="contents">On this page</h2>
+<a href="#facts">Challenge summary</a>
+<a href="#resources">Key resources</a>
+<a href="#papers-section">Publications</a>
+<a href="#record">Original description</a>
+<a href="#section-1">FathomNetCLEF2026 @ LifeCLEF &amp; CVPR-FGVC Positive-Unlabeled Object Detection in Marine Images</a><a href="#section-2">Schedule</a><a href="#section-3">Overview</a><a href="#section-4">Description</a><a href="#section-5">Evaluation</a><a href="#section-6">Submission Format</a><a href="#section-7">Competition Information</a><a href="#section-8">LifeCLEF 2026 at CLEF 2026</a><a href="#section-9">Participation requirements</a><a href="#section-10">Acknowledgments</a><a href="#section-11">Citation</a><a href="#section-12">Data</a><a href="#section-13">Data Format</a><a href="#section-14">Files</a><a href="#section-15">Terms of Use</a>
+<a href="#uploads">Attachments (2)</a>
+<a class="origin" href="https://www.imageclef.org/FathomNetCLEF2026">View on ImageCLEF <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+</div>
+<article aria-label="FathomNetCLEF 2026">
+
+<dl id="facts" aria-label="Challenge summary"><div><dt>Dataset</dt><dd>FathomNet supplied 6,463 partially labeled training images and 1,425 fully annotated test images across 32 categories.</dd></div><div><dt>Evaluation</dt><dd>Mean average precision (mAP) on the fully annotated evaluation set.</dd></div><div><dt>Results</dt><dd>HSU Lab won with a private score of 0.3042 mAP. The same submission scored 0.321 on the public leaderboard.</dd></div></dl>
+<h2 id="resources">Key resources</h2><div class="resource-links"><a href="https://ceur-ws.org/Vol-4283/paper318.pdf">Results and task overview (PDF) <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://www.kaggle.com/competitions/fathomnet-2026">Kaggle competition <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://www.kaggle.com/code/lauravchrobak/map50-95">Evaluation code <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+<h2 id="papers-section">Publications</h2>
+  <ul class="related" role="list"><li class="paper"><small>2026 · FathomNetCLEF</small>
+  <a href="https://ceur-ws.org/Vol-4283/paper318.pdf">Overview of FathomNetCLEF 2026: Positive-Unlabeled Object Detection in Marine Images <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Laura Chrobak, Kevin Barnard, Kakani Katija</p></li><li class="paper"><small>2026 · FathomNetCLEF</small>
+  <a href="https://ceur-ws.org/Vol-4283/paper325.pdf">Decoupled Pipeline with Proposal Reranking and Score Fusion for Positive-Unlabeled Marine Species Detection <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Robert James Brock, Sebastian Maximilian Krupa, Jason Kahei Tam</p></li><li class="paper"><small>2026 · FathomNetCLEF</small>
+  <a href="https://ceur-ws.org/Vol-4283/paper326.pdf">Frozen-Detector Cluster-Level Late Fusion for Positive-Unlabeled Marine Object Detection <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Bo-An Chen, Pin-Hao Shen, Yi-Yu Hsu</p></li><li class="paper"><small>2026 · FathomNetCLEF</small>
+  <a href="https://ceur-ws.org/Vol-4283/paper342.pdf">Marine-Domain Semantic Transfer for Object Detection under Incomplete Annotations <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Grzegorz Harańczyk</p></li><li class="paper"><small>2026 · FathomNetCLEF</small>
+  <a href="https://ceur-ws.org/Vol-4283/paper344.pdf">Frozen Taxonomy Projection and Conservative LTR method for FathomNetCLEF 2026 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Qingbiao Hu, Zhongyuan Han</p></li><li class="paper"><small>2026 · FathomNetCLEF</small>
+  <a href="https://ceur-ws.org/Vol-4283/paper355.pdf">Positive-Unlabeled Marine Object Detection with Class Mapping and CatBoost Reranking <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Junwei Peng, Xingrun Wang, Zhongyuan Han</p></li><li class="paper"><small>2026 · FathomNetCLEF</small>
+  <a href="https://ceur-ws.org/Vol-4283/paper373.pdf">FAU CAAI at FathomNetCLEF 2026: Multi-Architecture Ensembling with Distribution-Aware Test-Time Augmentation <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Dan Zimmerman, Shruti Shukla, George Sklivanitis</p></li></ul>
+  <a class="all-papers" href="../../publications.html#year-2026">All 2026 papers <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
+<h2 id="record">Original description</h2>
+<p class="notice">Archived from 2026. Dates, registration instructions and external links reflect that edition.</p>
+<div class="legacy"><p><br/>
+<br/>
+</p><br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<img alt="fathomnetclef" loading="lazy" src="../files/6cba8b8843-Group-559.png"/>
+<h3 id="section-1">FathomNetCLEF2026 @ LifeCLEF &amp; CVPR-FGVC Positive-Unlabeled Object Detection in Marine Images</h3>
+<h3 id="section-2">Schedule</h3>
+<ul>
+<li><strong>17 November 2025</strong>: Registration opens for all LifeCLEF challenges <a href="https://clef-labs-registration.dipintra.it/registrationForm.php">(registration is free of charge)</a></li>
+<li><strong>7 February 2026</strong>: Competition Start </li>
+<li><strong>23 April 2026</strong>: Registration closes for all LifeCLEF challenges</li>
+<li><strong>7 May 2026</strong>: Competition Deadline</li>
+<li><strong>28 May 2026</strong>: Deadline for submission of working note papers by participants [CEUR-WS proceedings]</li>
+<li><strong>30 June 2026</strong>: Notification of acceptance of working note papers [CEUR-WS proceedings]</li>
+<li><strong>6 July 2026</strong>: Camera-ready deadline for working note papers.</li>
+<li><strong>21-24 Sept 2026</strong>: CLEF 2026 Jena - Germany</li>
+</ul>
+<p><i>All deadlines are at 11:59 PM CET on a corresponding day unless otherwise noted. The competition organizers reserve the right to update the contest timeline if they deem it necessary.</i></p>
+<h3 id="section-3">Overview</h3>
+<p>Underwater imaging opens a unique window into the deep sea. It is one of the few ways scientists can directly observe marine animals and habitats, creating visual records that are essential for understanding our changing ocean. But humans generate more ocean data than we can handle, and computer vision is vital to process the thousands of hours of video collected by researchers around the world. Compared to terrestrial datasets, marine imagery presents many unique challenges for computer vision, including high taxonomic diversity, visually similar morphologies, and environments that range from benthic habitats to the open midwater.</p>
+<p>One of the biggest challenges? Incomplete labels. Marine biologists are experts in specific animals so they only label what they know in each image. Consequently, annotators may carefully focus on jellyfish in a given image, while ignoring the dozen other creatures swimming by. Just because something isn't labeled doesn't mean it isn't there, and that's a serious problem for anyone trying to teach a computer to recognize all ocean life.</p>
+<p>See our kaggle competition page <a href="https://www.kaggle.com/competitions/fathomnet-2026">here</a>.</p>
+<h3 id="section-4">Description</h3>
+<p>The FathomNet 2026 challenge addresses this real-world constraint by focusing on positive-unlabeled learning for object detection. Developing robust methods in this setting will reduce reliance on expert annotations, accelerate dataset curation, and broaden the usability of large-scale archives like the <a href="https://database.fathomnet.org/fathomnet/#/">FathomNet Database</a>. Ultimately, improving detection under positive-unlabeled regimes will support scalable biodiversity monitoring, enhance conservation strategies, and enable marine researchers to extract ecological insights from decades of imagery.</p>
+<h3 id="section-5">Evaluation</h3>
+<p>Participants are tasked with developing object detection systems that can operate effectively in a positive-unlabeled learning regime, identifying both the presence and location of marine organisms across diverse habitats. The evaluation metric is the mean Average Precision (mAP), applied to the fully labeled evaluation set. For more information on mAP see <a href="https://learnopencv.com/mean-average-precision-map-object-detection-model-evaluation-metric/">here</a>. The evaluation notebook can be found <a href="https://www.kaggle.com/code/lauravchrobak/map50-95">here</a>. To succeed, participants are expected to explore approaches that leverage unlabeled positives, including positive-unlabeled learning, semi-supervised, and self-supervised techniques. The challenge not only serves to benchmark approaches in positive-unlabeled detection but also aims to produce practical methods that can generalize to large-scale, heterogeneous marine datasets, directly supporting ongoing conservation and ecological research.</p>
+<h3 id="section-6">Submission Format</h3>
+<p>Submission format should resemble the following:</p>
+<div class="scroll-table" tabindex="0"><table>
+<tr>
+<th>annotation_id</th>
+<th>image_id</th>
+<th>category_id</th>
+<th>bbox_x</th>
+<th>bbox_y</th>
+<th>bbox_width</th>
+<th>bbox_height</th>
+<th>score</th>
+</tr>
+<tr>
+<td>1</td>
+<td>1</td>
+<td>28</td>
+<td>476.0</td>
+<td>790.0</td>
+<td>77.0</td>
+<td>149.0</td>
+<td>0.3</td>
+</tr>
+</table></div>
+<p>Submissions must be provided as a CSV file where each row corresponds to a single predicted object detection. The file must contain the following columns: annotation_id, image_id, category_id, bbox_x, bbox_y, bbox_width, bbox_height, score. The annotation_id is a unique (but otherwise arbitrary) identifier for each prediction and is used only as a row index. The image_id must exactly match the image_id of the corresponding image in the COCO-formatted test set. The category_id must match the category IDs used in both the training and test datasets. Bounding boxes are specified using the COCO object detection format: bbox_x and bbox_y give the pixel coordinates of the top-left corner of the box, while bbox_width and bbox_height specify the width and height of the box in pixels. The score column represents the model's confidence for the predicted detection. Scores must be floating-point values between 0 and 1 (inclusive). Predictions may be provided in any order.</p>
+<h3 id="section-7">Competition Information</h3>
+<p>This competition is held jointly as part of: The <a href="../2026/index.html">LifeCLEF 2026 Lab</a> of the CLEF 2026 conference, and of the <a href="https://sites.google.com/view/fgvc13/home">FGVC13 Workshop</a> organized in conjunction with the CVPR 2026 conference. Being part of scientific research, the participants are encouraged to participate in both events. In particular, only participants who submit a working note paper to LifeCLEF (see below) will be part of the officially published ranking used for scientific communication.</p>
+<p>This competition is part of the Fine-Grained Visual Categorization FGVC13 workshop at the Computer Vision and Pattern Recognition (CVPR) Conference 2026 in Denver, Colorado. The task results will be presented at the workshop, and the contribution of the winning team(s) will be highlighted. Attending the workshop is not required to participate in the competition. We highly encourage teams to share a public repository with their submission to aid the community in learning from one another's approach. There is no cash prize for this competition.</p>
+<p><strong>PLEASE NOTE:</strong> CVPR frequently sells out early, and we cannot guarantee CVPR registration after the competition's end. If you are interested in attending CVPR, please plan ahead. You can see a list of all FGVC13 competitions <a href="https://sites.google.com/view/fgvc13/competitions?authuser=0">here</a>.</p>
+<h3 id="section-8">LifeCLEF 2026 at CLEF 2026</h3>
+<p>LifeCLEF lab is part of the Conference and Labs of the Evaluation Forum (CLEF). CLEF consists of independent peer-reviewed workshops on a broad range of challenges in multilingual and multimodal information access evaluation and benchmarking activities in various labs designed to test different aspects of mono and cross-language Information retrieval systems. CLEF 2026 will take place in Jena, Germany, on September 21-24, 2026. You can find more details on the CLEF 2026 <a href="https://clef2026.clef-initiative.eu/">website</a>.</p>
+<p>Please feel free to open an issue on the competition git repo if you have a question, comment, or problem. We will also respond to threads opened on the competition discussion board here on Kaggle.</p>
+<h3 id="section-9">Participation requirements</h3>
+<ul>
+<li> 1. Subscribe to CLEF (FathomNetCLEF task) by filling this <a href="https://clef-labs-registration.dipintra.it/registrationForm.php"> form</a> </li>
+<li> 2. Go to the <a href="https://www.kaggle.com/competitions/fathomnet-2026">Kaggle competition page</a> and compete </li>
+</ul>
+<h3 id="section-10">Acknowledgments</h3>
+<p>The images and annotations for this competition have been generously provided by FathomNet, MBARI, the Schmidt Ocean Institute, Dawn Wright, NOAA, Ocean Networks Canada, Joost Daniels. Special acknowledgment is given to Marine Biologist Linda Kuhnz for her invaluable expertise in generating a substantial portion of the ground truth dataset.</p>
+<h3 id="section-11">Citation</h3>
+<p>Kevin Barnard and Laura Chrobak. FathomNetCLEF2026 @ LifeCLEF &amp; CVPR-FGVC. <a href="https://kaggle.com/competitions/fathomnet-2026">https://kaggle.com/competitions/fathomnet-2026</a>, Unpublished. Kaggle.</p>
+<h3 id="section-12">Data</h3>
+<p>The dataset is derived from the <a href="https://database.fathomnet.org/fathomnet/#/">FathomNet Database</a>, which contains more than 400k images and 1M expert-curated bounding boxes, as of Feb 2026, across thousands of marine taxonomic, geologic, and equipment classes. The dataset is formatted to adhere to the <a href="https://cocodataset.org/#format-data">COCO Object Detection</a> standard. For the challenge, participants will be provided with a training set of 6,463 images with both labeled and unlabeled positive instances. The test set, by contrast, is composed of 1,425 fully annotated images. To ensure broad accessibility, the entire dataset is less than 50 GB in size.</p>
+<p>The FathomNet Database contains a wide spectrum of class labels. To make this challenge more manageable, we have mapped the labels as they appear in the FathomNet Database to 32 consolidated groupings. These groupings were assembled by our expert team for the <a href="https://www.fathomverse.game/">FathomVerse</a> game and reflect a combination of morphological and taxonomic categories. A full list of these categories can be found below:</p>
+<ul>
+<li>amphipod</li>
+<li>anemone</li>
+<li>barnacle</li>
+<li>benthic worm</li>
+<li>bivalve</li>
+<li>black coral</li>
+<li>bony fish</li>
+<li>brittle star</li>
+<li>calycophoran siphonophore</li>
+<li>chiton</li>
+<li>crab</li>
+<li>feather star</li>
+<li>hydroid</li>
+<li>isopod</li>
+<li>jelly</li>
+<li>larvacean</li>
+<li>octopus</li>
+<li>physonect siphonophore</li>
+<li>pyrosome</li>
+<li>sea cucumber</li>
+<li>sea fan</li>
+<li>sea pen</li>
+<li>sea slug</li>
+<li>sea snail</li>
+<li>sea squirt</li>
+<li>sea star</li>
+<li>shrimp</li>
+<li>soft coral</li>
+<li>sponge</li>
+<li>squat lobster</li>
+<li>stony coral</li>
+<li>urchin</li>
+</ul>
+<h3 id="section-13">Data Format</h3>
+<p>The datasets are formatted to adhere to the COCO Object Detection standard. Every training image contains at least one annotation corresponding to 32 distinct categories. We are not able to provide images as a single downloadable archive due to FathomNet Database's Terms of Use. Images should be downloaded using the indicated coco_url field in each of the annotation files. Participants can either use the provided download.py Python script or write their own. The download script will save one folder containing the images. The image folder contains files with names specified by the file_name field in dataset.json (typically UUID.extension format like 000b8e39-7240-49fd-9f50-713edcb28544.png). The id field is used for COCO format references between images and annotations.</p>
+<h3 id="section-14">Files</h3>
+<ul>
+<li><strong>dataset_train.json</strong> - the training images, annotations, and categories in COCO formatted json</li>
+<li><strong>dataset_test.json</strong> - the evaluation images in COCO formatted json</li>
+<li><strong>sample_submission.csv</strong> - a sample submission file in the correct format</li>
+<li><strong>download.py</strong> - python script to download imagery from FathomNet</li>
+</ul>
+<h3 id="section-15">Terms of Use</h3>
+<p>By downloading and using this dataset you are agreeing to FathomNet's <a href="https://www.fathomnet.org/datause">data use</a> policy. In particular: The images are licensed under one of three Creative Commons licenses: CC0, CC-BY] and CC-BY-NC-ND.  The annotations are licensed under a Creative Commons license CC0, CC-BY or CC-BY-NC. For more details please see the FathomNet Database <a href="https://www.fathomnet.org/terms">Terms of Use</a>.</p>
+<p><br/>
+</p></div>
+<h2 id="uploads">Attachments</h2><div class="resource-links"><a href="../files/6cba8b8843-Group-559.png">fathomnet_banner <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/96a03f96b1-fathomnet-2026_0.zip">data <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></div>
+</article>
+</div>
+<div class="wrap adjacent" role="navigation" aria-label="Adjacent editions">
+<a href="../2025/index.html">← LifeCLEF 2025</a>
+<a href="../../index.html">LifeCLEF 2027 →</a>
+</div></main>
+<footer><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/mark.svg" width="38" height="38" alt="">LifeCLEF</a> <a href="../../publications.html">Publications</a> <a href="https://www.imageclef.org/LifeCLEF2027">Original LifeCLEF site <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="#main">Back to top ↑</a></div></footer>
+</body></html>

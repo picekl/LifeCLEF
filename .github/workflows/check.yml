@@ -1,0 +1,38 @@
+name: Check website
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate static site
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Rebuild and validate
+        run: |
+          test -f docs/.nojekyll
+          node --check docs/site.js
+          node build.mjs
+          node check.mjs
+      - name: Check that the generated site was committed
+        run: |
+          if [ -n "$(git status --porcelain --untracked-files=all -- docs/)" ]; then
+            echo "::error::Run node build.mjs and commit the updated docs/ files."
+            git status --short --untracked-files=all -- docs/
+            exit 1
+          fi

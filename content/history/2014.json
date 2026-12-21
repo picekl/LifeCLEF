@@ -1,0 +1,77 @@
+{
+  "year": 2014,
+  "source": "https://www.imageclef.org/LifeCLEF2014",
+  "summary": "LifeCLEF expanded the ImageCLEF plant identification benchmark to include bird calls and underwater fish videos. The lab presented its results at CLEF in Sheffield.",
+  "tasks": [
+    {
+      "name": "PlantCLEF",
+      "source": "https://www.imageclef.org/2014/lifeclef/plant",
+      "summary": "Rank candidate species from one to five views of the same plant. Photographs of different organs could provide clues that a single leaf or flower could not.",
+      "dataset": "Pl@ntView covered 500 species of herbs, trees and ferns. The split included 47,815 training images and 8,163 test observations illustrated by 13,146 images.",
+      "metric": "Average the reciprocal rank of the correct species for each contributor, then average across contributors.",
+      "results": "IBM AU Run 4 scored 0.471 on the main task. Ten groups submitted 27 observation runs.",
+      "resources": [
+        {
+          "label": "Task overview paper",
+          "url": "http://ceur-ws.org/Vol-1180/CLEF2014wn-Life-JolyEt2014a.pdf"
+        },
+        {
+          "label": "Training images",
+          "url": "https://lab.plantnet.org/LifeCLEF/PlantCLEF2014/TrainPackages/PlantCLEF2014trainAllInOne.tar"
+        },
+        {
+          "label": "Test images",
+          "url": "https://lab.plantnet.org/LifeCLEF/PlantCLEF2014/TestPackages/PlantCLEF2014test.tar"
+        },
+        {
+          "label": "Final package",
+          "url": "https://lab.plantnet.org/LifeCLEF/PlantCLEF2014/TestPackages/PlantCLEF2014LastPackage.tar.gz"
+        },
+        {
+          "label": "Observation scores",
+          "url": "http://www.imageclef.org/system/files/PlantCLEF2014ResultsOnObservations_0.png"
+        }
+      ]
+    },
+    {
+      "name": "BirdCLEF",
+      "source": "https://www.imageclef.org/2014/lifeclef/bird",
+      "summary": "Identify birds in South American field recordings, including calls from species audible in the background.",
+      "dataset": "Xeno-canto supplied 9,688 training and 4,339 test recordings covering 501 species, with a focus on Brazil.",
+      "metric": "Mean average precision (mAP) across recordings, reported with and without background species.",
+      "results": "MNB TSA Run 3 achieved 0.453 mAP with background species and 0.511 without. Ten groups submitted 29 runs.",
+      "resources": [
+        {
+          "label": "Official scores",
+          "url": "http://www.imageclef.org/system/files/BirdCLEF2014OfficialScores2.png"
+        },
+        {
+          "label": "Xeno-canto archive",
+          "url": "http://www.xeno-canto.org/"
+        }
+      ]
+    },
+    {
+      "name": "FishCLEF",
+      "source": "https://www.imageclef.org/2014/lifeclef/fish",
+      "summary": "Detect moving objects and locate fish on coral reefs in Taiwan. Two further tasks tested species recognition in video frames and cropped photographs.",
+      "dataset": "Fish4Knowledge reef videos covered ten target species. The recognition training set included 19,868 labeled fish images.",
+      "metric": "Pixel precision, recall and F-measure for motion, overlap-based recall for detection, and per-species precision or recall for recognition.",
+      "results": "I3S improved precision over the baseline for detection and recognition, with lower mean recall. DYNI83 beat the baseline on cropped fish images.",
+      "resources": [
+        {
+          "label": "Fish4Knowledge",
+          "url": "http://www.fish4knowledge.eu"
+        },
+        {
+          "label": "Detection and recognition recall",
+          "url": "http://www.imageclef.org/system/files/re_sub3.png"
+        },
+        {
+          "label": "Single-fish image recall",
+          "url": "http://www.imageclef.org/system/files/re_sub4.png"
+        }
+      ]
+    }
+  ]
+}

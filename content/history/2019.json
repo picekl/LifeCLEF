@@ -1,0 +1,73 @@
+{
+  "year": 2019,
+  "source": "https://www.imageclef.org/LifeCLEF2019",
+  "summary": "The Lugano edition focused on tropical plant identification, bird detection in American soundscapes and plant distributions in France. The challenges tested how models handled sparse photographs, overlapping calls and uncertain species labels.",
+  "tasks": [
+    {
+      "name": "GeoLifeCLEF",
+      "source": "https://www.imageclef.org/GeoLifeCLEF2019",
+      "summary": "Teams used environmental maps and species observations to predict which plants would occur at a site. Independent records from French botanical conservatories provided the test cases.",
+      "dataset": "The test set covered 844 plant species. Training resources included over 2.3 million Pl@ntNet observations with uncertain labels and over 10 million non-plant observations.",
+      "metric": "Top-30 accuracy, with MRR as a secondary metric.",
+      "results": "LIRMM ranked first among 44 runs with a top-30 accuracy of 17.69%.",
+      "resources": [
+        {
+          "label": "Official results table",
+          "url": "https://www.imageclef.org/system/files/Results_table.jpg"
+        },
+        {
+          "label": "Environmental rasters",
+          "url": "https://doi.org/10.5281/zenodo.2635501"
+        },
+        {
+          "label": "Data preparation scripts",
+          "url": "https://github.com/maximiliense/GLC19"
+        },
+        {
+          "label": "AIcrowd challenge",
+          "url": "https://www.aicrowd.com/challenges/lifeclef-2019-geo"
+        }
+      ]
+    },
+    {
+      "name": "PlantCLEF",
+      "source": "https://www.imageclef.org/PlantCLEF2019",
+      "summary": "Teams identified tropical plants from one or more photographs of the same individual and associated field metadata. Botanists also identified a subset for comparison.",
+      "dataset": "About 10,000 species concentrated in the Guiana Shield and Amazon rainforest. Some species had only one training image.",
+      "metric": "Top-1 accuracy. The organizers also reported top-3 and top-5 accuracy and MRR.",
+      "results": "Holmes won the challenge. Its second run reached 24.7% top-1 accuracy overall and 31.6% on the expert subset.",
+      "resources": [
+        {
+          "label": "PlantCLEF overview",
+          "url": "http://ceur-ws.org/Vol-2380/paper_247.pdf"
+        },
+        {
+          "label": "PlantCLEF data",
+          "url": "https://lab.plantnet.org/LifeCLEF/PlantCLEF2019/"
+        },
+        {
+          "label": "Top-1 results",
+          "url": "https://www.imageclef.org/system/files/graph_top_1_all_vs_testset_identified_by_experts.png"
+        }
+      ]
+    },
+    {
+      "name": "BirdCLEF",
+      "source": "https://www.imageclef.org/BirdCLEF2019",
+      "summary": "Teams detected birds in five-second intervals of continuous recordings. The organizers cancelled the separate counting task because the microphone setup could not support reliable reference counts.",
+      "dataset": "About 350 hours of annotated soundscapes, mostly recorded by 30 field recorders in Ithaca, New York. Evaluation included North American and Colombian recordings.",
+      "metric": "Class-wise mean average precision (c-mAP).",
+      "results": "MfN Run 5 achieved the highest c-mAP at 0.356.",
+      "resources": [
+        {
+          "label": "BirdCLEF overview and results",
+          "url": "http://ceur-ws.org/Vol-2380/paper_256.pdf"
+        },
+        {
+          "label": "Xeno-canto recordings",
+          "url": "http://www.xeno-canto.org/"
+        }
+      ]
+    }
+  ]
+}

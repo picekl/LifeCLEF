@@ -1,0 +1,7 @@
+{
+  "source": "https://www.imageclef.org/BirdCLEF2021",
+  "name": "BirdCLEF",
+  "sections": [],
+  "uploads": [],
+  "html": "<p>The BirdCLEF 2021 challenge includes two tasks (both related to bird songs recognition in soundscapes):<br/>\n<a href=\"../2021/birdclef-main.html\">BirdCLEF 2021 - Large-scale soundscape task (main task)</a><br/>\n<a href=\"../2021/birdclef-stereo.html\">BirdCLEF 2021 - Stereo soundscape task (exploratory task)</a></p>"
+}

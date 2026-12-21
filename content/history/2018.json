@@ -1,0 +1,85 @@
+{
+  "year": 2018,
+  "source": "https://www.imageclef.org/LifeCLEF2018",
+  "summary": "At CLEF in Avignon, LifeCLEF compared automated plant identification with expert judgments. Two other challenges asked which plants were likely to grow at a given location and which birds could be heard in a recording.",
+  "tasks": [
+    {
+      "name": "GeoLifeCLEF",
+      "source": "https://www.imageclef.org/node/229",
+      "summary": "Teams ranked plant species by how likely they were to occur at a site in France. Models used environmental maps around each observation to capture local growing conditions.",
+      "dataset": "291,392 observations of 3,336 plant species from 1835 to 2017. The organizers advise against reusing the dataset because coastal patches contain values copied from other locations.",
+      "metric": "Mean reciprocal rank (MRR).",
+      "results": "The organizers warned that the error in coastal patches may have biased the scores.",
+      "resources": [
+        {
+          "label": "GeoLifeCLEF overview",
+          "url": "https://www.imageclef.org/system/files/GeolifeClef2018_Overview.pdf"
+        },
+        {
+          "label": "Dataset protocol",
+          "url": "https://www.imageclef.org/system/files/GLC18_protocol_note_0.pdf"
+        },
+        {
+          "label": "GBIF occurrence download 1",
+          "url": "https://doi.org/10.15468/dl.vqsrdc"
+        },
+        {
+          "label": "GBIF occurrence download 2",
+          "url": "https://doi.org/10.15468/dl.wrhgft"
+        }
+      ]
+    },
+    {
+      "name": "BirdCLEF",
+      "source": "https://www.imageclef.org/node/230",
+      "summary": "The first task asked teams to identify the most audible bird in each recording. The second asked them to detect every species singing in each five-second interval of a longer soundscape.",
+      "dataset": "36,496 Xeno-canto training recordings covering 1,500 Central and South American species. Testing used 12,347 focal recordings and 4,382 soundscape segments.",
+      "metric": "MRR for the focal species, with mean average precision including background birds. Soundscapes used class-wise mean average precision (c-mAP).",
+      "results": "MfN Run 4 led both tasks with 0.8266 MRR on focal recordings and 0.1931 c-mAP on soundscapes.",
+      "resources": [
+        {
+          "label": "Soundscape results",
+          "url": "https://www.imageclef.org/system/files/birdclef2018timecodedsoundscapes_allruns_cmap.png"
+        },
+        {
+          "label": "Results by country",
+          "url": "https://www.imageclef.org/system/files/BirdCLEF2018SoundscapesDetailedByCountry.png"
+        },
+        {
+          "label": "Focal recording results",
+          "url": "https://www.imageclef.org/system/files/birdclef2018monophones_mrr_4.png"
+        },
+        {
+          "label": "2017 training collection overview",
+          "url": "http://ceur-ws.org/Vol-1866/invited_paper_8.pdf"
+        }
+      ]
+    },
+    {
+      "name": "ExperLifeCLEF",
+      "source": "https://www.imageclef.org/node/231",
+      "summary": "How often can a model identify a plant from photographs as accurately as a botanist? Organizers compared predictions from automated systems with identifications by nine human experts.",
+      "dataset": "Plant observations from the test set included a subset independently identified by experts. Earlier LifeCLEF collections supplied training material.",
+      "metric": "Top-1 accuracy on the full test set and on the expert subset.",
+      "results": "On the shared subset, CMP Run 4 reached 84% accuracy and the highest-scoring human expert reached 96%. Four teams submitted 19 runs.",
+      "resources": [
+        {
+          "label": "ExpertLifeCLEF overview",
+          "url": "http://ceur-ws.org/Vol-2125/invited_paper_10.pdf"
+        },
+        {
+          "label": "ExpertCLEF dataset",
+          "url": "https://lab.plantnet.org/LifeCLEF/ExpertCLEF2018/ExpertCLEF2018.tar.gz"
+        },
+        {
+          "label": "CVUT models",
+          "url": "http://ptak.felk.cvut.cz/personal/sulcmila/models/LifeCLEF2018/"
+        },
+        {
+          "label": "Expert comparison",
+          "url": "https://www.imageclef.org/system/files/expertclef2018_experts_vs_machines_3.png"
+        }
+      ]
+    }
+  ]
+}

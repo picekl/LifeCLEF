@@ -1,0 +1,69 @@
+{
+  "source": "https://www.imageclef.org/FungiCLEF2022",
+  "name": "FungiCLEF",
+  "sections": [
+    [
+      "section-1",
+      "FungiCLEF 2022"
+    ],
+    [
+      "section-2",
+      "Tentative Schedule"
+    ],
+    [
+      "section-3",
+      "Motivation"
+    ],
+    [
+      "section-4",
+      "Data"
+    ],
+    [
+      "section-5",
+      "Images"
+    ],
+    [
+      "section-6",
+      "Metadata"
+    ],
+    [
+      "section-7",
+      "Task description"
+    ],
+    [
+      "section-8",
+      "How to participate ?"
+    ],
+    [
+      "section-9",
+      "Publication"
+    ],
+    [
+      "section-10",
+      "Organizers"
+    ],
+    [
+      "section-11",
+      "Machine Learning"
+    ],
+    [
+      "section-12",
+      "Mycology"
+    ],
+    [
+      "section-13",
+      "Acknowledgement"
+    ]
+  ],
+  "uploads": [
+    {
+      "label": "pexels-johannes-plenio-1118865_crop.jpg",
+      "href": "../files/8d63fc3cba-pexels-johannes-plenio-1118865_crop.jpg"
+    },
+    {
+      "label": "Prostředí pro život Programme_red.png",
+      "href": "../files/17e663aa23-Prost-ed-pro-ivot-Programme_red.png"
+    }
+  ],
+  "html": "<h3 id=\"section-1\">FungiCLEF 2022\n</h3><p><img alt=\"SnakeCLEF\" loading=\"lazy\" src=\"../files/8d63fc3cba-pexels-johannes-plenio-1118865_crop.jpg\"/></p>\n<h3 id=\"section-2\">Tentative Schedule</h3>\n<ul>\n<li>Jan 2022: registration opens for all LifeCLEF challenges</li>\n<li><b>13 Feb 2022: training data release</b></li>\n<li><b>13 May 2022: deadline for submission of runs by participants</b></li>\n<li>20 May 2022: release of processed results by the task organizers</li>\n<li><b>27 May 2022: deadline for submission of working note papers by participants [CEUR-WS proceedings]</b></li>\n<li>June 2022: notification of acceptance of working note papers [CEUR-WS proceedings]</li>\n<li>July 2022: camera ready working note papers by participants and organizers</li>\n<li>5-9 Sept 2022: <a href=\"https://clef2022.clef-initiative.eu/\">CLEF 2022</a> Università di Bologna</li>\n</ul>\n<h3 id=\"section-3\">Motivation</h3>\n<p>Automatic recognition of fungi species assists mycologists, citizen scientists and nature enthusiasts in species identification in the wild. Its availability supports the collection of valuable biodiversity data. In practice, species identification typically does not depend solely on the visual observation of the specimen but also on other information available to the observer — such as habitat, substrate, location and time. Thanks to rich metadata, precise annotations, and baselines available to all competitors, the challenge provides a benchmark for image recognition with the use of additional information. Moreover, the toxicity of a mushroom can be crucial for the decision of a mushroom picker. We will explore the decision process within the competition beyond the commonly assumed 0/1 cost function.</p>\n<h3 id=\"section-4\">Data</h3>\n<p>The challenge dataset is based on the data from the <a href=\"https://openaccess.thecvf.com/content/WACV2022/papers/Picek_Danish_Fungi_2020_-_Not_Just_Another_Image_Recognition_Dataset_WACV_2022_paper.pdf\">Danish Fungi 2020</a> dataset, which contains 295,938 training images belonging to 1,604 species observed mostly in Denmark.  All training samples passed an expert validation process, guaranteeing high-quality labels. Rich observation metadata about habitat, substrate, time, location, EXIF etc. are provided.</p>\n<p>The test set contains 59,420 observations with 118,676 images and 3,134 species, covering the whole year and includes observations collected across all substrate and habitat types.</p>\n<p><b>The FungiCLEF2022 competition is based on data submited to the <a href=\"https://svampe.databasen.org\">Atlas of Danish Fungi</a>. <b></b></b></p>\n<h4 id=\"section-5\">Images</h4>\n<ul>\n<li><a href=\"http://ptak.felk.cvut.cz/plants/DanishFungiDataset/DF20-train_val.tar.gz\">Development set - Full Size</a> (Including Exif) [~110Gb]</li>\n<li>Development set - Small Images (Max. side size of 300px) (No Exif) [~6.5Gb]</li>\n<li>Test set - Full Size</li>\n<li><a href=\"http://ptak.felk.cvut.cz/plants/DanishFungiDataset/DF20-300px.tar.gz\">Test set - Small Size</a> (Max. side size of 300px)(No Exif)</li>\n</ul>\n<h4 id=\"section-6\">Metadata</h4>\n<ul>\n<li><a href=\"http://ptak.felk.cvut.cz/plants/DanishFungiDataset/DF20-metadata.zip\">Train metadata</a></li>\n<li>Test metadata</li>\n</ul>\n<h3 id=\"section-7\">Task description</h3>\n<p>Given the set of fungi observations — multiple photographs of the same individual — and coresponding observation metadata, the goal of the task is to return for each image a ranked list of 3 species sorted according to the likelihood that they might have been observed at that location.</p>\n<h3 id=\"section-8\">How to participate ?</h3>\n<p>1. Subscribe to CLEF (LifeCLEF - FungiCLEF task) by filling this <a href=\"https://clef2022-labs-registration.dei.unipd.it\">form</a>. .<br/>\n2. Go to the Kaggle FungiCLEF2022 challenge <a href=\"https://www.kaggle.com/c/fungiclef2022\">page</a>.</p>\n<h3 id=\"section-9\"> Publication </h3>\n<p>LifeCLEF 2022 is an evaluation campaign that is being organized as part of the <a href=\"http://clef2022.clef-initiative.eu\">CLEF initiative labs</a>. The campaign offers several research tasks that welcome participation from teams around the world. </p>\n<p>The results of the campaign appear in the working notes proceedings, published by CEUR Workshop Proceedings (CEUR-WS.org).<br/>\nSelected contributions among the participants will be invited for publication in the following year in the Springer Lecture Notes in Computer Science (LNCS) together with the annual lab overviews.</p>\n<h3 id=\"section-10\"> Organizers </h3>\n<ul>\n<li><h4 id=\"section-11\">Machine Learning</h4></li>\n<li><a href=\"https://www.sites.google.com/view/picekl\">Lukas Picek</a>, Dept. of Cybernetics, FAV, University of West Bohemia, Czechia, <a href=\"mailto:lukaspicek@gmail.com\">lukaspicek@gmail.com</a></li>\n<li><a href=\"https://sulc.github.io\">Milan Sulc</a>, Rossum.ai, Czechia, <a href=\"mailto:milansulc01@gmail.com\">milansulc01@gmail.com</a> </li>\n<li><a href=\"https://cmp.felk.cvut.cz/~matas/\">Jiri Matas</a>, The Center for Machine Perception Dept. of Cybernetics, FEE, Czech Technical University, Czechia, <a href=\"mailto:matas@cmp.felk.cvut.cz\">matas@cmp.felk.cvut.cz</a></li>\n<li><h4 id=\"section-12\">Mycology</h4></li>\n<li><a href=\"https://globe.ku.dk/staff-list/?pure=en%2Fpersons%2F14882\"> Jacob Heilmann-Clausen</a>, Center for Macroecology, Evolution and Climate University of Copenhagen, Denmark, <a href=\"mailto:jheilmann-clausen@sund.ku.dk\">jheilmann-clausen@sund.ku.dk</a></li>\n</ul>\n<h3 id=\"section-13\"> Acknowledgement </h3>\n<p><img alt=\"TAČR\" loading=\"lazy\" src=\"../files/17e663aa23-Prost-ed-pro-ivot-Programme_red.png\"/></p>"
+}

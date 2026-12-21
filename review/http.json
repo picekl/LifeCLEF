@@ -1,0 +1,217 @@
+[
+  {
+    "url": "http://www.tela-botanica.org/appli:cel-img:000015600XS.jpg",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html; charset=utf-8. The corresponding CEL image ID on api.tela-botanica.org returned 503 application/json; charset=utf-8. No verified copy of this photograph."
+  },
+  {
+    "url": "http://www.tela-botanica.org/appli:cel-img:000018114XS.jpg",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html; charset=utf-8. The corresponding CEL image ID on api.tela-botanica.org returned 503 application/json; charset=utf-8. No verified copy of this photograph."
+  },
+  {
+    "url": "http://www.tela-botanica.org/appli:cel-img:000026690XS.jpg",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html; charset=utf-8. The corresponding CEL image ID on api.tela-botanica.org returned 503 application/json; charset=utf-8. No verified copy of this photograph."
+  },
+  {
+    "url": "http://www.tela-botanica.org/appli:cel-img:000027113XS.jpg",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html; charset=utf-8. The corresponding CEL image ID on api.tela-botanica.org returned 503 application/json; charset=utf-8. No verified copy of this photograph."
+  },
+  {
+    "url": "http://www.tela-botanica.org/appli:cel-img:000027409XS.jpg",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html; charset=utf-8. The corresponding CEL image ID on api.tela-botanica.org returned 503 application/json; charset=utf-8. No verified copy of this photograph."
+  },
+  {
+    "url": "http://www.tela-botanica.org/appli:cel-img:000028620XS.jpg",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html; charset=utf-8. The corresponding CEL image ID on api.tela-botanica.org returned 503 application/json; charset=utf-8. No verified copy of this photograph."
+  },
+  {
+    "url": "http://www.tela-botanica.org/appli:cel-img:000032898XS.jpg",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html; charset=utf-8. The corresponding CEL image ID on api.tela-botanica.org returned 503 application/json; charset=utf-8. No verified copy of this photograph."
+  },
+  {
+    "url": "http://www.tela-botanica.org/appli:cel-img:000040940XS.jpg",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html; charset=utf-8. The corresponding CEL image ID on api.tela-botanica.org returned 503 application/json; charset=utf-8. No verified copy of this photograph."
+  },
+  {
+    "url": "http://www.tela-botanica.org/appli:cel-img:000050898XS.jpg",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html; charset=utf-8. The corresponding CEL image ID on api.tela-botanica.org returned 503 application/json; charset=utf-8. No verified copy of this photograph."
+  },
+  {
+    "url": "http://www.tela-botanica.org/appli:cel-img:000065953XS.jpg",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html; charset=utf-8. The corresponding CEL image ID on api.tela-botanica.org returned 503 application/json; charset=utf-8. No verified copy of this photograph."
+  },
+  {
+    "url": "http://www.tela-botanica.org/appli:cel-img:000065958XS.jpg",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html; charset=utf-8. The corresponding CEL image ID on api.tela-botanica.org returned 503 application/json; charset=utf-8. No verified copy of this photograph."
+  },
+  {
+    "url": "http://www.tela-botanica.org/appli:cel-img:000067108XS.jpg",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html; charset=utf-8. The corresponding CEL image ID on api.tela-botanica.org returned 503 application/json; charset=utf-8. No verified copy of this photograph."
+  },
+  {
+    "url": "http://www.tela-botanica.org/appli:cel-img:000069181XS.jpg",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html; charset=utf-8. The corresponding CEL image ID on api.tela-botanica.org returned 503 application/json; charset=utf-8. No verified copy of this photograph."
+  },
+  {
+    "url": "http://www.tela-botanica.org/appli:cel-img:000069409XS.jpg",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html; charset=utf-8. The corresponding CEL image ID on api.tela-botanica.org returned 503 application/json; charset=utf-8. No verified copy of this photograph."
+  },
+  {
+    "url": "http://www.tela-botanica.org/appli:cel-img:000070068XS.jpg",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html; charset=utf-8. The corresponding CEL image ID on api.tela-botanica.org returned 503 application/json; charset=utf-8. No verified copy of this photograph."
+  },
+  {
+    "url": "http://www.tela-botanica.org/appli:cel-img:000073372XS.jpg",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html; charset=utf-8. The corresponding CEL image ID on api.tela-botanica.org returned 503 application/json; charset=utf-8. No verified copy of this photograph."
+  },
+  {
+    "url": "http://www.tela-botanica.org/appli:cel-img:000087600XS.jpg",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html; charset=utf-8. The corresponding CEL image ID on api.tela-botanica.org returned 503 application/json; charset=utf-8. No verified copy of this photograph."
+  },
+  {
+    "url": "http://www.tela-botanica.org/appli:cel-img:000090565XS.jpg",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html; charset=utf-8. The corresponding CEL image ID on api.tela-botanica.org returned 503 application/json; charset=utf-8. No verified copy of this photograph."
+  },
+  {
+    "url": "http://www.tela-botanica.org/appli:cel-img:000091749XS.jpg",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html; charset=utf-8. The corresponding CEL image ID on api.tela-botanica.org returned 503 application/json; charset=utf-8. No verified copy of this photograph."
+  },
+  {
+    "url": "http://www.tela-botanica.org/appli:cel-img:000092484XS.jpg",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html; charset=utf-8. The corresponding CEL image ID on api.tela-botanica.org returned 503 application/json; charset=utf-8. No verified copy of this photograph."
+  },
+  {
+    "url": "http://www.tela-botanica.org/appli:cel-img:000092909XS.jpg",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html; charset=utf-8. The corresponding CEL image ID on api.tela-botanica.org returned 503 application/json; charset=utf-8. No verified copy of this photograph."
+  },
+  {
+    "url": "http://www.tela-botanica.org/appli:cel-img:000093748XS.jpg",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html; charset=utf-8. The corresponding CEL image ID on api.tela-botanica.org returned 503 application/json; charset=utf-8. No verified copy of this photograph."
+  },
+  {
+    "url": "http://www.tela-botanica.org/appli:cel-img:000110159XS.jpg",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html; charset=utf-8. The corresponding CEL image ID on api.tela-botanica.org returned 503 application/json; charset=utf-8. No verified copy of this photograph."
+  },
+  {
+    "url": "http://www.tela-botanica.org/appli:cel-img:000111130XS.jpg",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html; charset=utf-8. The corresponding CEL image ID on api.tela-botanica.org returned 503 application/json; charset=utf-8. No verified copy of this photograph."
+  },
+  {
+    "url": "http://www.tela-botanica.org/appli:cel-img:000116877XS.jpg",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html; charset=utf-8. The corresponding CEL image ID on api.tela-botanica.org returned 503 application/json; charset=utf-8. No verified copy of this photograph."
+  },
+  {
+    "url": "http://www.tela-botanica.org/appli:cel-img:000116894XS.jpg",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html; charset=utf-8. The corresponding CEL image ID on api.tela-botanica.org returned 503 application/json; charset=utf-8. No verified copy of this photograph."
+  },
+  {
+    "url": "http://www.tela-botanica.org/appli:cel-img:000132765XS.jpg",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html; charset=utf-8. The corresponding CEL image ID on api.tela-botanica.org returned 503 application/json; charset=utf-8. No verified copy of this photograph."
+  },
+  {
+    "url": "http://www.tela-botanica.org/appli:cel-img:000133409XS.jpg",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html; charset=utf-8. The corresponding CEL image ID on api.tela-botanica.org returned 503 application/json; charset=utf-8. No verified copy of this photograph."
+  },
+  {
+    "url": "http://www.tela-botanica.org/appli:cel-img:000133683XS.jpg",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html; charset=utf-8. The corresponding CEL image ID on api.tela-botanica.org returned 503 application/json; charset=utf-8. No verified copy of this photograph."
+  },
+  {
+    "url": "http://www.tela-botanica.org/appli:cel-img:000155003XS.jpg",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html; charset=utf-8. The corresponding CEL image ID on api.tela-botanica.org returned 503 application/json; charset=utf-8. No verified copy of this photograph."
+  },
+  {
+    "url": "http://www.tela-botanica.org/appli:cel-img:000155936XS.jpg",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html; charset=utf-8. The corresponding CEL image ID on api.tela-botanica.org returned 503 application/json; charset=utf-8. No verified copy of this photograph."
+  },
+  {
+    "url": "http://www.tela-botanica.org/appli:cel-img:000155955XS.jpg",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html; charset=utf-8. The corresponding CEL image ID on api.tela-botanica.org returned 503 application/json; charset=utf-8. No verified copy of this photograph."
+  },
+  {
+    "url": "http://www.tela-botanica.org/appli:cel-img:000156540XS.jpg",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html; charset=utf-8. The corresponding CEL image ID on api.tela-botanica.org returned 503 application/json; charset=utf-8. No verified copy of this photograph."
+  },
+  {
+    "url": "http://www.tela-botanica.org/appli:cel-img:000158123XS.jpg",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html; charset=utf-8. The corresponding CEL image ID on api.tela-botanica.org returned 503 application/json; charset=utf-8. No verified copy of this photograph."
+  },
+  {
+    "url": "http://www.tela-botanica.org/appli:cel-img:000191950XS.jpg",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html; charset=utf-8. The corresponding CEL image ID on api.tela-botanica.org returned 503 application/json; charset=utf-8. No verified copy of this photograph."
+  },
+  {
+    "url": "http://www.tela-botanica.org/appli:identiplante",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html; charset=utf-8. No confirmed equivalent on the Tela Botanica site."
+  },
+  {
+    "url": "http://www.tela-botanica.org/appli:pictoflora",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html; charset=utf-8. No confirmed equivalent on the Tela Botanica site."
+  },
+  {
+    "url": "http://www.tela-botanica.org/site:accueil?langue=en",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html; charset=utf-8. No confirmed equivalent on the Tela Botanica site."
+  },
+  {
+    "url": "https://doi.org/10.57745/ZDNOGF",
+    "replacement": null,
+    "reason": "HTTPS check returned 302 text/html;charset=utf-8. DataCite confirms the EPOP training dataset DOI at https://api.datacite.org/dois/10.57745/ZDNOGF. Keep the persistent identifier."
+  },
+  {
+    "url": "https://earthexplorer.usgs.gov/",
+    "replacement": null,
+    "reason": "HTTPS check returned 503 text/html. USGS still directs users here at https://www.usgs.gov/landsat-missions/landsat-data-access."
+  },
+  {
+    "url": "https://www.linkedin.com/in/daniellabiffiphd",
+    "replacement": null,
+    "reason": "LinkedIn returned 999 to the previous automated check. Profile identity cannot be verified from this response. Retain the original profile."
+  },
+  {
+    "url": "https://www.linkedin.com/in/julienchamp/?originalSubdomain=fr",
+    "replacement": null,
+    "reason": "LinkedIn returned 999 to the previous automated check. Profile identity cannot be verified from this response. Retain the original profile."
+  },
+  {
+    "url": "https://www.linkedin.com/in/vojtech-cermak-24a173114",
+    "replacement": null,
+    "reason": "LinkedIn returned 999 to the previous automated check. Profile identity cannot be verified from this response. Retain the original profile."
+  }
+]

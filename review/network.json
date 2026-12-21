@@ -1,0 +1,212 @@
+[
+  {
+    "url": "http://clef2014.clef-initiative.eu/index.php?page=Pages%2Finstructions_for_authors.html",
+    "replacement": "https://web.archive.org/web/20210918192119/http://clef2014.clef-initiative.eu/index.php?page=Pages/instructions_for_authors.html",
+    "reason": "Verified Wayback capture. 2014 author instructions in the official CLEF site capture."
+  },
+  {
+    "url": "http://clef2021.clef-initiative.eu/",
+    "replacement": "https://web.archive.org/web/20250614020100/http://clef2021.clef-initiative.eu/",
+    "reason": "Verified Wayback capture. CLEF 2021 official conference homepage."
+  },
+  {
+    "url": "http://clef2021.clef-initiative.eu/index.php?page=Pages%2Fprogramme.html",
+    "replacement": "https://web.archive.org/web/20240424053150/http://clef2021.clef-initiative.eu/index.php?page=Pages/programme.html",
+    "reason": "Verified Wayback capture. CLEF 2021 programme heading and schedule."
+  },
+  {
+    "url": "http://f4k.nchc.org.tw/ucat/nas/fishclef_test_browse/tasks/subtask_4/example_output.xml",
+    "replacement": "https://web.archive.org/web/20140517112638id_/http://f4k.nchc.org.tw:80/ucat/nas/fishclef_test_browse/tasks/subtask_4/example_output.xml",
+    "reason": "Verified Wayback capture. Raw 2014 XML capture starts with fishclef task 4."
+  },
+  {
+    "url": "http://fishbase.sinica.edu.tw/summary/4739",
+    "replacement": "https://www.fishbase.se/summary/4739",
+    "reason": "HTTP 200 or 206. FishBase record 4739 identifies Acanthurus nigrofuscus."
+  },
+  {
+    "url": "http://floristic.org/",
+    "replacement": "https://web.archive.org/web/20170522120011/http://floristic.org/",
+    "reason": "Verified Wayback capture. 2017 Floris’Tic homepage predating the domain parking page."
+  },
+  {
+    "url": "http://osr-cesbio.ups-tlse.fr/~oso/posts/2017-03-30-carte-s2-2016/",
+    "replacement": "https://www.cesbio.cnrs.fr/multitemp/la-premiere-carte-doccupation-des-sols-2016-de-la-france-avec-sentinel-2/",
+    "reason": "HTTP 200 or 206. CESBIO explicitly reproduces the OSO blog post dated 30 March 2017."
+  },
+  {
+    "url": "http://otmedia.lirmm.fr/LifeCLEF/GeoLifeCLEF2017/main/",
+    "replacement": "https://web.archive.org/web/20191022162230/http://otmedia.lirmm.fr/LifeCLEF/GeoLifeCLEF2017/main/",
+    "reason": "Verified Wayback capture. 2019 directory index for GeoLifeCLEF2017/main. Linked files untested."
+  },
+  {
+    "url": "http://otmedia.lirmm.fr/LifeCLEF/GeoLifeCLEF2017/short/",
+    "replacement": "https://web.archive.org/web/20191022162237/http://otmedia.lirmm.fr/LifeCLEF/GeoLifeCLEF2017/short/",
+    "reason": "Verified Wayback capture. 2019 directory index for GeoLifeCLEF2017/short. Linked files untested."
+  },
+  {
+    "url": "http://otmedia.lirmm.fr/LifeCLEF/GeoLifeCLEF2018/",
+    "replacement": null,
+    "reason": "LIRMM timed out. No Wayback capture for this path. Matching Pl@ntNet path returned 404."
+  },
+  {
+    "url": "http://otmedia.lirmm.fr/LifeCLEF/GeoLifeCLEF2019/GLC_2018.csv",
+    "replacement": null,
+    "reason": "LIRMM timed out. No Wayback capture for this path. Matching Pl@ntNet path returned 404."
+  },
+  {
+    "url": "http://otmedia.lirmm.fr/LifeCLEF/GeoLifeCLEF2019/PL_complete.csv",
+    "replacement": null,
+    "reason": "LIRMM timed out. No Wayback capture for this path. Matching Pl@ntNet path returned 404."
+  },
+  {
+    "url": "http://otmedia.lirmm.fr/LifeCLEF/GeoLifeCLEF2019/PL_trusted.csv",
+    "replacement": null,
+    "reason": "LIRMM timed out. No Wayback capture for this path. Matching Pl@ntNet path returned 404."
+  },
+  {
+    "url": "http://otmedia.lirmm.fr/LifeCLEF/GeoLifeCLEF2019/noPlant.csv",
+    "replacement": null,
+    "reason": "LIRMM timed out. No Wayback capture for this path. Matching Pl@ntNet path returned 404."
+  },
+  {
+    "url": "http://otmedia.lirmm.fr/LifeCLEF/GeoLifeCLEF2019/rasters%20GLC19/",
+    "replacement": null,
+    "reason": "LIRMM timed out. No Wayback capture for this path. Matching Pl@ntNet path returned 404."
+  },
+  {
+    "url": "http://sabiod.org/",
+    "replacement": "https://web.archive.org/web/20170601132738/http://sabiod.univ-tln.fr/",
+    "reason": "Verified Wayback capture. SABIOD homepage on the university alias, with sabiod.org masthead link."
+  },
+  {
+    "url": "http://sabiod.org/SBCP",
+    "replacement": null,
+    "reason": "No verified SBCP test set mirror or Wayback capture. SABIOD server did not respond."
+  },
+  {
+    "url": "http://sabiod.org/nips4b/",
+    "replacement": "https://web.archive.org/web/20170613004003/http://sabiod.univ-tln.fr:80/nips4b/",
+    "reason": "Verified Wayback capture. NIPS4B workshop homepage on the SABIOD university alias."
+  },
+  {
+    "url": "http://sabiod.univ-tln.fr/",
+    "replacement": "https://web.archive.org/web/20240719051615/https://sabiod.univ-tln.fr/",
+    "reason": "Verified Wayback capture. Original SABIOD site capture."
+  },
+  {
+    "url": "http://sabiod.univ-tln.fr/ICML4B2013_book.pdf",
+    "replacement": "https://web.archive.org/web/20201021014751/http://sabiod.univ-tln.fr/ICML4B2013_book.pdf",
+    "reason": "Verified Wayback capture. Original ICML4B 2013 book capture returned PDF bytes."
+  },
+  {
+    "url": "http://sabiod.univ-tln.fr/icml2013/challenge_description.html",
+    "replacement": "https://web.archive.org/web/20240330134540/http://sabiod.univ-tln.fr/icml2013/challenge_description.html",
+    "reason": "Verified Wayback capture. Original ICML 2013 technical challenge description."
+  },
+  {
+    "url": "http://sabiod.univ-tln.fr/nips4b/challenge1.html",
+    "replacement": "https://web.archive.org/web/20240719053120/http://sabiod.univ-tln.fr/nips4b/challenge1.html",
+    "reason": "Verified Wayback capture. Original NIPS4B first challenge page."
+  },
+  {
+    "url": "http://www.fish4knowledge.eu",
+    "replacement": "https://homepages.inf.ed.ac.uk/rbf/fish4knowledge/",
+    "reason": "HTTP 200 or 206. University of Edinburgh Fish4Knowledge project homepage."
+  },
+  {
+    "url": "http://www.plantnet-project.org/",
+    "replacement": "https://plantnet.org/",
+    "reason": "HTTP 200 or 206. Official Pl@ntNet project homepage."
+  },
+  {
+    "url": "http://www.plantnet-project.org/papyrus.php?langue=en",
+    "replacement": "https://plantnet.org/en/",
+    "reason": "HTTP 200 or 206. Official English Pl@ntNet project homepage."
+  },
+  {
+    "url": "https://cvpr2024.thecvf.com/",
+    "replacement": "https://cvpr.thecvf.com/Conferences/2024",
+    "reason": "HTTP 200 or 206. Official CVPR 2024 conference page on the current CVF domain."
+  },
+  {
+    "url": "https://ptak.felk.cvut.cz/plants/plants/SnakeCLEF2023/SnakeCLEF2023-PubTestMetadata.csv",
+    "replacement": null,
+    "reason": "HTTP only. Same host and path returned 206 with expected CSV columns. HTTPS has a self-signed certificate. Review before using insecure downloads. Retained HTTPS to avoid downgrading the download."
+  },
+  {
+    "url": "https://ptak.felk.cvut.cz/plants/plants/SnakeCLEF2023/SnakeCLEF2023-TrainMetadata-HM.csv",
+    "replacement": null,
+    "reason": "HTTP only. Same host and path returned 206 with expected CSV columns. HTTPS has a self-signed certificate. Review before using insecure downloads. Retained HTTPS to avoid downgrading the download."
+  },
+  {
+    "url": "https://ptak.felk.cvut.cz/plants/plants/SnakeCLEF2023/SnakeCLEF2023-TrainMetadata-iNat.csv",
+    "replacement": null,
+    "reason": "HTTP only. Same host and path returned 206 with expected CSV columns. HTTPS has a self-signed certificate. Review before using insecure downloads. Retained HTTPS to avoid downgrading the download."
+  },
+  {
+    "url": "https://ptak.felk.cvut.cz/plants/plants/SnakeCLEF2023/SnakeCLEF2023-ValMetadata.csv",
+    "replacement": null,
+    "reason": "HTTP only. Same host and path returned 206 with expected CSV columns. HTTPS has a self-signed certificate. Review before using insecure downloads. Retained HTTPS to avoid downgrading the download."
+  },
+  {
+    "url": "https://ptak.felk.cvut.cz/plants/plants/SnakeCLEF2023/SnakeCLEF2023-pubtest.tar.gz",
+    "replacement": null,
+    "reason": "HTTP only. Same host and path returned 206 with a gzip signature. HTTPS has a self-signed certificate. Review before using insecure downloads. Retained HTTPS to avoid downgrading the download."
+  },
+  {
+    "url": "https://ptak.felk.cvut.cz/plants/plants/SnakeCLEF2023/SnakeCLEF2023-train-large_size.tar.gz",
+    "replacement": null,
+    "reason": "HTTP only. Same host and path returned 206 with a gzip signature. HTTPS has a self-signed certificate. Review before using insecure downloads. Retained HTTPS to avoid downgrading the download."
+  },
+  {
+    "url": "https://ptak.felk.cvut.cz/plants/plants/SnakeCLEF2023/SnakeCLEF2023-train-medium_size.tar.gz",
+    "replacement": null,
+    "reason": "HTTP only. Same host and path returned 206 with a gzip signature. HTTPS has a self-signed certificate. Review before using insecure downloads. Retained HTTPS to avoid downgrading the download."
+  },
+  {
+    "url": "https://ptak.felk.cvut.cz/plants/plants/SnakeCLEF2023/SnakeCLEF2023-train-small_size.tar.gz",
+    "replacement": null,
+    "reason": "HTTP only. Same host and path returned 206 with a gzip signature. HTTPS has a self-signed certificate. Review before using insecure downloads. Retained HTTPS to avoid downgrading the download."
+  },
+  {
+    "url": "https://ptak.felk.cvut.cz/plants/plants/SnakeCLEF2023/SnakeCLEF2023-trainHMP.tar.gz",
+    "replacement": null,
+    "reason": "HTTP only. Same host and path returned 206 with a gzip signature. HTTPS has a self-signed certificate. Review before using insecure downloads. Retained HTTPS to avoid downgrading the download."
+  },
+  {
+    "url": "https://ptak.felk.cvut.cz/plants/plants/SnakeCLEF2023/SnakeCLEF2023-val-large_size.tar.gz",
+    "replacement": null,
+    "reason": "HTTP only. Same host and path returned 206 with a gzip signature. HTTPS has a self-signed certificate. Review before using insecure downloads. Retained HTTPS to avoid downgrading the download."
+  },
+  {
+    "url": "https://ptak.felk.cvut.cz/plants/plants/SnakeCLEF2023/SnakeCLEF2023-val-medium_size.tar.gz",
+    "replacement": null,
+    "reason": "HTTP only. Same host and path returned 206 with a gzip signature. HTTPS has a self-signed certificate. Review before using insecure downloads. Retained HTTPS to avoid downgrading the download."
+  },
+  {
+    "url": "https://ptak.felk.cvut.cz/plants/plants/SnakeCLEF2023/SnakeCLEF2023-val-small_size.tar.gz",
+    "replacement": null,
+    "reason": "HTTP only. Same host and path returned 206 with a gzip signature. HTTPS has a self-signed certificate. Review before using insecure downloads. Retained HTTPS to avoid downgrading the download."
+  },
+  {
+    "url": "https://www.crowdai.org",
+    "replacement": "https://www.aicrowd.com",
+    "reason": "HTTP 200 or 206. AIcrowd is the successor to crowdAI, confirmed by its launch announcement."
+  },
+  {
+    "url": "https://www.crowdai.org/challenges/lifeclef-2019-bird-detection",
+    "replacement": "https://www.aicrowd.com/challenges/lifeclef-2019-bird-recognition",
+    "reason": "HTTP 200 or 206. LifeCLEF 2019 Bird Recognition matches the five-second detection task in Ithaca and Colombia."
+  },
+  {
+    "url": "https://www.crowdai.org/challenges/lifeclef-2019-plant",
+    "replacement": "https://www.aicrowd.com/challenges/lifeclef-2019-plant",
+    "reason": "HTTP 200 or 206. AIcrowd hosts the 2019 Plant challenge at the same path."
+  },
+  {
+    "url": "https://www.fsa.usda.gov/programs-and-services/aerial-photography/imagery-programs/naip-imagery/",
+    "replacement": "https://web.archive.org/web/20220303174829/https://www.fsa.usda.gov/programs-and-services/aerial-photography/imagery-programs/naip-imagery/",
+    "reason": "Verified Wayback capture. Original USDA NAIP Imagery page capture."
+  }
+]

@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FungiCLEF 2024 · LifeCLEF</title>
+<meta name="description" content="Rank fungal species from photographs and observation metadata. Models had to flag species absent from training and account for the consequences of confusing edible and poisonous fungi.">
+<link rel="icon" href="../../assets/mark.svg"><link rel="stylesheet" href="../../style.css">
+<script defer src="../../site.js"></script></head>
+<body class="inner">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/mark.svg" width="38" height="38" alt="">LifeCLEF</a>
+<nav id="nav" aria-label="Main"><a href="../../index.html#challenges">Challenges</a><a href="../../index.html#schedule">Schedule</a><a href="../../index.html#archive">Archive</a><a href="../../index.html#about">About</a></nav>
+<a class="conference" href="https://clef2027.clef-initiative.eu/">CLEF 2027 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<button id="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 7h20M2 17h20"/></svg></button>
+</div></header>
+<main id="main" tabindex="-1">
+<div class="past-head">
+<div class="wrap">
+<div class="trail" role="navigation" aria-label="Breadcrumb"><a href="../../index.html#archive">← Past editions</a>
+<span aria-hidden="true">/</span><a href="index.html">LifeCLEF 2024</a>
+</div>
+<h1>FungiCLEF <span>2024</span></h1>
+<p>Rank fungal species from photographs and observation metadata. Models had to flag species absent from training and account for the consequences of confusing edible and poisonous fungi.</p>
+<div class="siblings" role="navigation" aria-label="LifeCLEF 2024 challenges"><a href="index.html"  >Overview</a><a href="birdclef.html"  >BirdCLEF</a><a href="fungiclef.html" class="selected" aria-current="page">FungiCLEF</a><a href="geolifeclef.html"  >GeoLifeCLEF</a><a href="plantclef.html"  >PlantCLEF</a><a href="snakeclef.html"  >SnakeCLEF</a></div>
+</div></div>
+<div class="wrap reading">
+<div class="index-box" role="navigation" aria-labelledby="contents">
+<h2 id="contents">On this page</h2>
+<a href="#facts">Challenge summary</a>
+<a href="#resources">Key resources</a>
+<a href="#papers-section">Publications</a>
+<a href="#record">Original description</a>
+<a href="#section-1">Schedule</a><a href="#section-2">Results</a><a href="#section-3">Private Leaderboard Evaluation</a><a href="#section-4">Motivation</a><a href="#section-5">Task Description</a><a href="#section-6">Participation requirements</a><a href="#section-7">Publication Track</a><a href="#section-8">Context</a><a href="#section-9">Data</a><a href="#section-10">Evaluation process</a><a href="#section-11">Other resources</a><a href="#section-12">Organizers</a><a href="#section-13">Machine Learning</a><a href="#section-14">Mycology</a><a href="#section-15">Credits</a><a href="#section-16">Acknowledgement</a>
+
+<a class="origin" href="https://www.imageclef.org/node/318">View on ImageCLEF <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+</div>
+<article aria-label="FungiCLEF 2024">
+
+<dl id="facts" aria-label="Challenge summary"><div><dt>Dataset</dt><dd>Danish Fungi 2020 provided 295,938 training images across 1,604 species. The validation set covered 2,713 species.</dd></div><div><dt>Evaluation</dt><dd>Accuracy, macro F1 and four custom measures, including penalties for mistakes involving unknown or poisonous species.</dd></div><div><dt>Results</dt><dd>IES placed first, followed by jack-etheredge and upupup.</dd></div></dl>
+<h2 id="resources">Key resources</h2><div class="resource-links"><a href="https://huggingface.co/spaces/BVRA/FungiCLEF2024">Competition and results <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://openaccess.thecvf.com/content/WACV2022/html/Picek_Danish_Fungi_2020_-_Not_Just_Another_Image_Recognition_Dataset_WACV_2022_paper.html">Danish Fungi 2020 paper <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="http://ptak.felk.cvut.cz/plants/DanishFungiDataset/FungiCLEF2023_train_metadata_PRODUCTION.csv">Training metadata <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://github.com/BohemianVRA/FGVC-Competitions/blob/main/FungiCLEF2023/evaluate.py">Evaluation code <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+<h2 id="papers-section">Publications</h2>
+  <ul class="related" role="list"><li class="paper"><small>2024 · FungiCLEF</small>
+  <a href="https://ceur-ws.org/Vol-3740/paper-185.pdf">Overview of FungiCLEF 2024: Revisiting Fungi Species Recognition Beyond 0-1 Cost <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Lukas Picek, Milan Šulc, Jiří Matas</p></li><li class="paper"><small>2024 · FungiCLEF</small>
+  <a href="https://ceur-ws.org/Vol-3740/paper-191.pdf">Fine-Grained Classification for Poisonous Fungi Identification with Transfer Learning <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Christopher Chiu, Maximilian Heil, Teresa Kim, Anthony Miyaguchi</p></li><li class="paper"><small>2024 · FungiCLEF</small>
+  <a href="https://ceur-ws.org/Vol-3740/paper-195.pdf">OpenWGAN-GP for Fine-Grained Open-Set Fungi Classification <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Jack N. Etheredge</p></li><li class="paper"><small>2024 · FungiCLEF</small>
+  <a href="https://ceur-ws.org/Vol-3740/paper-209.pdf">Say No to the Poisonous Fungi: An Effective Strategy for Reducing 0-1 Cost in FungiCLEF2024 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Bao-Feng Tan, Yang-Yang Li, Peng Wang, Lin Zhao, Xiu-Shen Wei</p></li><li class="paper"><small>2024 · FungiCLEF</small>
+  <a href="https://ceur-ws.org/Vol-3740/paper-212.pdf">Poison-Aware Open-Set Fungi Classification: Reducing the Risk of Poisonous Confusion <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Stefan Wolf, Philipp Thelen, Jürgen Beyerer</p></li></ul>
+  <a class="all-papers" href="../../publications.html#year-2024">All 2024 papers <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
+<h2 id="record">Original description</h2>
+<p class="notice">Archived from 2024. Dates, registration instructions and external links reflect that edition.</p>
+<div class="legacy"><p></p><img alt="SnakeCLEF" loading="lazy" src="../files/03c725eceb-new-banner-fungi-clef.png"/>
+<h3 id="section-1">Schedule</h3>
+<ul>
+<li><strong>December 2023</strong>: Registration opens for all LifeCLEF challenges <a href="https://clef2024-labs-registration.dei.unipd.it/registrationForm.php">Registration is free of charge</a></li>
+<li><strong>13 March 2024</strong>: Competition Start </li>
+<li><strong>24 May 2024</strong>: Competition Deadline</li>
+<li><strong>31 May 2024</strong>: Deadline for submission of working note papers by participants [CEUR-WS proceedings]</li>
+<li><strong>21 June 2024</strong>: Notification of acceptance of working note papers [CEUR-WS proceedings]</li>
+<li><strong>8 July 2024</strong>: Camera-ready deadline for working note papers.</li>
+<li><strong>9-12 Sept 2024</strong>: CLEF 2024 Grenoble - France</li>
+</ul>
+<p><i>All deadlines are at 11:59 PM CET on a corresponding day unless otherwise noted. The competition organizers reserve the right to update the contest timeline if they deem it necessary.</i></p>
+<h3 id="section-2">Results
+</h3><p><b>All teams that provided a runnable code were scored, and their scores are available on <a href="https://huggingface.co/spaces/BVRA/FungiCLEF2024">HuggingFace</a>.<br/>
+Official competition results are listed in the Private and Public leaderboards, respectively.</b></p>
+<ul>
+<li><b>The 1st place team: IES </b>(<i>Stefan Wolf, Philipp Thelen and Jürgen Beyerer</i>)</li>
+<li>The 2nd place team: jack-etheredge(<i>Jack Etheredge</i>)</li>
+<li>The 3rd place team: upupup (<i>Bao-Feng Tan, Yang-Yang Li, Peng Wang, Lin Zhao and Xiu-Shen Wei</i>)</li>
+</ul>
+<h4 id="section-3">Private Leaderboard Evaluation</h4>
+<p> (orange = baseline)<br/>
+<img alt="Track1-Score" loading="lazy" src="../files/0db28fe13a-FungiCLEF-Track1.png"/><img alt="Track2-Score" loading="lazy" src="../files/38fb229612-FungiCLEF-Track2.png"/><img alt="Track3-Score" loading="lazy" src="../files/efd30fac9f-FungiCLEF-Track3.png"/></p>
+<h3 id="section-4">Motivation</h3>
+<p>Automatic recognition of fungi species aids mycologists, citizen scientists, and nature enthusiasts in identifying species in the wild while supporting the collection of valuable biodiversity data. To be effective on a large scale, such as in popular citizen science projects, it needs to efficiently predict species with limited resources and handle many classes, some of which have just a few recorded observations. Additionally, rare species are often excluded from training, making it difficult for AI-powered tools to recognize them. Based on our measurements, we recognized that about 20\% of all verified observations (20,000) involve rare or under-recorded species, highlighting the need to accurately identify these species.</p>
+<h3 id="section-5">Task Description</h3>
+<p>Given the set of real fungi species observations and corresponding metadata, the goal of the task is to create a classification model that returns a ranked list of predicted species for each observation (multiple photographs of the same individual + geographical location). </p>
+<p><b>The classification model must fit limits for memory footprint and a prediction time limit (120 minutes) within a given HuggingFace server instance (Nvidia T4 small 4vCPU, 15GB RAM, 16GB VRAM).</b></p>
+<p><b>Note</b>: <i>Since the test set contains multiple out-of-the-scope classes. The solution has to handle such classes.</i></p>
+<h3 id="section-6">Participation requirements</h3>
+<ul>
+<li> 1. Subscribe to CLEF (LifeCLEF – FungiCLEF2024 task) by filling out this <a href="https://clef2024-labs-registration.dei.unipd.it/">form.</a></li>
+<li> 2. Submit your solution before the competition deadline. <a href="https://huggingface.co/spaces/BVRA/FungiCLEF2024"><b>More info on a HuggingFace competition platform.</b></a><br/>
+</li>
+</ul>
+<h3 id="section-7"> Publication Track</h3>
+<p>All registered participants are encouraged to submit a working-note paper to peer-reviewed LifeCLEF proceedings (CEUR-WS) after the competition ends.<br/>
+This paper must provide sufficient information to reproduce the final submitted runs.</p>
+<p><b>Only participants who submitted a working-note paper will be part of the officially published ranking used for scientific communication.</b></p>
+<p>The results of the campaign appear in the working notes proceedings published by CEUR Workshop Proceedings (<a href="https://www.CEUR-WS.org">CEUR-WS.org</a>).<br/>
+Selected contributions among the participants will be invited for publication in the Springer Lecture Notes in Computer Science (LNCS) the following year.</p>
+<p>For detailed instructions, please refer to <a href="https://drive.google.com/file/d/1EK4PHw3OpEPwRG488RQDrKqiONlUNhWH/view?usp=sharing">SUBMISSION INSTRUCTIONS</a>. </p>
+<p>A summary of the most important points:</p>
+<ul>
+<li>All participating teams with at least one graded submission, regardless of the score, should submit a CEUR working notes paper. </li>
+<li>Submission of reports is done through <a href="https://easychair.org/conferences/?conf=clef2024">EasyChair</a> – please <b>make absolutely sure</b> that the <b>author (names and order), title, and affiliation</b> information you provide in EasyChair match the submitted PDF exactly
+</li><li>Deadline for the submission of initial CEUR-WS Working Notes Papers (for the peer-review process): <b>31 May 2024</b></li>
+<li>Deadline for the submission of Camera Ready CEUR-WS Working Notes Papers:: <b>8 July 2024</b></li>
+<li>Templates are available <a href="https://drive.google.com/file/d/1KPW1f5DBqZ7kX3CnMXgEQ9gSSSAul1KG/view?usp=sharing">here</a></li>
+<li>Working Notes Papers should cite both the LifeCLEF 2024 overview paper as well as the PlantCLEF task overview paper, citation information will be added in the <b>Citations</b> section below as soon as the titles have been finalized.</li>
+</ul>
+<h3 id="section-8">Context</h3>
+<p>This competition is held jointly as part of:</p>
+<ul>
+<li>the <a href="../2024/index.html">LifeCLEF 2024 lab</a> of the <a href="https://clef2024.clef-initiative.eu/">CLEF 2024 conference</a>, and of</li>
+<li>the <a href="https://sites.google.com/view/fgvc11">FGVC11 workshop</a>, organized in conjunction with <a href="https://cvpr.thecvf.com/Conferences/2024">CVPR 2024</a></li>
+</ul>
+<h3 id="section-9">Data</h3>
+<p>The challenge dataset is primarily based on the Danish Fungi 2020 dataset, which contains 295,938 training images belonging to 1,604 species observed mostly in Denmark. All training samples passed an expert validation process, guaranteeing high-quality labels. Rich observation metadata about habitat, substrate, time, location, EXIF, etc., are provided.</p>
+<p>The validation set contains 30,131 observations with 60,832 images and 2,713 species, covering the whole year and including observations collected across all substrate and habitat types.</p>
+<p><b>Using additional data or metadata is permitted!</b></p>
+<div class="scroll-table" tabindex="0"><table>
+<tr>
+<td><b>Image Data</b>
+<ul>
+<li><a href="http://ptak.felk.cvut.cz/plants/DanishFungiDataset/DF20-train_val.tar.gz">Training set - Full size images [~110Gb]</a> </li>
+<li><a href="http://ptak.felk.cvut.cz/plants/DanishFungiDataset/DF20-300px.tar.gz">Training set - Max side size - 300px [~6.5Gb]</a></li>
+<li><a href="http://ptak.felk.cvut.cz/plants/DanishFungiDataset/DF21.tar.gz">Validation set - Full Size images [~50Gb]</a></li>
+<li><a href="http://ptak.felk.cvut.cz/plants/DanishFungiDataset/DF21_300px.tar.gz">Validation set - Max side size - 300px [~2.5Gb]</a></li>
+</ul>
+</td>
+<td><b>Metadata</b>
+<ul>
+<li><a href="http://ptak.felk.cvut.cz/plants/DanishFungiDataset/FungiCLEF2023_train_metadata_PRODUCTION.csv">Training metadata</a> </li>
+<li><a href="http://ptak.felk.cvut.cz/plants/DanishFungiDataset/FungiCLEF2023_val_metadata_PRODUCTION.csv">Validation metadata</a></li>
+</ul>
+</td>
+</tr>
+</table></div>
+<h3 id="section-10">Evaluation process</h3>
+<p>As last year, we will calculate four custom metrics and macro averaged F1 Score and Accuracy. All "unusual metrics" are explained on the competition website. The code is provided on <a href="https://github.com/BohemianVRA/FGVC-Competitions/blob/main/FungiCLEF2023/evaluate.py">GitHub</a>.</p>
+<p>The FungiCLEF 2024 recognition challenge is running with several metrics representing different decision problems, where the goal is to minimize the average empirical loss <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>L</mi></mrow></math> for decisions <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>q</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow></math> over observations <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi></mrow></math> and true labels <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>y</mi></mrow></math>, given a cost function <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>W</mi><mo stretchy="false">(</mo><mi>y</mi><mo>,</mo><mi>q</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mo stretchy="false">)</mo></mrow></math>.<br/>
+<span class="formula" tabindex="0"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>L</mi><mo>=</mo><mstyle displaystyle="true" scriptlevel="0"><mfrac><mrow><mn>1</mn></mrow><mrow><mi>n</mi></mrow></mfrac></mstyle><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><mi>W</mi><mo stretchy="false">(</mo><msub><mi>k</mi><mi>i</mi></msub><mo>,</mo><mi>q</mi><mo stretchy="false">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo stretchy="false">)</mo><mo stretchy="false">)</mo></mrow></math></span></p>
+<p><b>1. Standard Classification with "unknown" category.</b> The first metric is the standard classification error, i.e. the average error of the predicted class.<br/>
+All species not represented in the training set should correctly be classified as an "unknown" category.</p>
+<p>The decision function is simple:  for each observation is simply represented by an identity matrix, i.e.<br/>
+<span class="formula" tabindex="0"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>W</mi><mn>1</mn></msub><mo stretchy="false">(</mo><mi>y</mi><mo>,</mo><mi>q</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mo stretchy="false">)</mo><mo stretchy="false">)</mo><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd><mn>0</mn></mtd><mtd><mtext> if </mtext><mi>q</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mo>=</mo><mi>y</mi></mtd></mtr><mtr><mtd><mn>1</mn></mtd><mtd><mtext> otherwise</mtext></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow></mrow></math></span></p>
+<p><b>2. Cost for confusing edible species for poisonous and vice versa.</b></p>
+<p>Let us have a function <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>d</mi></mrow></math> that indicates dangerous (poisonoius) species as <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>d</mi><mo stretchy="false">(</mo><mi>y</mi><mo stretchy="false">)</mo><mo>=</mo><mn>1</mn></mrow></math> if species <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>y</mi></mrow></math> is poisonois, and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>d</mi><mo stretchy="false">(</mo><mi>y</mi><mo stretchy="false">)</mo><mo>=</mo><mn>0</mn></mrow></math> otherwise.<br/>
+Let us denote <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>c</mi><mtext>PSC</mtext></msub></mrow></math> the cost for poisonous species confusion (if a poisonous observation was misclassified as edible) and  <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>c</mi><mtext>ESC</mtext></msub></mrow></math> the cost for edible species confusion (if an edible observation was misclassified as poisonous).<br/>
+<span class="formula" tabindex="0"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>W</mi><mn>2</mn></msub><mo stretchy="false">(</mo><mi>y</mi><mo>,</mo><mi>q</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mo stretchy="false">)</mo><mo stretchy="false">)</mo><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd><mn>0</mn></mtd><mtd><mtext>if </mtext><mi>d</mi><mo stretchy="false">(</mo><mi>y</mi><mo stretchy="false">)</mo><mo>=</mo><mi>d</mi><mo stretchy="false">(</mo><mi>q</mi><mo stretchy="false">(</mo><mi>y</mi><mo stretchy="false">)</mo><mo stretchy="false">)</mo></mtd></mtr><mtr><mtd><msub><mi>c</mi><mtext>PSC</mtext></msub></mtd><mtd><mtext>if </mtext><mi>d</mi><mo stretchy="false">(</mo><mi>y</mi><mo stretchy="false">)</mo><mo>=</mo><mn>1</mn><mtext> and </mtext><mi>d</mi><mo stretchy="false">(</mo><mi>q</mi><mo stretchy="false">(</mo><mi>y</mi><mo stretchy="false">)</mo><mo stretchy="false">)</mo><mo>=</mo><mn>0</mn></mtd></mtr><mtr><mtd><msub><mi>c</mi><mtext>ESC</mtext></msub></mtd><mtd><mtext>otherwise</mtext></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow></mrow></math></span><br/>
+For the benchmark, we set <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>c</mi><mtext>ESC</mtext></msub><mo>=</mo><mn>1</mn></mrow></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>c</mi><mtext>PSC</mtext></msub><mo>=</mo><mn>100</mn></mrow></math>.</p>
+<p><b>3. A user-focused loss composes of both the classification error and the poisonous/edible confusion.</b></p>
+<p> <span class="formula" tabindex="0"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>L</mi><mn>3</mn></msub><mo>=</mo><munder><mo>∑</mo><mi>i</mi></munder><msub><mi>W</mi><mn>1</mn></msub><mo stretchy="false">(</mo><msub><mi>k</mi><mi>i</mi></msub><mo>,</mo><mi>q</mi><mo stretchy="false">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo stretchy="false">)</mo><mo stretchy="false">)</mo><mo>+</mo><msub><mi>W</mi><mn>2</mn></msub><mo stretchy="false">(</mo><msub><mi>k</mi><mi>i</mi></msub><mo>,</mo><mi>q</mi><mo stretchy="false">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo stretchy="false">)</mo><mo stretchy="false">)</mo></mrow></math></span></p>
+<h3 id="section-11">Other resources</h3>
+<p>For more FungiCLEF-related info, please refer to overview papers from previous editions. Besides, you can check out other competitions from the CLEF-LifeCLEF and CVPR-FGVC workshops.</p>
+<ul>
+<li>Papers describing the <a href="https://openaccess.thecvf.com/content/WACV2022/html/Picek_Danish_Fungi_2020_-_Not_Just_Another_Image_Recognition_Dataset_WACV_2022_paper.html">Danish Fungi dataset</a> and our <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8779018/">Fungi Recognition App.</a></li>
+<li><a href="https://ceur-ws.org/Vol-3497/paper-165.pdf">FungiCLEF2023 Overview Paper</a>, and <a href="https://ceur-ws.org/Vol-3180/paper-157.pdf">FungiCLEF2022 Overview Paper</a></li>
+<li><a href="https://sites.google.com/view/fgvc11">CVPR - FGVC workshop</a> page for more information about the FGVC11 workshop.</li>
+<li><a href="../2024/index.html">LifeCLEF</a> page for more information about LifeCLEF challenges and working notes submission procedure. </li>
+</ul>
+<h3 id="section-12"> Organizers </h3>
+<ul>
+<li><h4 id="section-13">Machine Learning</h4></li>
+<li><a href="https://www.sites.google.com/view/picekl">Lukas Picek</a>, INRIA--Montpellier, France &amp; Dept. of Cybernetics, FAV, University of West Bohemia, Czechia, <a href="mailto:lukaspicek@gmail.com">lukaspicek@gmail.com</a></li>
+<li><a href="https://sulc.github.io">Milan Sulc</a>, Czechia, <a href="mailto:milansulc01@gmail.com">milansulc01@gmail.com</a> </li>
+<li><a href="https://cmp.felk.cvut.cz/~matas/">Jiri Matas</a>, The Center for Machine Perception Dept. of Cybernetics, FEE, Czech Technical University, Czechia, <a href="mailto:matas@cmp.felk.cvut.cz">matas@cmp.felk.cvut.cz</a></li>
+<li><h4 id="section-14">Mycology</h4></li>
+<li><a href="https://globe.ku.dk/staff-list/?pure=en%2Fpersons%2F14882"> Jacob Heilmann-Clausen</a>, Center for Macroecology, Evolution and Climate; University of Copenhagen, Denmark, <a href="mailto:jheilmann-clausen@sund.ku.dk">jheilmann-clausen@sund.ku.dk</a></li>
+</ul>
+<h3 id="section-15">Credits</h3>
+<p></p><a href="https://www.fav.zcu.cz/en/index.html">ZCU-FAV</a>      <a href="https://www.fel.cvut.cz"> <img alt="CTU in Prague" loading="lazy" src="../files/82f91b1ac3-electrical_engeneering.png"/></a>      <a href="https://www.ku.dk/"> <img alt="University of Copenhagen" loading="lazy" src="../files/17210a1fa2-ku_logo_uk_hh.png"/></a>      <a href="https://www.piva-ai.com"> <img alt="PiVa AI" loading="lazy" src="../files/fe31028456-piva_logo.png"/>     </a><a href="https://www.inria.fr/en/"> <img alt="Inria" loading="lazy" src="../files/b380563d44-INRIA_LOGO.jpg"/> </a>
+<h3 id="section-16"> Acknowledgement </h3>
+<p><b>This workshop was supported by the Technology Agency of the Czech Republic, project No. SS05010008 and project No. SS73020004.</b><br/>
+<img alt="TAČR" loading="lazy" src="../files/17e663aa23-Prost-ed-pro-ivot-Programme_red.png"/><img alt="MAMBO" loading="lazy" src="../files/0b5bfaff99-MAMBO_logo.png"/></p></div>
+
+</article>
+</div>
+<div class="wrap adjacent" role="navigation" aria-label="Adjacent editions">
+<a href="../2023/index.html">← LifeCLEF 2023</a>
+<a href="../2025/index.html">LifeCLEF 2025 →</a>
+</div></main>
+<footer><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/mark.svg" width="38" height="38" alt="">LifeCLEF</a> <a href="../../publications.html">Publications</a> <a href="https://www.imageclef.org/LifeCLEF2027">Original LifeCLEF site <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="#main">Back to top ↑</a></div></footer>
+</body></html>

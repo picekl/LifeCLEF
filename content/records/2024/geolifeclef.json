@@ -1,0 +1,52 @@
+{
+  "source": "https://www.imageclef.org/node/317",
+  "name": "GeoLifeCLEF",
+  "sections": [
+    [
+      "section-1",
+      "Schedule"
+    ],
+    [
+      "section-2",
+      "Results"
+    ],
+    [
+      "section-3",
+      "Motivation"
+    ],
+    [
+      "section-4",
+      "How to participate?"
+    ],
+    [
+      "section-5",
+      "Data collection"
+    ],
+    [
+      "section-6",
+      "Observations data"
+    ],
+    [
+      "section-7",
+      "Environmental data"
+    ],
+    [
+      "section-8",
+      "Links"
+    ],
+    [
+      "section-9",
+      "CVPR24 and CLEF24 Context"
+    ],
+    [
+      "section-10",
+      "CEUR Working Notes submission"
+    ],
+    [
+      "section-11",
+      "Credit"
+    ]
+  ],
+  "uploads": [],
+  "html": "<p></p><img alt=\"GeoLifeCLEF\" loading=\"lazy\" src=\"../files/d7f0e1bdd8-banner-geolife-clef.png\"/>\n<h3 id=\"section-1\">Schedule</h3>\n<ul>\n<li><strong>December 2023</strong>: Registration opens for all LifeCLEF challenges <a href=\"https://clef2024-labs-registration.dei.unipd.it/registrationForm.php\">Registration is free of charge</a></li>\n<li><strong>28 February 2024</strong>: Competition Start </li>\n<li><strong>24 May 2024</strong>: Competition Deadline</li>\n<li><strong>31 May 2024</strong>: Deadline for submission of working note papers by participants [CEUR-WS proceedings]</li>\n<li><strong>21 June 2024</strong>: Notification of acceptance of working note papers [CEUR-WS proceedings]</li>\n<li><strong>8 July 2024</strong>: Camera-ready deadline for working note papers.</li>\n<li><strong>9-12 Sept 2024</strong>: CLEF 2024 Grenoble - France</li>\n</ul>\n<p><em>All deadlines are at 11:59 PM CET of the corresponding day unless otherwise stated.</em> </p>\n<p><strong>The competition organizers reserve the right to update the contest timeline if they deem it necessary.</strong></p>\n<h3 id=\"section-2\">Results\n</h3><p><b>All teams that submitted a solution file on a Kaggle and selected runs for private evaluation and their scores are available on <a href=\"https://www.kaggle.com/competitions/geolifeclef-2024\">Kaggle</a>.<br/>\nOfficial competition results are listed on the private and public leaderboards, respectively.</b></p>\n<ul>\n<li><b>The 1st place team: webmaking </b>(<i>Anthony Miyaguchi</i>)</li>\n<li>The 2nd place team: AI2Lab(<i>Yichia Chen, Tai Peng, Weihua Li and Chu-Song Chen</i>)</li>\n<li>The 3rd place team: Miss Qiu (<i>Haixu Liu, Zerui Tao, Penghao Jiang, Qiuzhuang Sun and Muyan Wan</i>)</li>\n</ul>\n<h3 id=\"section-3\">Motivation</h3>\n<p>Predicting plant species composition and its change in space and time at a fine resolution is useful for many biodiversity management and conservation scenarios, improving species identification and inventory tools, and educational purposes.<br/>\nThis challenge aims to predict plant species in a given location and time using various possible predictors: satellite images and time series, climatic time series, and other rasterized environmental data: land cover, human footprint, bioclimatic, and soil variables.<br/>\nTo do so, we provide a large-scale training set of about 5M plant occurrences in Europe (single-label, presence-only data) as well as a validation set of about 5K plots and a test set with 20K plots, with all the present species (multi-label, presence-absence data).<br/>\nThe difficulties of the challenge include multi-label learning from single positive labels, strong class imbalance, multi-modal learning, and large-scale.<br/>\n</p><img alt=\"GeoLifeCLEF2024\" loading=\"lazy\" src=\"../files/a2c8ad69e7-GeoLifeCLEF2024.png\"/>\n<h3 id=\"section-4\">How to participate?</h3>\n<p>1. Subscribe to CLEF (GeoLifeCLEF task) by filling this <a href=\"https://clef2024-labs-registration.dei.unipd.it/registrationForm.php\"> form</a><br/>\n2. Go to the Kaggle's GeoLifeCLEF 2024 challenge page and compete: <a href=\"https://www.kaggle.com/competitions/geolifeclef-2024/\"> Kaggle challenge</a> </p>\n<h3 id=\"section-5\">Data collection</h3>\n<p>The training data comprises <strong>species observations</strong> and <strong>environmental data</strong>. Below, we explain the data in detail.</p>\n<h4 id=\"section-6\">Observations data</h4>\n<p>The species related <strong>training data</strong> comprises:</p>\n<ol>\n<li><strong>Presence-Absence (PA) surveys</strong>: including around 90 thousand surveys with roughly 10,000 species of the European flora.  The presence-absence data (PA) is provided to compensate for the problem of false-absences of PO data and calibrate models to avoid associated biases.</li>\n<li><strong>Presence-Only (PO) occurrences</strong>: combines around five million observations from numerous datasets gathered from the Global Biodiversity Information Facility (GBIF, <a href=\"http://www.gbif.org\">www.gbif.org</a>). This data constitutes the larger piece of the training data and covers all countries of our study area, but it has been sampled opportunistically (without standardized sampling protocol), leading to various sampling biases. The local absence of a species among PO data doesn't mean it is truly absent. An observer might not have reported it because it was difficult to \"see\" it at this time of the year, to identify it as not a monitoring target, or just unattractive.</li>\n</ol>\n<p>There are two CSVs with species occurrence data on the Seafile available for training. The detailed description is provided again on <strong>SeaFile</strong> in separate ReadME files in relevant folders.</p>\n<ul>\n<li>The PO metadata are available in <i>PresenceOnlyOccurences/GLC24_PO_metadata_train.csv</i>.</li>\n<li>The PA metadata are available in <i>PresenceAbsenceSurveys/GLC24_PA_metadata_train.csv</i>.</li>\n</ul>\n<h4 id=\"section-7\">Environmental data</h4>\n<p>Besides species data, we provide spatialized geographic and environmental data as additional input variables (see Figure 1). More precisely, For each species observation location, we provide:</p>\n<ol>\n<li><strong>Satellite image patches</strong>: 3-band (RGB) and 1-band (NIR) 128x128 images at 10m resolution.</li>\n<li><strong>Satellite time series</strong>: Up to 20 years of values for six satellite bands (R, G, B, NIR, SWIR1, and SWIR2).</li>\n<li><strong>Environmental rasters</strong> Various climatic, pedologic, land use, and human footprint variables at the European scale. We provide scalar values, time-series, and original rasters from which you may extract local 2D images.</li>\n</ol>\n<p>There are three separate folders with the relevant data on the Seafile available for training. The detailed description is provided below and again on <strong>SeaFile</strong> in separate \"Readme\" files in relevant folders.</p>\n<h4 id=\"section-8\">Links</h4>\n<p>❗<strong><a href=\"https://lab.plantnet.org/seafile/d/bdb829337aa44a9489f6/\">New Seafile repository</a></strong>❗: repository containing all the data. To optimize download times, see the section <strong>data downloading</strong> at the bottom of this page.</p>\n<p>❗<strong><a href=\"https://github.com/plantnet/GLC\">GLC GitHub repository</a></strong>❗: Useful codes to manipulate data with simple data loaders, examples, and sample data. More dataloaders can be added after the challenge starts. </p>\n<p></p><a href=\"https://filedn.com/ltHjVlFrSfSJL1S4hXqqTzy/Figure.jpg\">External image</a>\n<h3 id=\"section-9\">CVPR24 and CLEF24 Context</h3>\n<p><strong>This competition is held jointly as part of:</strong></p>\n<ul>\n<li>the <a href=\"../2024/index.html\">LifeCLEF 2024</a> lab of the <a href=\"http://clef2024.clef-initiative.eu\">CLEF 2024</a> conference, and of</li>\n<li>the <a href=\"https://sites.google.com/view/fgvc11\">FGVC11</a> workshop organized in conjunction with <a href=\"http://cvpr.thecvf.com\">CVPR 2024</a> conference.<br/></li>\n</ul>\n<p><em>Being part of scientific research, the participants are encouraged to participate to both events.<br/>\nIn particular, only participants who submitted a working note paper to LifeCLEF (see below) will be part of the officially published ranking used for scientific communication.</em></p>\n<h3 id=\"section-10\">CEUR Working Notes submission</h3>\n<p>For detailed instructions, please refer to <a href=\"https://drive.google.com/file/d/1EK4PHw3OpEPwRG488RQDrKqiONlUNhWH/view?usp=sharing\">SUBMISSION INSTRUCTIONS</a>. </p>\n<p>A summary of the most important points:</p>\n<ul>\n<li>All participating teams with at least one graded submission, regardless of the score, should submit a CEUR working notes paper. </li>\n<li>Submission of reports is done through <a href=\"https://easychair.org/conferences/?conf=clef2024\">EasyChair</a> – please <b>make absolutely sure</b> that the <b>author (names and order), title, and affiliation</b> information you provide in EasyChair match the submitted PDF exactly\n</li><li>Deadline for the submission of initial CEUR-WS Working Notes Papers (for the peer-review process): <b>31 May 2024</b></li>\n<li>Deadline for the submission of Camera Ready CEUR-WS Working Notes Papers:: <b>8 July 2024</b></li>\n<li>Templates are available <a href=\"https://drive.google.com/file/d/1KPW1f5DBqZ7kX3CnMXgEQ9gSSSAul1KG/view?usp=sharing\">here</a></li>\n<li>Working Notes Papers should cite both the LifeCLEF 2024 overview paper as well as the PlantCLEF task overview paper, citation information will be added in the <b>Citations</b> section below as soon as the titles have been finalized.</li>\n</ul>\n<h3 id=\"section-11\">Credit</h3>\n<p><b>This project has received funding from the European Union’s Horizon research and innovation program under grant agreement No 101060639 (MAMBO project) and No 101060693 (GUARDEN project).</b><br/>\n</p><br/>\n<img alt=\"GUARDEN\" loading=\"lazy\" src=\"../files/8ebbb81dfa-GUARDEN.LOGO_.webp\"/> <img alt=\"MAMBO\" loading=\"lazy\" src=\"../files/0b5bfaff99-MAMBO_logo.png\"/><br/>"
+}

@@ -1,0 +1,2319 @@
+[
+  {
+    "year": 2026,
+    "title": "Overview of LifeCLEF 2026: AI Challenges for Biodiversity Understanding and Ecosystem Management",
+    "url": "https://doi.org/10.1007/978-3-032-39150-6_31",
+    "authors": "Lukáš Picek, Lukáš Adam, Stefan Kahl, Robert Bossy, Laura Chrobak, Hervé Goëau, Kostas Papafitsoros, Holger Klinck, Willem-Pier Vellinga, Robert Planqué, Tom Denton, Kevin Barnard, Claire Nédellec, Louise Deléger, Marine Courtin, Giulio Martellucci, Ilyass Moummad, Fabrice Vinatier, Pierre Bonnet, Alexis Joly",
+    "task": null,
+    "kind": "Lab overview"
+  },
+  {
+    "year": 2026,
+    "title": "LifeCLEF 2026 Teaser: AI Challenges for Biodiversity Understanding and Ecosystem Management",
+    "url": "https://doi.org/10.1007/978-3-032-21321-1_39",
+    "authors": "Alexis Joly, Lukáš Picek, Stefan Kahl, Hervé Goëau, Lukáš Adam, Robert Bossy, Kostas Papafitsoros, Vojtěch Čermák, Holger Klinck, Willem-Pier Vellinga, Robert Planqué, Tom Denton, Laura Chrobak, Kevin Barnard, Claire Nédellec, Louise Deléger, Marine Courtin, Giulio Martellucci, Fabrice Vinatier, Pierre Bonnet",
+    "task": null,
+    "kind": "ECIR preview"
+  },
+  {
+    "year": 2026,
+    "title": "Overview of AnimalCLEF 2026: Discovery and Re-identification of Individual Animals",
+    "authors": "Lukáš Adam, Kostas Papafitsoros, Dean A. Williams, Daniella Biffi, Lukas Picek",
+    "url": "https://ceur-ws.org/Vol-4283/paper316.pdf",
+    "task": "AnimalCLEF"
+  },
+  {
+    "year": 2026,
+    "title": "Overview of BirdCLEF+ 2026: Acoustic Species Identification in the Pantanal, South America",
+    "authors": "Stefan Kahl, Tom Denton, Larissa Sayuri Moreira Sugai, Liliana Piatti, Wener Hugo Arruda Moreno, Mariana Motti Barbosa, Maximilian Eibl, Carolline Zatta Fieker, Carolina Martins Garcia, Daiene Louveira Hokama Sousa, João Emílio de Almeida Júnior, Ryan Christopher Kridler, Mario Lasseck, Alyson Vieira de Melo, Henning Müller, Matheus de Oliveira Neves, Matheus Gonçalves dos Reis, Lucas Korzune Sampaio Teles, Karl-L. Schuchmann, José Luiz Massao Moreira Sugai, Kirk Thiago Pedroso Azevedo, Priscila do Nascimento Lopes, Marinez Isaac Marques, Holger Klinck, Hervé Glotin, Hervé Goëau, Willem-Pier Vellinga, Robert Planqué, Alexis Joly",
+    "url": "https://ceur-ws.org/Vol-4283/paper317.pdf",
+    "task": "BirdCLEF+"
+  },
+  {
+    "year": 2026,
+    "title": "Overview of FathomNetCLEF 2026: Positive-Unlabeled Object Detection in Marine Images",
+    "authors": "Laura Chrobak, Kevin Barnard, Kakani Katija",
+    "url": "https://ceur-ws.org/Vol-4283/paper318.pdf",
+    "task": "FathomNetCLEF"
+  },
+  {
+    "year": 2026,
+    "title": "Overview of PestCLEF 2026: Knowledge Graph Extraction from Plant Health Literature",
+    "authors": "Robert Bossy, Marine Courtin, Louise Deléger, Xinzhi Yao, Claire Nédellec",
+    "url": "https://ceur-ws.org/Vol-4283/paper319.pdf",
+    "task": "PestCLEF"
+  },
+  {
+    "year": 2026,
+    "title": "Overview of PlantCLEF 2026: Identify Multi-species Plants in Images of Vegetation Plots",
+    "authors": "Giulio Martellucci, Ilyass Moummad, Hervé Goëau, Pierre Bonnet, Fabrice Vinatier, Alexis Joly",
+    "url": "https://ceur-ws.org/Vol-4283/paper320.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2026,
+    "title": "CPU-Constrained Multi-Signal Pipeline for Bioacoustic Wildlife Monitoring: BirdCLEF+ 2026 Working Note",
+    "authors": "Meryem Altundal",
+    "url": "https://ceur-ws.org/Vol-4283/paper321.pdf",
+    "task": "BirdCLEF+"
+  },
+  {
+    "year": 2026,
+    "title": "Leveraging Public Resources as a Late Entrant in BirdCLEF+ 2026: An Empirical Study of Embedding-Space Ensemble Diversity and Its Limits",
+    "authors": "Edidiong-Abasi Ita Anwanane",
+    "url": "https://ceur-ws.org/Vol-4283/paper322.pdf",
+    "task": "BirdCLEF+"
+  },
+  {
+    "year": 2026,
+    "title": "Listening to the Pantanal: Runtime-Constrained Distillation and Diversity-Aware Ensembling for BirdCLEF+ 2026",
+    "authors": "Rashmi Banthia, Stefano Morelli, Aman Kapoor",
+    "url": "https://ceur-ws.org/Vol-4283/paper323.pdf",
+    "task": "BirdCLEF+"
+  },
+  {
+    "year": 2026,
+    "title": "TaxaMoE: Taxa-Conditional Mixture of Experts for Multi-Taxa Passive Acoustic Monitoring in the Pantanal Wetlands",
+    "authors": "Kritika Benjwal",
+    "url": "https://ceur-ws.org/Vol-4283/paper324.pdf",
+    "task": "BirdCLEF+"
+  },
+  {
+    "year": 2026,
+    "title": "Decoupled Pipeline with Proposal Reranking and Score Fusion for Positive-Unlabeled Marine Species Detection",
+    "authors": "Robert James Brock, Sebastian Maximilian Krupa, Jason Kahei Tam",
+    "url": "https://ceur-ws.org/Vol-4283/paper325.pdf",
+    "task": "FathomNetCLEF"
+  },
+  {
+    "year": 2026,
+    "title": "Frozen-Detector Cluster-Level Late Fusion for Positive-Unlabeled Marine Object Detection",
+    "authors": "Bo-An Chen, Pin-Hao Shen, Yi-Yu Hsu",
+    "url": "https://ceur-ws.org/Vol-4283/paper326.pdf",
+    "task": "FathomNetCLEF"
+  },
+  {
+    "year": 2026,
+    "title": "Species-Specific Multi-Stage Clustering for Animal Re-ID",
+    "authors": "Bo-An Chen, Pin-Hao Shen, Yi-Yu Hsu",
+    "url": "https://ceur-ws.org/Vol-4283/paper327.pdf",
+    "task": "AnimalCLEF"
+  },
+  {
+    "year": 2026,
+    "title": "Adaptive Quadrat-Domain Fine-Tuning and Plot-Level Frequency Aggregation for PlantCLEF 2026",
+    "authors": "Haitong Chen",
+    "url": "https://ceur-ws.org/Vol-4283/paper328.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2026,
+    "title": "A Prototype-Constrained Discovery Clustering System for AnimalCLEF 2026",
+    "authors": "Weiyi Chen, Dongrun Cao",
+    "url": "https://ceur-ws.org/Vol-4283/paper329.pdf",
+    "task": "AnimalCLEF"
+  },
+  {
+    "year": 2026,
+    "title": "Class Interaction as Domain Recalibration: A Variance-Aware Sound-Event-Detection Pipeline for BirdCLEF+ 2026",
+    "authors": "Yannan Chen",
+    "url": "https://ceur-ws.org/Vol-4283/paper330.pdf",
+    "task": "BirdCLEF+"
+  },
+  {
+    "year": 2026,
+    "title": "Rank Before Fusion: A Calibration-Robust Three-Branch Bioacoustic Ensemble for BirdCLEF+ 2026",
+    "authors": "Jingwei Cheng, Jinhao Zhao, Runlai Ran, Xiaojie Yuan, Yihang Wang",
+    "url": "https://ceur-ws.org/Vol-4283/paper331.pdf",
+    "task": "BirdCLEF+"
+  },
+  {
+    "year": 2026,
+    "title": "Anchored Graph Clustering with Local Feature Matching for AnimalCLEF 2026",
+    "authors": "Gilles Colling",
+    "url": "https://ceur-ws.org/Vol-4283/paper332.pdf",
+    "task": "AnimalCLEF"
+  },
+  {
+    "year": 2026,
+    "title": "Offline Soundscape Validation and Rank-Blended CNN Ensembles for BirdCLEF+ 2026",
+    "authors": "Gilles Colling",
+    "url": "https://ceur-ws.org/Vol-4283/paper333.pdf",
+    "task": "BirdCLEF+"
+  },
+  {
+    "year": 2026,
+    "title": "Perch-Distilled ProtoSSM with Rigorous Post-Processing: A Case Study on BirdCLEF+ 2026",
+    "authors": "Yifei Deng, Shane Deng",
+    "url": "https://ceur-ws.org/Vol-4283/paper334.pdf",
+    "task": "BirdCLEF+"
+  },
+  {
+    "year": 2026,
+    "title": "Unifying State Space Models and Deep Audio Embeddings with Circadian-Ecological Priors for Bioacoustic Monitoring",
+    "authors": "Dhruv Pai Dukle",
+    "url": "https://ceur-ws.org/Vol-4283/paper335.pdf",
+    "task": "BirdCLEF+"
+  },
+  {
+    "year": 2026,
+    "title": "Calibrated Similarity and Graph Clustering for Open-Set Animal Re-Identification",
+    "authors": "Mohamed Elbassat, Seifeldin Elkerdany, Mohamed Elbialy, Gamal Abouelhamd, Jana Ghoneim, Assem Elkady, Mohamed Elboraay, Nelly Semenova",
+    "url": "https://ceur-ws.org/Vol-4283/paper336.pdf",
+    "task": "AnimalCLEF"
+  },
+  {
+    "year": 2026,
+    "title": "Multi-Scale ViT Inference with Habitat-Fit Priors and kNN Retrieval for Multi-Species Plant Identification",
+    "authors": "Alper Erten, Murilo Gustineli, Adrian Cheung",
+    "url": "https://ceur-ws.org/Vol-4283/paper337.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2026,
+    "title": "GREBE: A near-training-free, class-extensible scorer for passive acoustic monitoring under vocabulary and domain shift",
+    "authors": "Jack N. Etheredge",
+    "url": "https://ceur-ws.org/Vol-4283/paper338.pdf",
+    "task": "BirdCLEF+"
+  },
+  {
+    "year": 2026,
+    "title": "Rapid Exploration of Foundation Models and Supervised Contrastive Learning for Open-Set Individual Animal Discovery",
+    "authors": "Xiuxi Fan",
+    "url": "https://ceur-ws.org/Vol-4283/paper339.pdf",
+    "task": "AnimalCLEF"
+  },
+  {
+    "year": 2026,
+    "title": "Cross-Mutated Semi-Supervised Learning and Selective State-Space Fusion for BirdCLEF+ 2026 Soundscape Recognition",
+    "authors": "Musa Tur Farazi, Nufayer Jahan Reza",
+    "url": "https://ceur-ws.org/Vol-4283/paper340.pdf",
+    "task": "BirdCLEF+"
+  },
+  {
+    "year": 2026,
+    "title": "Quantifying Domain Shift in Foundation Models for Ground Vegetation Imagery",
+    "authors": "Stephen Foy, Simon McLoughlin",
+    "url": "https://ceur-ws.org/Vol-4283/paper341.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2026,
+    "title": "Marine-Domain Semantic Transfer for Object Detection under Incomplete Annotations",
+    "authors": "Grzegorz Harańczyk",
+    "url": "https://ceur-ws.org/Vol-4283/paper342.pdf",
+    "task": "FathomNetCLEF"
+  },
+  {
+    "year": 2026,
+    "title": "Knowledge Graph Extraction from Agricultural Pest Documents: A BiomedBERT Pipeline with NER and Relation",
+    "authors": "Hemeci Alin-Andrei",
+    "url": "https://ceur-ws.org/Vol-4283/paper343.pdf",
+    "task": "PestCLEF"
+  },
+  {
+    "year": 2026,
+    "title": "Frozen Taxonomy Projection and Conservative LTR method for FathomNetCLEF 2026",
+    "authors": "Qingbiao Hu, Zhongyuan Han",
+    "url": "https://ceur-ws.org/Vol-4283/paper344.pdf",
+    "task": "FathomNetCLEF"
+  },
+  {
+    "year": 2026,
+    "title": "Beyond Domain Shift: A Three-Tier Diagnostic Framework for Multi-Species Plant Identification in Vegetation Quadrats",
+    "authors": "Hamza Ahmed Ishrat, Sue Han Lee",
+    "url": "https://ceur-ws.org/Vol-4283/paper345.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2026,
+    "title": "Lexicon Engineering and Gradient Boosting for Plant Pest Relation Extraction",
+    "authors": "Lev Kokovkin",
+    "url": "https://ceur-ws.org/Vol-4283/paper346.pdf",
+    "task": "PestCLEF"
+  },
+  {
+    "year": 2026,
+    "title": "Species-Aware Metric Graph Clustering for Animal Re-Identification and Discovery at AnimalCLEF 2026",
+    "authors": "Biao Liu, Zhongyuan Han, Zihao Liang",
+    "url": "https://ceur-ws.org/Vol-4283/paper347.pdf",
+    "task": "AnimalCLEF"
+  },
+  {
+    "year": 2026,
+    "title": "Partial-Label Evaluation of Prototype Networks with Temporal Aggregation in BirdCLEF+ 2026",
+    "authors": "Tsz Chai Alan Liu",
+    "url": "https://ceur-ws.org/Vol-4283/paper348.pdf",
+    "task": "BirdCLEF+"
+  },
+  {
+    "year": 2026,
+    "title": "What Moves, and What Misleads, the BirdCLEF+ 2026 Leaderboard: An Empirical Study Behind a 13th Place Multi-Taxon Soundscape System",
+    "authors": "Guanrui Lu, Ethan Tsai",
+    "url": "https://ceur-ws.org/Vol-4283/paper349.pdf",
+    "task": "BirdCLEF+"
+  },
+  {
+    "year": 2026,
+    "title": "Mixup Consistency Regularization for Noise-Robust Bioacoustic Classification for BirdCLEF 2026",
+    "authors": "Antoine Masquelier",
+    "url": "https://ceur-ws.org/Vol-4283/paper350.pdf",
+    "task": "BirdCLEF+"
+  },
+  {
+    "year": 2026,
+    "title": "Contextual Multi-Label Identification of Plant Species in Multi-Species Plots",
+    "authors": "Andrea Menco-Tovar, Jairo E. Serrano, Juan Carlos Martinez-Santos, Edwin Puertas",
+    "url": "https://ceur-ws.org/Vol-4283/paper351.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2026,
+    "title": "Optimising the Measurable Layer: An Autonomous Agentic Workflow for BirdCLEF+ 2026 and Its Failure Modes",
+    "authors": "Venkata Pushpak Teja Menta",
+    "url": "https://ceur-ws.org/Vol-4283/paper352.pdf",
+    "task": "BirdCLEF+"
+  },
+  {
+    "year": 2026,
+    "title": "Can Tokens Compete? Token Representations against Supervised CNN Backbones for BirdCLEF+ 2026",
+    "authors": "Anthony Miyaguchi, Murilo Gustineli, Adrian Cheung",
+    "url": "https://ceur-ws.org/Vol-4283/paper353.pdf",
+    "task": "BirdCLEF+"
+  },
+  {
+    "year": 2026,
+    "title": "Vision-Language Guided Plant Localization for Multi-Label Species Prediction in Quadrat Images",
+    "authors": "Desmond Khai Tie Oh, Abel Yu Hao Chai, Sue Han Lee",
+    "url": "https://ceur-ws.org/Vol-4283/paper354.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2026,
+    "title": "Positive-Unlabeled Marine Object Detection with Class Mapping and CatBoost Reranking",
+    "authors": "Junwei Peng, Xingrun Wang, Zhongyuan Han",
+    "url": "https://ceur-ws.org/Vol-4283/paper355.pdf",
+    "task": "FathomNetCLEF"
+  },
+  {
+    "year": 2026,
+    "title": "Exploration of Unsupervised Segmentation as a Foundation for Vision Graph Neural Networks in Individual Animal Re-Identification",
+    "authors": "Sinan Pourazari",
+    "url": "https://ceur-ws.org/Vol-4283/paper356.pdf",
+    "task": "AnimalCLEF"
+  },
+  {
+    "year": 2026,
+    "title": "BioNLP412: Knowledge Graph Extraction on Plant Pests from Web Documents",
+    "authors": "Mihai Radu Radulescu, Tudor Gabriel Arabagiu",
+    "url": "https://ceur-ws.org/Vol-4283/paper357.pdf",
+    "task": "PestCLEF"
+  },
+  {
+    "year": 2026,
+    "title": "Fine-Tuning of BioCLIP 2.5 with Taxonomic Heads for Multi-Species Plant Identification",
+    "authors": "Arjun Raj, Manindra de Mel, Razeen Wasif, William Brake",
+    "url": "https://ceur-ws.org/Vol-4283/paper358.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2026,
+    "title": "Perch-Embedding Sequence Models and Rank Fusion for BirdCLEF+ 2026 Multi-Taxa Sound Identification",
+    "authors": "Zhengyang Ren",
+    "url": "https://ceur-ws.org/Vol-4283/paper359.pdf",
+    "task": "BirdCLEF+"
+  },
+  {
+    "year": 2026,
+    "title": "Bridging Single-Label Training and Multi-Label Inference with Vision Transformers for Vegetation Monitoring",
+    "authors": "Carolin A. Rickert, Tobias Haar",
+    "url": "https://ceur-ws.org/Vol-4283/paper360.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2026,
+    "title": "Lineage-Aware Markov Partition Refinement for Multi-Species Animal Re-Identification",
+    "authors": "Hanif Noer Rofiq",
+    "url": "https://ceur-ws.org/Vol-4283/paper361.pdf",
+    "task": "AnimalCLEF"
+  },
+  {
+    "year": 2026,
+    "title": "Sree Krishna S at PestCLEF 2026 : Knowledge Graph Extraction from Plant Pest Documents Using BioBERT-based NER and Marker-based Relation Classification",
+    "authors": "Sree Krishna S, Varghese K James, Sujith M, Prabavathy Balasundaram",
+    "url": "https://ceur-ws.org/Vol-4283/paper362.pdf",
+    "task": "PestCLEF"
+  },
+  {
+    "year": 2026,
+    "title": "Bioacoustic Species Detection at Scale: A Multi-Model Ensemble Approach with Taxonomic Consistency for BirdCLEF 2026",
+    "authors": "Renuka Shanmugam",
+    "url": "https://ceur-ws.org/Vol-4283/paper363.pdf",
+    "task": "BirdCLEF+"
+  },
+  {
+    "year": 2026,
+    "title": "Auditing Perch V2 in BirdCLEF++ 2026: An eBird Coverage Limit and No Detectable Hard-Selection Headroom",
+    "authors": "Haochen Shi",
+    "url": "https://ceur-ws.org/Vol-4283/paper364.pdf",
+    "task": "BirdCLEF+"
+  },
+  {
+    "year": 2026,
+    "title": "Hybrid Retrieval-Guided Knowledge Graph Extraction with Precision Repair for PestCLEF 2026",
+    "authors": "Seine A. Shintani",
+    "url": "https://ceur-ws.org/Vol-4283/paper365.pdf",
+    "task": "PestCLEF"
+  },
+  {
+    "year": 2026,
+    "title": "DS@GT ARC at AnimalCLEF 2026: Species-Aware Graph Construction for Multi-Species Animal Re-Identification",
+    "authors": "Evan Sinclair Smith, Anthony Miyaguchi, Snigdha Palamari, Danté Evangelista",
+    "url": "https://ceur-ws.org/Vol-4283/paper366.pdf",
+    "task": "AnimalCLEF"
+  },
+  {
+    "year": 2026,
+    "title": "Matching the Baseline, and Why That Is Worth Writing About: A Post-Mortem of an AnimalCLEF 2026 Re-Identification Pipeline",
+    "authors": "Deepak Swaroop, Veena Thenkanidiyoor, Dileep A. D.",
+    "url": "https://ceur-ws.org/Vol-4283/paper368.pdf",
+    "task": "AnimalCLEF"
+  },
+  {
+    "year": 2026,
+    "title": "Public-Kernel Monoculture and Final-Selection Discipline in BirdCLEF+ 2026: A Negative-Results and Reproducibility Study",
+    "authors": "Alexandru Tanasel",
+    "url": "https://ceur-ws.org/Vol-4283/paper369.pdf",
+    "task": "BirdCLEF+"
+  },
+  {
+    "year": 2026,
+    "title": "Public Leaderboards Are Not Deployment Tests: A Reproducible CPU-Only Robustness Audit for BirdCLEF+ 2026",
+    "authors": "Mathieu Weill",
+    "url": "https://ceur-ws.org/Vol-4283/paper370.pdf",
+    "task": "BirdCLEF+"
+  },
+  {
+    "year": 2026,
+    "title": "A Species-Wise Clustering Pipeline with Salamander Edge Reliability Learning for AnimalCLEF 2026",
+    "authors": "Fuchuan Ye, Xingrun Wang, Kaiyi Li, Zhongyuan Han",
+    "url": "https://ceur-ws.org/Vol-4283/paper371.pdf",
+    "task": "AnimalCLEF"
+  },
+  {
+    "year": 2026,
+    "title": "Global Embeddings, Local Feature Matching, and Adaptive Validation Overfitting in Animal Re-Identification",
+    "authors": "Maayan Yesharim, Yoav Ram",
+    "url": "https://ceur-ws.org/Vol-4283/paper372.pdf",
+    "task": "AnimalCLEF"
+  },
+  {
+    "year": 2026,
+    "title": "FAU CAAI at FathomNetCLEF 2026: Multi-Architecture Ensembling with Distribution-Aware Test-Time Augmentation",
+    "authors": "Dan Zimmerman, Shruti Shukla, George Sklivanitis",
+    "url": "https://ceur-ws.org/Vol-4283/paper373.pdf",
+    "task": "FathomNetCLEF"
+  },
+  {
+    "year": 2025,
+    "title": "Overview of LifeCLEF 2025: Challenges on Species Presence Prediction and Identification, and Individual Animal Identification",
+    "url": "https://doi.org/10.1007/978-3-032-04354-2_19",
+    "authors": "Lukáš Picek, Stefan Kahl, Hervé Goëau, Lukáš Adam, Théo Larcher, Cesar Leblanc, Maximilien Servajean, Klára Janoušková, Jiří Matas, Vojtěch Čermák, Kostas Papafitsoros, Robert Planqué, Willem-Pier Vellinga, Holger Klinck, Tom Denton, Juan Sebastián Cañas, Giulio Martellucci, Fabrice Vinatier, Pierre Bonnet, Alexis Joly",
+    "task": null,
+    "kind": "Lab overview"
+  },
+  {
+    "year": 2025,
+    "title": "LifeCLEF 2025 Teaser: Challenges on Species Presence Prediction and Identification, and Individual Animal Identification",
+    "url": "https://doi.org/10.1007/978-3-031-88720-8_57",
+    "authors": "Alexis Joly, Lukáš Picek, Stefan Kahl, Hervé Goëau, Lukáš Adam, Christophe Botella, Maximilien Servajean, Diego Marcos, Cesar Leblanc, Théo Larcher, Jiří Matas, Klára Janoušková, Vojtěch Čermák, Kostas Papafitsoros, Robert Planqué, Willem-Pier Vellinga, Holger Klinck, Tom Denton, Pierre Bonnet, Henning Müller",
+    "task": null,
+    "kind": "ECIR preview"
+  },
+  {
+    "year": 2025,
+    "title": "Overview of AnimalCLEF 2025: Recognizing Individual Animals in Images",
+    "authors": "Lukáš Adam, Kostas Papafitsoros, Roman Kovář, Vojtěch Čermák, Lukáš Picek",
+    "url": "https://ceur-ws.org/Vol-4038/paper_231.pdf",
+    "task": "AnimalCLEF"
+  },
+  {
+    "year": 2025,
+    "title": "Overview of BirdCLEF+ 2025: Multi-Taxonomic Sound Identification in the Middle Magdalena, Colombia",
+    "authors": "Juan Sebastián Cañas, Stefan Kahl, Tom Denton, Maria Paula Toro-Gómez, Susana Rodriguez-Buritica, Jose Luis Benavides-Lopez, Juan Sebastián Ulloa, Paula Caycedo-Rosales, Holger Klinck, Hervé Goëau, Willem-Pier Vellinga, Robert Planqué, Alexis Joly",
+    "url": "https://ceur-ws.org/Vol-4038/paper_232.pdf",
+    "task": "BirdCLEF+"
+  },
+  {
+    "year": 2025,
+    "title": "Overview of FungiCLEF 2025: Few-Shot Classification With Rare Fungi Species",
+    "authors": "Klara Janouskova, Jiří Matas, Lukáš Picek",
+    "url": "https://ceur-ws.org/Vol-4038/paper_233.pdf",
+    "task": "FungiCLEF"
+  },
+  {
+    "year": 2025,
+    "title": "Overview of GeoLifeCLEF 2025: Plant Species Presence Prediction with Environmental and High-resolution Remote Sensing Data",
+    "authors": "Lukáš Picek, César Leblanc, Théo Larcher, Maximilien Servajean, Pierre Bonnet, Alexis Joly",
+    "url": "https://ceur-ws.org/Vol-4038/paper_234.pdf",
+    "task": "GeoLifeCLEF"
+  },
+  {
+    "year": 2025,
+    "title": "Overview of PlantCLEF 2025: Multi-Species Plant Identification in Vegetation Quadrat Images",
+    "authors": "Giulio Martellucci, Hervé Goëau, Pierre Bonnet, Fabrice Vinatier, Alexis Joly",
+    "url": "https://ceur-ws.org/Vol-4038/paper_235.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2025,
+    "title": "I2C-UHU-PEGASUS at FungiCLEF 2025: Multimodal Pipeline for Rare Fungal Species Classification Using Fine-Tuned VLMs and Ecological Context",
+    "authors": "Fernando Carrillo García, Victoria Pachón Álvarez, Jacinto Mata Vázquez, Manuel Guerrero García",
+    "url": "https://ceur-ws.org/Vol-4038/paper_236.pdf",
+    "task": "FungiCLEF"
+  },
+  {
+    "year": 2025,
+    "title": "Enhancing Presence-Absence Prediction Models Using Presence-Only Data",
+    "authors": "Tim Chopard, Darren Rawlings",
+    "url": "https://ceur-ws.org/Vol-4038/paper_237.pdf",
+    "task": "GeoLifeCLEF"
+  },
+  {
+    "year": 2025,
+    "title": "Preprocessing Is All You Need: TheHeartOfNoise Submission to PlantCLEF 2025",
+    "authors": "Vincent Espitalier",
+    "url": "https://ceur-ws.org/Vol-4038/paper_238.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2025,
+    "title": "Few-Shot Fungi Classification with Prototypical Networks Using Multiple Pretrained Embedding Models",
+    "authors": "Jack N. Etheredge",
+    "url": "https://ceur-ws.org/Vol-4038/paper_239.pdf",
+    "task": "FungiCLEF"
+  },
+  {
+    "year": 2025,
+    "title": "Gradient Boosting Similarity in Entity Matching",
+    "authors": "Sergei Fedorchenko, Sergei Arefiev",
+    "url": "https://ceur-ws.org/Vol-4038/paper_240.pdf",
+    "task": "AnimalCLEF"
+  },
+  {
+    "year": 2025,
+    "title": "Zero-Shot Segmentation through Prototype-Guidance for Multi-Label Plant Species Identification",
+    "authors": "Luciano Araujo Dourado Filho, Almir Moreira da Silva Neto, Rodrigo Pereira David, Rodrigo Tripodi Calumby",
+    "url": "https://ceur-ws.org/Vol-4038/paper_241.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2025,
+    "title": "Tile-Based ViT Inference with Visual-Cluster Priors for Zero-Shot Multi-Species Plant Identification",
+    "authors": "Murilo Gustineli, Anthony Miyaguchi, Adrian Cheung, Divyansh Khattak",
+    "url": "https://ceur-ws.org/Vol-4038/paper_242.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2025,
+    "title": "Multi-Label Plant Species Prediction with Metadata-Enhanced Multi-Head Vision Transformers",
+    "authors": "Hanna Herasimchyk, Robin Labryga, Tomislav Prusina",
+    "url": "https://ceur-ws.org/Vol-4038/paper_243.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2025,
+    "title": "Post-Hoc Aggregation as a Competitive Alternative to Model-Centric Pipelines: NEUON Submission to PlantCLEF 2025",
+    "authors": "Hamza Ahmed Ishrat, Sue Han Lee, Yang Loong Chang, Kok Chin Chai",
+    "url": "https://ceur-ws.org/Vol-4038/paper_244.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2025,
+    "title": "Fusion of Global and Local Descriptors with Feature Calibration for Multi-Species Animal Re-Identification: AnimalCLEF 2025",
+    "authors": "Dongyeon Kim, Bohee Park, Hanjun Bae, Sua Lee, Chaeyeon Lee",
+    "url": "https://ceur-ws.org/Vol-4038/paper_245.pdf",
+    "task": "AnimalCLEF"
+  },
+  {
+    "year": 2025,
+    "title": "Tighnari v2: Mitigating Label Noise and Distribution Shift in Multimodal Plant Distribution Prediction via Mixture of Experts and Weakly Supervised Learning",
+    "authors": "Haixu Liu, Yufei Wang, Tianxiang Xu, Chuancheng Shi, Hongsheng Xing",
+    "url": "https://ceur-ws.org/Vol-4038/paper_246.pdf",
+    "task": "GeoLifeCLEF"
+  },
+  {
+    "year": 2025,
+    "title": "Few-Shot Classification of Fungi Species Using Contrastive Representation Learning and Multimodal Fusion",
+    "authors": "Lianping Lu, Heng Yang, Shuo Li, Fang Liu, Puhua Chen, Wenping Ma",
+    "url": "https://ceur-ws.org/Vol-4038/paper_247.pdf",
+    "task": "FungiCLEF"
+  },
+  {
+    "year": 2025,
+    "title": "Tiles-wise Inference with Vision Transformers for Multispecies Identification in Vegetation Images",
+    "authors": "Andrea Menco-Tovar, Jairo E. Serrano, Juan Carlos Martinez-Santos, Edwin Puertas",
+    "url": "https://ceur-ws.org/Vol-4038/paper_248.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2025,
+    "title": "Distilling Spectrograms into Tokens: Fast and Lightweight Bioacoustic Classification for BirdCLEF+ 2025",
+    "authors": "Anthony Miyaguchi, Murilo Gustineli, Adrian Cheung",
+    "url": "https://ceur-ws.org/Vol-4038/paper_249.pdf",
+    "task": "BirdCLEF+"
+  },
+  {
+    "year": 2025,
+    "title": "DS@GT AnimalCLEF: Triplet Learning over ViT Manifolds with Nearest Neighbor Classification for Animal Re-identification",
+    "authors": "Anthony Miyaguchi, Chandrasekaran Maruthaiyannan, Charles R. Clark",
+    "url": "https://ceur-ws.org/Vol-4038/paper_250.pdf",
+    "task": "AnimalCLEF"
+  },
+  {
+    "year": 2025,
+    "title": "Individual Wildlife Recognition via Hybrid Global-Local Matching and Segmentation-Aware Filtering",
+    "authors": "Roman Pakhomov, Grigory Demidov, Kristian Bogdan, Svyatoslav Lanskikh, Danis Dinmuhametov, Andrey Khlopotnykh",
+    "url": "https://ceur-ws.org/Vol-4038/paper_251.pdf",
+    "task": "AnimalCLEF"
+  },
+  {
+    "year": 2025,
+    "title": "Shadow Spark at PlantCLEF 2025 : Multi-Label Plant Species Classification using Tiling-based Inference",
+    "authors": "Jayasree R, P Mirunalini, Kawvya M K, Harini J",
+    "url": "https://ceur-ws.org/Vol-4038/paper_252.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2025,
+    "title": "Meta‑Algorithm for Open‑Set Animal Re-ID: WildFusion, XGBoost, and Dual‑Backbone ArcFace",
+    "authors": "Nelly Semenova",
+    "url": "https://ceur-ws.org/Vol-4038/paper_253.pdf",
+    "task": "AnimalCLEF"
+  },
+  {
+    "year": 2025,
+    "title": "Optimizing a Vision Transformer with Ecological Context for Multi-Label Plant Species Identification",
+    "authors": "Nelly Semenova",
+    "url": "https://ceur-ws.org/Vol-4038/paper_392.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2025,
+    "title": "One Detector per Bird: A Scalable Binary Classification Approach for BirdCLEF 2025",
+    "authors": "Shreejith Suthraye Gokulnath, Chandrima Das, Arya Gaikwad, Keerthana Senthilnathan, Shruti Sawant",
+    "url": "https://ceur-ws.org/Vol-4038/paper_254.pdf",
+    "task": "BirdCLEF+"
+  },
+  {
+    "year": 2025,
+    "title": "Predicting Plant Species Distribution with a Multimodal Swin Transformer Network: A GeoLifeCLEF 2025 Report",
+    "authors": "Aman R. Syayfetdinov",
+    "url": "https://ceur-ws.org/Vol-4038/paper_255.pdf",
+    "task": "GeoLifeCLEF"
+  },
+  {
+    "year": 2025,
+    "title": "Tackling Domain Shift in Bird Audio Classification via Transfer Learning and Semi-Supervised Distillation: A Case Study on BirdCLEF+ 2025",
+    "authors": "Volodymyr Sydorskyi, Fernando Gonçalves",
+    "url": "https://ceur-ws.org/Vol-4038/paper_256.pdf",
+    "task": "BirdCLEF+"
+  },
+  {
+    "year": 2025,
+    "title": "Transfer Learning and Mixup for Fine-Grained Few-Shot Fungi Classification",
+    "authors": "Jason Kahei Tam, Murilo Gustineli, Anthony Miyaguchi",
+    "url": "https://ceur-ws.org/Vol-4038/paper_257.pdf",
+    "task": "FungiCLEF"
+  },
+  {
+    "year": 2025,
+    "title": "Open-set Animal Re-identification via Multilevel Feature Fusion",
+    "authors": "Jingyin Tan, Aiguo Wang",
+    "url": "https://ceur-ws.org/Vol-4038/paper_258.pdf",
+    "task": "AnimalCLEF"
+  },
+  {
+    "year": 2025,
+    "title": "Dual-branch Network for Species Identification via Passive Acoustic Monitoring",
+    "authors": "Jingyin Tan, Aiguo Wang",
+    "url": "https://ceur-ws.org/Vol-4038/paper_259.pdf",
+    "task": "BirdCLEF+"
+  },
+  {
+    "year": 2025,
+    "title": "I2C-UHU-PERSEUS at PlantClef 2025: Multi-Label Identification and Classification of Plant Species in Images Using Object Detection Techniques",
+    "authors": "Jesús Tejón Carrillo, David Prieto Araujo, Victoria Pachón Álvarez, Jacinto Mata Vázquez",
+    "url": "https://ceur-ws.org/Vol-4038/paper_260.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2025,
+    "title": "Synthesizing Joint and Deep Species Distribution Modeling to Enhance Spatial Prediction of Plant Communities at Continental Scale",
+    "authors": "Gleb Tikhonov, Dmitry Tikhonov",
+    "url": "https://ceur-ws.org/Vol-4038/paper_261.pdf",
+    "task": "GeoLifeCLEF"
+  },
+  {
+    "year": 2025,
+    "title": "Improving Fungi Prototype Representations for Few-Shot Classification",
+    "authors": "Abdarahmane Traore, Éric Hervet, Andy Couturier",
+    "url": "https://ceur-ws.org/Vol-4038/paper_262.pdf",
+    "task": "FungiCLEF"
+  },
+  {
+    "year": 2025,
+    "title": "Mushroom for Improvement: Prototypical Few-Shot Learning with Multimodal Fungal Features",
+    "authors": "Tuan-Anh Yang, Minh-Quang Nguyen",
+    "url": "https://ceur-ws.org/Vol-4038/paper_263.pdf",
+    "task": "FungiCLEF"
+  },
+  {
+    "year": 2024,
+    "title": "Overview of LifeCLEF 2024: Challenges on Species Distribution Prediction and Identification",
+    "url": "https://doi.org/10.1007/978-3-031-71908-0_9",
+    "authors": "Alexis Joly, Lukáš Picek, Stefan Kahl, Hervé Goëau, Vincent Espitalier, Christophe Botella, Diego Marcos, Joaquim Estopinan, Cesar Leblanc, Théo Larcher, Milan Šulc, Marek Hrúz, Maximilien Servajean, Hervé Glotin, Robert Planqué, Willem-Pier Vellinga, Holger Klinck, Tom Denton, Ivan Eggel, Pierre Bonnet, Henning Müller",
+    "task": null,
+    "kind": "Lab overview"
+  },
+  {
+    "year": 2024,
+    "title": "LifeCLEF 2024 Teaser: Challenges on Species Distribution Prediction and Identification",
+    "url": "https://doi.org/10.1007/978-3-031-56072-9_3",
+    "authors": "Alexis Joly, Lukáš Picek, Stefan Kahl, Hervé Goëau, Vincent Espitalier, Christophe Botella, Benjamin Deneu, Diego Marcos, Joaquim Estopinan, Cesar Leblanc, Théo Larcher, Milan Šulc, Marek Hrúz, Maximilien Servajean, Jiří Matas, Hervé Glotin, Robert Planqué, Willem-Pier Vellinga, Holger Klinck, Tom Denton, Andrew M. Durso, Ivan Eggel, Pierre Bonnet, Henning Müller",
+    "task": null,
+    "kind": "ECIR preview"
+  },
+  {
+    "year": 2024,
+    "title": "Overview of BirdCLEF 2024: Acoustic identification of under-studied bird species in the Western Ghats",
+    "authors": "Stefan Kahl, Tom Denton, Holger Klinck, Vijay Ramesh, Viral Joshi, Meghana Srivathsa, Akshay Anand, Chiti Arvind, Harikrishnan Cp, Suyash Sawant, Robin Vv, Hervé Glotin, Hervé Goëau, Willem-Pier Vellinga, Robert Planqué, Alexi Joly",
+    "url": "https://ceur-ws.org/Vol-3740/paper-184.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2024,
+    "title": "Overview of FungiCLEF 2024: Revisiting Fungi Species Recognition Beyond 0-1 Cost",
+    "authors": "Lukas Picek, Milan Šulc, Jiří Matas",
+    "url": "https://ceur-ws.org/Vol-3740/paper-185.pdf",
+    "task": "FungiCLEF"
+  },
+  {
+    "year": 2024,
+    "title": "Overview of GeoLifeCLEF 2024: Species Composition Prediction with High Spatial Resolution at Continental Scale using Remote Sensing",
+    "authors": "Lukas Picek, Christophe Botella, Maximilien Servajean, César Leblanc, Rémi Palard, Théo Larcher, Benjamin Deneu, Diego Marcos, Joaquim Estopinan, Pierre Bonnet, Alexis Joly",
+    "url": "https://ceur-ws.org/Vol-3740/paper-186.pdf",
+    "task": "GeoLifeCLEF"
+  },
+  {
+    "year": 2024,
+    "title": "Overview of PlantCLEF 2024: Multi-species Plant Identification in Vegetation Plot Images",
+    "authors": "Hervé Goëau, Vincent Espitalier, Pierre Bonnet, Alexis Joly",
+    "url": "https://ceur-ws.org/Vol-3740/paper-187.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2024,
+    "title": "Overview of SnakeCLEF 2024: Revisiting Snake Species Identification in Medically Important Scenarios",
+    "authors": "Lukas Picek, Marek Hrúz, Andrew M. Durso",
+    "url": "https://ceur-ws.org/Vol-3740/paper-188.pdf",
+    "task": "SnakeCLEF"
+  },
+  {
+    "year": 2024,
+    "title": "Combining Present-Only and Present-Absent Data with Pseudo-Label Generation for Species Distribution Modeling",
+    "authors": "Yi-Chia Chen, Tai Peng, Wei-Hua Li, Chu-Song Chen",
+    "url": "https://ceur-ws.org/Vol-3740/paper-189.pdf",
+    "task": "GeoLifeCLEF"
+  },
+  {
+    "year": 2024,
+    "title": "Multi-modal Feature Fusion Networks for GeoLifeCLEF 2024",
+    "authors": "Zehua Cheng, Wei Dai, Jiahao Sun",
+    "url": "https://ceur-ws.org/Vol-3740/paper-190.pdf",
+    "task": "GeoLifeCLEF"
+  },
+  {
+    "year": 2024,
+    "title": "Fine-Grained Classification for Poisonous Fungi Identification with Transfer Learning",
+    "authors": "Christopher Chiu, Maximilian Heil, Teresa Kim, Anthony Miyaguchi",
+    "url": "https://ceur-ws.org/Vol-3740/paper-191.pdf",
+    "task": "FungiCLEF"
+  },
+  {
+    "year": 2024,
+    "title": "Patch-wise Inference using Pre-trained Vision Transformers: NEUON Submission to PlantCLEF 2024",
+    "authors": "Sophia Chulif, Hamza Ahmed Ishrat, Yang Loong Chang, Sue Han Lee",
+    "url": "https://ceur-ws.org/Vol-3740/paper-192.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2024,
+    "title": "Methods for Training Convolutional Neural Networks to Identify Bird Species in Complex Soundscape Recordings",
+    "authors": "Konstantin Dmitriev",
+    "url": "https://ceur-ws.org/Vol-3740/paper-193.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2024,
+    "title": "Generalizable Training Techniques for Fine-Grained Long-Tailed Image Recognition: Transferring Methods Optimized for FungiCLEF 2024 to SnakeCLEF 2024",
+    "authors": "Jack N. Etheredge",
+    "url": "https://ceur-ws.org/Vol-3740/paper-194.pdf",
+    "task": "SnakeCLEF"
+  },
+  {
+    "year": 2024,
+    "title": "OpenWGAN-GP for Fine-Grained Open-Set Fungi Classification",
+    "authors": "Jack N. Etheredge",
+    "url": "https://ceur-ws.org/Vol-3740/paper-195.pdf",
+    "task": "FungiCLEF"
+  },
+  {
+    "year": 2024,
+    "title": "Utilising DINOv2 for Domain Adaptation in Vegetation Plot Analysis",
+    "authors": "Stephen Foy, Simon McLoughlin",
+    "url": "https://ceur-ws.org/Vol-3740/paper-196.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2024,
+    "title": "Multi-Label Plant Species Classification with Self-Supervised Vision Transformers",
+    "authors": "Murilo Gustineli, Anthony Miyaguchi, Ian Stalter",
+    "url": "https://ceur-ws.org/Vol-3740/paper-197.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2024,
+    "title": "Domain Adaption for Birdcall Recognition: Progressive Knowledge Distillation with Semi-Supervised and Self-Supervised Soundscape Labeling",
+    "authors": "Lihang Hong",
+    "url": "https://ceur-ws.org/Vol-3740/paper-198.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2024,
+    "title": "Improving Bird Recognition using Pseudo-Labeled Recordings from the Target Location",
+    "authors": "Mario Lasseck",
+    "url": "https://ceur-ws.org/Vol-3740/paper-199.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2024,
+    "title": "Tighnari: Multi-modal Plant Species Prediction Based on Hierarchical Cross-Attention Using Graph-Based and Vision Backbone-Extracted Features",
+    "authors": "Haixu Liu, Penghao Jiang, Zerui Tao, Muyan Wan, Qiuzhuang Sun",
+    "url": "https://ceur-ws.org/Vol-3740/paper-200.pdf",
+    "task": "GeoLifeCLEF"
+  },
+  {
+    "year": 2024,
+    "title": "Tile Compression and Embeddings for Multi-Label Classification in GeoLifeCLEF 2024",
+    "authors": "Anthony Miyaguchi, Patcharapong Aphiwetsa, Mark McDuffie",
+    "url": "https://ceur-ws.org/Vol-3740/paper-201.pdf",
+    "task": "GeoLifeCLEF"
+  },
+  {
+    "year": 2024,
+    "title": "Transfer Learning with Pseudo Multi-Label Birdcall Classification for DS@GT BirdCLEF 2024",
+    "authors": "Anthony Miyaguchi, Adrian Cheung, Murilo Gustineli, Ashley Kim",
+    "url": "https://ceur-ws.org/Vol-3740/paper-202.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2024,
+    "title": "Transfer Learning with Self-Supervised Vision Transformers for Snake Identification",
+    "authors": "Anthony Miyaguchi, Murilo Gustineli, Austin Fischer, Ryan Lundqvist",
+    "url": "https://ceur-ws.org/Vol-3740/paper-203.pdf",
+    "task": "SnakeCLEF"
+  },
+  {
+    "year": 2024,
+    "title": "Bird-Species Audio Identification, Ensembling of EfficientNet-B0 and Pre-trained EfficientNet-B1 model",
+    "authors": "Aaditya Porwal",
+    "url": "https://ceur-ws.org/Vol-3740/paper-204.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2024,
+    "title": "Exploring Biodiversity: A Multi-Model Approach to Multi-Label Plant Species Prediction",
+    "authors": "Darren Rawlings, Tim Chopard",
+    "url": "https://ceur-ws.org/Vol-3740/paper-205.pdf",
+    "task": "GeoLifeCLEF"
+  },
+  {
+    "year": 2024,
+    "title": "TUC Media Computing at BirdCLEF 2024: Improving Birdsong Classification Through Single Learning Models",
+    "authors": "Arunodhayan Sampathkumar, Tobias Schlosser, Danny Kowerko",
+    "url": "https://ceur-ws.org/Vol-3740/paper-206.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2024,
+    "title": "Do Not Lose to Losses for SnakeCLEF2024",
+    "authors": "Matěj Sieber, Tomáš Železný",
+    "url": "https://ceur-ws.org/Vol-3740/paper-207.pdf",
+    "task": "SnakeCLEF"
+  },
+  {
+    "year": 2024,
+    "title": "Multimodal networks for Species Distribution Modeling",
+    "authors": "Aman R. Syayfetdinov",
+    "url": "https://ceur-ws.org/Vol-3740/paper-208.pdf",
+    "task": "GeoLifeCLEF"
+  },
+  {
+    "year": 2024,
+    "title": "Say No to the Poisonous Fungi: An Effective Strategy for Reducing 0-1 Cost in FungiCLEF2024",
+    "authors": "Bao-Feng Tan, Yang-Yang Li, Peng Wang, Lin Zhao, Xiu-Shen Wei",
+    "url": "https://ceur-ws.org/Vol-3740/paper-209.pdf",
+    "task": "FungiCLEF"
+  },
+  {
+    "year": 2024,
+    "title": "Multibranch Co-training to Mine Venomous Feature Representation: A Solution to SnakeCLEF2024",
+    "authors": "Peng Wang, Yangyang Li, Bao-Feng Tan, Yi-Chao Zhou, Yong Li, Xiu-Shen Wei",
+    "url": "https://ceur-ws.org/Vol-3740/paper-210.pdf",
+    "task": "SnakeCLEF"
+  },
+  {
+    "year": 2024,
+    "title": "Addressing the Challenges of Domain Shift in Bird Call Classification for BirdCLEF 2024",
+    "authors": "Emiel Witting, Hugo de Heer, Jeffrey Lim, Cahit Tolga Kopar, Kristóf Sándor",
+    "url": "https://ceur-ws.org/Vol-3740/paper-211.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2024,
+    "title": "Poison-Aware Open-Set Fungi Classification: Reducing the Risk of Poisonous Confusion",
+    "authors": "Stefan Wolf, Philipp Thelen, Jürgen Beyerer",
+    "url": "https://ceur-ws.org/Vol-3740/paper-212.pdf",
+    "task": "FungiCLEF"
+  },
+  {
+    "year": 2023,
+    "title": "Overview of LifeCLEF 2023: Evaluation of AI Models for the Identification and Prediction of Birds, Plants, Snakes and Fungi",
+    "url": "https://doi.org/10.1007/978-3-031-42448-9_27",
+    "authors": "Alexis Joly, Christophe Botella, Lukáš Picek, Stefan Kahl, Hervé Goëau, Benjamin Deneu, Diego Marcos, Joaquim Estopinan, Cesar Leblanc, Théo Larcher, Rail Chamidullin, Milan Šulc, Marek Hrúz, Maximilien Servajean, Hervé Glotin, Robert Planqué, Willem-Pier Vellinga, Holger Klinck, Tom Denton, Ivan Eggel, Pierre Bonnet, Henning Müller",
+    "task": null,
+    "kind": "Lab overview"
+  },
+  {
+    "year": 2023,
+    "title": "LifeCLEF 2023 Teaser: Species Identification and Prediction Challenges",
+    "url": "https://doi.org/10.1007/978-3-031-28241-6_65",
+    "authors": "Alexis Joly, Hervé Goëau, Stefan Kahl, Lukáš Picek, Christophe Botella, Diego Marcos, Milan Šulc, Marek Hrúz, Titouan Lorieul, Sara Si Moussi, Maximilien Servajean, Benjamin Kellenberger, Elijah Cole, Andrew Durso, Hervé Glotin, Robert Planqué, Willem-Pier Vellinga, Holger Klinck, Tom Denton, Ivan Eggel, Pierre Bonnet, Henning Müller",
+    "task": null,
+    "kind": "ECIR preview"
+  },
+  {
+    "year": 2023,
+    "title": "Overview of BirdCLEF 2023: Automated Bird Species Identification in Eastern Africa",
+    "authors": "Stefan Kahl, Tom Denton, Holger Klinck, Hendrik Reers, Francis Cherutich, Hervé Glotin, Hervé Goëau, Willem-Pier Vellinga, Robert Planqué, Alexis Joly",
+    "url": "https://ceur-ws.org/Vol-3497/paper-164.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2023,
+    "title": "Overview of FungiCLEF 2023: Fungi Recognition Beyond 1/0 Cost",
+    "authors": "Lukáš Picek, Milan Šulc, Rail Chamidullin, Jirí Matas",
+    "url": "https://ceur-ws.org/Vol-3497/paper-165.pdf",
+    "task": "FungiCLEF"
+  },
+  {
+    "year": 2023,
+    "title": "Overview of GeoLifeCLEF 2023: Species Composition Prediction with High Spatial Resolution at Continental Scale Using Remote Sensing",
+    "authors": "Christophe Botella, Benjamin Deneu, Diego Marcos Gonzalez, Maximilien Servajean, Théo Larcher, César Leblanc, Joachim Estopinan, Pierre Bonnet, Alexis Joly",
+    "url": "https://ceur-ws.org/Vol-3497/paper-166.pdf",
+    "task": "GeoLifeCLEF"
+  },
+  {
+    "year": 2023,
+    "title": "Overview of PlantCLEF 2023: Image-based Plant Identification at Global Scale",
+    "authors": "Hervé Goëau, Pierre Bonnet, Alexis Joly",
+    "url": "https://ceur-ws.org/Vol-3497/paper-167.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2023,
+    "title": "Overview of SnakeCLEF 2023: Snake Identification in Medically Important Scenarios",
+    "authors": "Lukáš Picek, Rail Chamidullin, Marek Hrúz, Andrew M. Durso",
+    "url": "https://ceur-ws.org/Vol-3497/paper-168.pdf",
+    "task": "SnakeCLEF"
+  },
+  {
+    "year": 2023,
+    "title": "Metric-Weighted Ensemble Focal Loss for Snake Species Identification",
+    "authors": "Aarti Balana",
+    "url": "https://ceur-ws.org/Vol-3497/paper-169.pdf",
+    "task": "SnakeCLEF"
+  },
+  {
+    "year": 2023,
+    "title": "Joint Feature Learning of Image Data with Embedded Metadata to Leverage Snake Species Classification",
+    "authors": "Benjamin Bracke, Mohammadreza Bagherifar, Louise Bloch, Christoph M. Friedrich",
+    "url": "https://ceur-ws.org/Vol-3497/paper-170.pdf",
+    "task": "SnakeCLEF"
+  },
+  {
+    "year": 2023,
+    "title": "Deep Learning for Large-Scale Plant Classification: NEUON Submission to PlantCLEF 2023",
+    "authors": "Sophia Chulif, Yang Loong Chang, Sue Han Lee",
+    "url": "https://ceur-ws.org/Vol-3497/paper-171.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2023,
+    "title": "Acoustic Bird Species Recognition at BirdCLEF 2023: Training Strategies for Convolutional Neural Network and Inference Acceleration using OpenVINO",
+    "authors": "Lihang Hong",
+    "url": "https://ceur-ws.org/Vol-3497/paper-172.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2023,
+    "title": "A Deep Learning based Solution to FungiCLEF2023",
+    "authors": "Feiran Hu, Peng Wang, Yangyang Li, Chenlong Duan, Zijian Zhu, Yong Li, Xiu-Shen Wei",
+    "url": "https://ceur-ws.org/Vol-3497/paper-173.pdf",
+    "task": "FungiCLEF"
+  },
+  {
+    "year": 2023,
+    "title": "Watch out Venomous Snake Species: A Solution to SnakeCLEF2023",
+    "authors": "Feiran Hu, Peng Wang, Yangyang Li, Chenlong Duan, Zijian Zhu, Fei Wang, Faen Zhang, Yong Li, Xiu-Shen Wei",
+    "url": "https://ceur-ws.org/Vol-3497/paper-174.pdf",
+    "task": "SnakeCLEF"
+  },
+  {
+    "year": 2023,
+    "title": "Bird Species Recognition using Convolutional Neural Networks with Attention on Frequency Bands",
+    "authors": "Mario Lasseck",
+    "url": "https://ceur-ws.org/Vol-3497/paper-175.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2023,
+    "title": "Classic Approaches to Bird Song Classification",
+    "authors": "Mihai-Dimitrie Minu?, Cristian Simionescu, Adrian Iftene",
+    "url": "https://ceur-ws.org/Vol-3497/paper-176.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2023,
+    "title": "Transfer Learning with Semi-Supervised Dataset Annotation for Birdcall Classification",
+    "authors": "Anthony Miyaguchi, Nathan Zhong, Murilo Gustineli, Chris Hayduk",
+    "url": "https://ceur-ws.org/Vol-3497/paper-177.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2023,
+    "title": "Reading the Robot Mind – Presenting Internal Data Flow Within an AI for Classification of Bird Sounds in a Format Familiar to Subject Matter Experts",
+    "authors": "Paul Nussbaum",
+    "url": "https://ceur-ws.org/Vol-3497/paper-178.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2023,
+    "title": "Entropy-guided Open-set Fine-grained Fungi Recognition",
+    "authors": "Huan Ren, Han Jiang, Wang Luo, Meng Meng, Tianzhu Zhang",
+    "url": "https://ceur-ws.org/Vol-3497/paper-179.pdf",
+    "task": "FungiCLEF"
+  },
+  {
+    "year": 2023,
+    "title": "Metaformer Model with ArcFaceLoss and Contrastive Learning for SnakeCLEF2023 Fine-Grained Classification",
+    "authors": "Zhennan Shi, Huazhen Chen, Chang Liu, Jun Qiu",
+    "url": "https://ceur-ws.org/Vol-3497/paper-180.pdf",
+    "task": "SnakeCLEF"
+  },
+  {
+    "year": 2023,
+    "title": "Leverage Samples with Single Positive Labels to Train CNN-based Models For Multi-label Plant Species Prediction",
+    "authors": "Huy Quang Ung, Ryoichi Kojima, Shinya Wada",
+    "url": "https://ceur-ws.org/Vol-3497/paper-181.pdf",
+    "task": "GeoLifeCLEF"
+  },
+  {
+    "year": 2023,
+    "title": "Optimizing Fine-Grained Fungi Classification for Diverse Application-Oriented Open-Set Metrics",
+    "authors": "Stefan Wolf, Jürgen Beyerer",
+    "url": "https://ceur-ws.org/Vol-3497/paper-182.pdf",
+    "task": "FungiCLEF"
+  },
+  {
+    "year": 2023,
+    "title": "PlantCLEF2023: A Bigger Training Dataset Contributes More than Advanced Pretraining Methods for Plant Identification",
+    "authors": "Mingle Xu, Sook Yoon, Chenmou Wu, Jeonghyun Baek, Dong Sun Park",
+    "url": "https://ceur-ws.org/Vol-3497/paper-183.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2022,
+    "title": "Overview of LifeCLEF 2022: An Evaluation of Machine-Learning Based Species Identification and Species Distribution Prediction",
+    "url": "https://doi.org/10.1007/978-3-031-13643-6_19",
+    "authors": "Alexis Joly, Hervé Goëau, Stefan Kahl, Lukáš Picek, Titouan Lorieul, Elijah Cole, Benjamin Deneu, Maximilien Servajean, Andrew Durso, Hervé Glotin, Robert Planqué, Willem-Pier Vellinga, Amanda Navine, Holger Klinck, Tom Denton, Ivan Eggel, Pierre Bonnet, Milan Šulc, Marek Hrúz",
+    "task": null,
+    "kind": "Lab overview"
+  },
+  {
+    "year": 2022,
+    "title": "LifeCLEF 2022 Teaser: An Evaluation of Machine-Learning Based Species Identification and Species Distribution Prediction",
+    "url": "https://doi.org/10.1007/978-3-030-99739-7_49",
+    "authors": "Alexis Joly, Hervé Goëau, Stefan Kahl, Lukáš Picek, Titouan Lorieul, Elijah Cole, Benjamin Deneu, Maximilien Servajean, Andrew Durso, Isabelle Bolon, Hervé Glotin, Robert Planqué, Willem-Pier Vellinga, Holger Klinck, Tom Denton, Ivan Eggel, Pierre Bonnet, Henning Müller, Milan Šulc",
+    "task": null,
+    "kind": "ECIR preview"
+  },
+  {
+    "year": 2022,
+    "title": "Overview of PlantCLEF 2022: Image-based plant identification at global scale",
+    "authors": "Hervé Goëau, Pierre Bonnet, Alexis Joly",
+    "url": "https://ceur-ws.org/Vol-3180/paper-153.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2022,
+    "title": "Overview of BirdCLEF 2022: Endangered bird species recognition in soundscape recordings",
+    "authors": "Stefan Kahl, Amanda Navine, Tom Denton, Holger Klinck, Patrick Hart, Hervé Glotin, Hervé Goëau, Willem-Pier Vellinga, Robert Planqué, Alexis Joly",
+    "url": "https://ceur-ws.org/Vol-3180/paper-154.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2022,
+    "title": "Overview of GeoLifeCLEF 2022: Predicting Species Presence from Multi-modal Remote Sensing, Bioclimatic and Pedologic Data",
+    "authors": "Titouan Lorieul, Elijah Cole, Benjamin Deneu, Maximilien Servajean, Pierre Bonnet, Alexis Joly",
+    "url": "https://ceur-ws.org/Vol-3180/paper-155.pdf",
+    "task": "GeoLifeCLEF"
+  },
+  {
+    "year": 2022,
+    "title": "Overview of SnakeCLEF 2022: Automated Snake Species Identification on a Global Scale",
+    "authors": "Lukáš Picek, Marek Hruz, Andrew M. Durso, Isabelle Bolon",
+    "url": "https://ceur-ws.org/Vol-3180/paper-156.pdf",
+    "task": "SnakeCLEF"
+  },
+  {
+    "year": 2022,
+    "title": "Overview of FungiCLEF 2022: Fungi Recognition as an Open Set Classification Problem",
+    "authors": "Lukáš Picek, Milan Šulc, Jiří Matas, Jacob Heilmann-Clausen",
+    "url": "https://ceur-ws.org/Vol-3180/paper-157.pdf",
+    "task": "FungiCLEF"
+  },
+  {
+    "year": 2022,
+    "title": "Combination of Object Detection, Geospatial Data, and Feature Concatenation for Snake Species Identification",
+    "authors": "Louise Bloch, Jan-Frederick Böckmann, Benjamin Bracke, Christoph M. Friedrich",
+    "url": "https://ceur-ws.org/Vol-3180/paper-158.pdf",
+    "task": "SnakeCLEF"
+  },
+  {
+    "year": 2022,
+    "title": "Extreme Automatic Plant Identification Under Constrained Resources",
+    "authors": "Jose Carranza-Rojas, Ruben Gonzalez-Villanueva, Kelvin Jimenez-Morales, Kevin Quesada-Montero, Esteban A. Esquivel-Barboza, Nicole Carvajal-Barboza",
+    "url": "https://ceur-ws.org/Vol-3180/paper-159.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2022,
+    "title": "A Global-Scale Plant Identification using Deep Learning: NEUON Submission to PlantCLEF 2022",
+    "authors": "Sophia Chulif, Sue Han Lee, Yang Loong Chang",
+    "url": "https://ceur-ws.org/Vol-3180/paper-160.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2022,
+    "title": "Few-shot Long-Tailed Bird Audio Recognition",
+    "authors": "Marcos V. Conde, Ui-Jin Choi",
+    "url": "https://ceur-ws.org/Vol-3180/paper-161.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2022,
+    "title": "Classification of Fungi Species: A Deep Learning Based Image Feature Extraction and Gradient Boosting Ensemble Approach",
+    "authors": "Karthik Desingu, Anirudh Bhaskar, Mirunalini Palaniappan, Eeswara Anvesh Chodisetty, Haricharan Bharathi",
+    "url": "https://ceur-ws.org/Vol-3180/paper-162.pdf",
+    "task": "FungiCLEF"
+  },
+  {
+    "year": 2022,
+    "title": "Does Closed-Set Training Generalize to Open-Set Recognition?",
+    "authors": "Fan Gao, Zining Chen, Weiqiu Wang, Yinan Song, Fei Su, Zhicheng Zhao, Hong Chen",
+    "url": "https://ceur-ws.org/Vol-3180/paper-163.pdf",
+    "task": "FungiCLEF"
+  },
+  {
+    "year": 2022,
+    "title": "Plant and Animal Species Prediction at Certain Locations with Convolutional Neural Networks",
+    "authors": "Juntao Jiang",
+    "url": "https://ceur-ws.org/Vol-3180/paper-164.pdf",
+    "task": "GeoLifeCLEF"
+  },
+  {
+    "year": 2022,
+    "title": "Classification of Plant Species Using AlexNet Architecture",
+    "authors": "Pravinkrishnan K, Naren Sivakumar, Ainsely Jebaraj, C Padma Pooja, Supraja Sridhar, Prabavathy Balasundaram, Lekshmi Kalinathan",
+    "url": "https://ceur-ws.org/Vol-3180/paper-165.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2022,
+    "title": "Plant Species Identification using Probability Tree Approach of Deep Learning Models",
+    "authors": "Anantharaman Karun, Krishnakumar Divyasri, Sella Veluswami Jansi Rani",
+    "url": "https://ceur-ws.org/Vol-3180/paper-166.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2022,
+    "title": "Block Label Swap for Species Distribution Modelling",
+    "authors": "Benjamin Kellenberger, Tuia Devis",
+    "url": "https://ceur-ws.org/Vol-3180/paper-167.pdf",
+    "task": "GeoLifeCLEF"
+  },
+  {
+    "year": 2022,
+    "title": "Bird Species Classification: One Step at a Time",
+    "authors": "Sidhart Krishnan, Priya Khandelwal, Rhythm Garg",
+    "url": "https://ceur-ws.org/Vol-3180/paper-168.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2022,
+    "title": "Species Distribution Modeling based on aerial images and environmental features with Convolutional Neural Networks",
+    "authors": "César Leblanc, Alexis Joly, Titouan Lorieul, Maximilien Servajean, Pierre Bonnet",
+    "url": "https://ceur-ws.org/Vol-3180/paper-169.pdf",
+    "task": "GeoLifeCLEF"
+  },
+  {
+    "year": 2022,
+    "title": "Dealing with Class Imbalance in Bird Sound Classification",
+    "authors": "Eduard Martynov, Yuuichiroh Uematsu",
+    "url": "https://ceur-ws.org/Vol-3180/paper-170.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2022,
+    "title": "Motif Mining and Unsupervised Representation Learning for BirdCLEF 2022",
+    "authors": "Anthony Miyaguchi, Jiangyue Yu, Bryan Cheungvivatpant, Dakota Dudley, Aniketh Swain",
+    "url": "https://ceur-ws.org/Vol-3180/paper-171.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2022,
+    "title": "Image-based plant identification with taxonomy aware architecture",
+    "authors": "Jack Min Ong, Sze Jue Yang, Kam Woh Ng, Chee Seng Chan",
+    "url": "https://ceur-ws.org/Vol-3180/paper-172.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2022,
+    "title": "Deep Learning and Gradient Boosting Ensembles for Classification of Snake Species",
+    "authors": "Mirunalini Palaniappan, Karthik Desingu, Haricharan Bharathi, Eeswara Anvesh Chodisetty, Anirudh Bhaskar",
+    "url": "https://ceur-ws.org/Vol-3180/paper-173.pdf",
+    "task": "SnakeCLEF"
+  },
+  {
+    "year": 2022,
+    "title": "TUC Media Computing at BirdCLEF 2022: Strategies in identifying bird sounds in a complex acoustic environments",
+    "authors": "Arunodhayan Sampathkumar, Danny Kowerko",
+    "url": "https://ceur-ws.org/Vol-3180/paper-174.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2022,
+    "title": "When Large Kernel Meets Vision Transformer: A Solution for SnakeCLEF & FungiCLEF",
+    "authors": "Yang Shen, Xuhao Sun, Zijian Zhu",
+    "url": "https://ceur-ws.org/Vol-3180/paper-175.pdf",
+    "task": null
+  },
+  {
+    "year": 2022,
+    "title": "Convolution Neural Network Fine-tuning for Plant and Animal Species Distribution Modelling",
+    "authors": "Mélisande Teng, Sal Elkafrawy",
+    "url": "https://ceur-ws.org/Vol-3180/paper-176.pdf",
+    "task": "GeoLifeCLEF"
+  },
+  {
+    "year": 2022,
+    "title": "Transformer-based Fine-Grained Fungi Classification in an Open-Set Scenario",
+    "authors": "Stefan Wolf, Jürgen Beyerer",
+    "url": "https://ceur-ws.org/Vol-3180/paper-177.pdf",
+    "task": "FungiCLEF"
+  },
+  {
+    "year": 2022,
+    "title": "1st Place Solution for FungiCLEF 2022 Competition: Fine-grained Open-set Fungi Recognition",
+    "authors": "Zihua Xiong, Yumeng Ruan, Yifei Hu, Yue Zhang, Yuke Zhu, Sheng Guo, Bing Han",
+    "url": "https://ceur-ws.org/Vol-3180/paper-178.pdf",
+    "task": "FungiCLEF"
+  },
+  {
+    "year": 2022,
+    "title": "Transfer Learning with Self-Supervised Vision Transformer for Large-Scale Plant Identification",
+    "authors": "Mingle Xu, Sook Yoon, Yongchae Jeong, Jaesu Lee, Dong Sun Park",
+    "url": "https://ceur-ws.org/Vol-3180/paper-179.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2022,
+    "title": "Solution for SnakeCLEF 2022 by Tackling Long-tailed Categorization",
+    "authors": "Lingfeng Yang, Xiang Li, Renjie Song, Kexin Zhu, Gang Li",
+    "url": "https://ceur-ws.org/Vol-3180/paper-180.pdf",
+    "task": "SnakeCLEF"
+  },
+  {
+    "year": 2022,
+    "title": "Efficient Model Integration for Snake Classification",
+    "authors": "Jun Yu, Hao Chang, Zhongpeng Cai, Guochen Xie, Liwen Zhang, Keda Lu, Shenshen Du, Zhihong Wei, Zepeng Liu, Fang Gao, Feng Shuang",
+    "url": "https://ceur-ws.org/Vol-3180/paper-181.pdf",
+    "task": "SnakeCLEF"
+  },
+  {
+    "year": 2022,
+    "title": "Bag of Tricks and a Strong Baseline for FGVC",
+    "authors": "Jun Yu, Hao Chang, Keda Lu, Guochen Xie, Liwen Zhang, Zhongpeng Cai, Shenshen Du, Zhihong Wei, Zepeng Liu, Fang Gao, Feng Shuang",
+    "url": "https://ceur-ws.org/Vol-3180/paper-182.pdf",
+    "task": "FungiCLEF"
+  },
+  {
+    "year": 2022,
+    "title": "Solutions for Fine-grained and Long-tailed Snake Species Recognition in SnakeCLEF 2022",
+    "authors": "Cheng Zou, Furong Xu, Meng Wang, Wen Li, Yuan Cheng",
+    "url": "https://ceur-ws.org/Vol-3180/paper-183.pdf",
+    "task": "SnakeCLEF"
+  },
+  {
+    "year": 2021,
+    "title": "Overview of LifeCLEF 2021: An Evaluation of Machine-Learning Based Species Identification and Species Distribution Prediction",
+    "url": "https://doi.org/10.1007/978-3-030-85251-1_24",
+    "authors": "Alexis Joly, Hervé Goëau, Stefan Kahl, Lukáš Picek, Titouan Lorieul, Elijah Cole, Benjamin Deneu, Maximillien Servajean, Andrew Durso, Isabelle Bolon, Hervé Glotin, Robert Planqué, Rafael Ruiz de Castañeda, Willem-Pier Vellinga, Holger Klinck, Tom Denton, Ivan Eggel, Pierre Bonnet, Henning Müller",
+    "task": null,
+    "kind": "Lab overview"
+  },
+  {
+    "year": 2021,
+    "title": "LifeCLEF 2021 Teaser: Biodiversity Identification and Prediction Challenges",
+    "url": "https://doi.org/10.1007/978-3-030-72240-1_70",
+    "authors": "Alexis Joly, Hervé Goëau, Elijah Cole, Stefan Kahl, Lukáš Picek, Hervé Glotin, Benjamin Deneu, Maximilien Servajean, Titouan Lorieul, Willem-Pier Vellinga, Pierre Bonnet, Andrew M. Durso, Rafael Ruiz de Castañeda, Ivan Eggel, Henning Müller",
+    "task": null,
+    "kind": "ECIR preview"
+  },
+  {
+    "year": 2021,
+    "title": "Overview of PlantCLEF 2021: cross-domain plant identification",
+    "authors": "Hervé Goëau, Pierre Bonnet, Alexis Joly",
+    "url": "https://ceur-ws.org/Vol-2936/paper-122.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2021,
+    "title": "Overview of BirdCLEF 2021: Bird call identification in soundscape recordings",
+    "authors": "Stefan Kahl, Tom Denton, Holger Klinck, Hervé Glotin, Hervé Goëau, Willem-Pier Vellinga, Robert Planqué, Alexis Joly",
+    "url": "https://ceur-ws.org/Vol-2936/paper-123.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2021,
+    "title": "Overview of GeoLifeCLEF 2021: Predicting species distribution from 2 million remote sensing images",
+    "authors": "Titouan Lorieul, Elijah Cole, Benjamin Deneu, Maximilien Servajean, Pierre Bonnet, Alexis Joly",
+    "url": "https://ceur-ws.org/Vol-2936/paper-124.pdf",
+    "task": "GeoLifeCLEF"
+  },
+  {
+    "year": 2021,
+    "title": "Overview of SnakeCLEF 2021: Automatic Snake Species Identification with Country-Level Focus",
+    "authors": "Lukáš Picek, Andrew Durso, Isabelle Bolon, Rafael Ruiz de Castaneda",
+    "url": "https://ceur-ws.org/Vol-2936/paper-125.pdf",
+    "task": "SnakeCLEF"
+  },
+  {
+    "year": 2021,
+    "title": "EfficientNets and Vision Transformers for Snake Species Identification Using Image and Location Information",
+    "authors": "Louise Bloch, Christoph M. Friedrich",
+    "url": "https://ceur-ws.org/Vol-2936/paper-126.pdf",
+    "task": "SnakeCLEF"
+  },
+  {
+    "year": 2021,
+    "title": "Incorporation of object detection models and location data into snake species classification",
+    "authors": "Regő Borsodi, Dávid Papp",
+    "url": "https://ceur-ws.org/Vol-2936/paper-127.pdf",
+    "task": "SnakeCLEF"
+  },
+  {
+    "year": 2021,
+    "title": "A Deep Learning Method for Visual Recognition of Snake Species",
+    "authors": "Rail Chamidullin, Milan Šulc, Jiří Matas, Lukáš Picek",
+    "url": "https://ceur-ws.org/Vol-2936/paper-128.pdf",
+    "task": "SnakeCLEF"
+  },
+  {
+    "year": 2021,
+    "title": "Improved Herbarium-Field Triplet Network for Cross-Domain Plant Identification: NEUON Submission to LifeCLEF 2021 Plant",
+    "authors": "Sophia Chulif, Yang Loong Chang",
+    "url": "https://ceur-ws.org/Vol-2936/paper-129.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2021,
+    "title": "UAIC-AI at SnakeCLEF 2021: Impact of convolutions in snake species recognition",
+    "authors": "Lucia Georgiana Coca, Alexia Theodora Popa, Razvan Contantin Croitoru, Luciana Paraschiva Bejan, Adrian Iftene",
+    "url": "https://ceur-ws.org/Vol-2936/paper-130.pdf",
+    "task": "SnakeCLEF"
+  },
+  {
+    "year": 2021,
+    "title": "Weakly-Supervised Classification and Detection of Bird Sounds in the Wild. A BirdCLEF 2021 Solution",
+    "authors": "Marcos V. Conde, Kumar Shubham, Prateek Agnihotri, Nitin D. Movva, Szilard Bessenyei",
+    "url": "https://ceur-ws.org/Vol-2936/paper-131.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2021,
+    "title": "Bird-Species Audio Identification, Ensembling 1D + 2D Signals",
+    "authors": "Gyanendra Das, Saksham Aggarwal",
+    "url": "https://ceur-ws.org/Vol-2936/paper-132.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2021,
+    "title": "Snake Species Classification using Transfer Learning Technique",
+    "authors": "Karthik Desingu, Mirunalini Palaniappan, Jitesh Kumar",
+    "url": "https://ceur-ws.org/Vol-2936/paper-133.pdf",
+    "task": "SnakeCLEF"
+  },
+  {
+    "year": 2021,
+    "title": "Recognizing bird species in diverse soundscapes under weak supervision",
+    "authors": "Christof Henkel, Pascal Pfeiffer, Philipp Singer",
+    "url": "https://ceur-ws.org/Vol-2936/paper-134.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2021,
+    "title": "Automatic Snake Classification using Deep Learning Algorithm",
+    "authors": "Lekshmi Kalinathan, Prabavathy Balasundaram, Pradeep Ganesh, Sandeep Sekhar Bathala, Rahul Kumar Mukesh",
+    "url": "https://ceur-ws.org/Vol-2936/paper-135.pdf",
+    "task": "SnakeCLEF"
+  },
+  {
+    "year": 2021,
+    "title": "Birdcall Identification Using CNN and Gradient Boosting Decision Trees with Weak and Noisy Supervision",
+    "authors": "Naoki Murakami, Hajime Tanaka, Masataka Nishimori",
+    "url": "https://ceur-ws.org/Vol-2936/paper-136.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2021,
+    "title": "STFT Transformers for Bird Song Recognition",
+    "authors": "Jean-Francois Puget",
+    "url": "https://ceur-ws.org/Vol-2936/paper-137.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2021,
+    "title": "TUC Media Computing at BIRDCLEF 2021: Noise augmentation strategies in bird sound classification in combination with DenseNets and ResNets",
+    "authors": "Arunodhayan Sampathkumar, Danny Kowerko",
+    "url": "https://ceur-ws.org/Vol-2936/paper-138.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2021,
+    "title": "Learning to Monitor Birdcalls From Weakly-Labeled Focused Recordings",
+    "authors": "Jan Schlüter",
+    "url": "https://ceur-ws.org/Vol-2936/paper-139.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2021,
+    "title": "Contrastive Representation Learning for Natural World Imagery: Habitat prediction for 30,000 species",
+    "authors": "Sachith Seneviratne",
+    "url": "https://ceur-ws.org/Vol-2936/paper-140.pdf",
+    "task": "GeoLifeCLEF"
+  },
+  {
+    "year": 2021,
+    "title": "BirdCLEF 2021: building a birdcall segmentation model based on weak labels",
+    "authors": "Maxim Shugaev, Naoya Tanahashi, Philip Dhingra, Urvish Patel",
+    "url": "https://ceur-ws.org/Vol-2936/paper-141.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2021,
+    "title": "Weighted Pseudo Labeling Refinement for Plant Identification",
+    "authors": "Youshan Zhang, Brian Davison",
+    "url": "https://ceur-ws.org/Vol-2936/paper-142.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2020,
+    "title": "Overview of LifeCLEF 2020: A System-Oriented Evaluation of Automated Species Identification and Species Distribution Prediction",
+    "url": "https://doi.org/10.1007/978-3-030-58219-7_23",
+    "authors": "Alexis Joly, Hervé Goëau, Stefan Kahl, Benjamin Deneu, Maximillien Servajean, Elijah Cole, Lukáš Picek, Rafael Ruiz de Castañeda, Isabelle Bolon, Andrew Durso, Titouan Lorieul, Christophe Botella, Hervé Glotin, Julien Champ, Ivan Eggel, Willem-Pier Vellinga, Pierre Bonnet, Henning Müller",
+    "task": null,
+    "kind": "Lab overview"
+  },
+  {
+    "year": 2020,
+    "title": "LifeCLEF 2020 Teaser: Biodiversity Identification and Prediction Challenges",
+    "url": "https://doi.org/10.1007/978-3-030-45442-5_70",
+    "authors": "Alexis Joly, Hervé Goëau, Stefan Kahl, Christophe Botella, Rafael Ruiz De Castaneda, Hervé Glotin, Elijah Cole, Julien Champ, Benjamin Deneu, Maximillien Servajean, Titouan Lorieul, Willem-Pier Vellinga, Fabian-Robert Stöter, Andrew Durso, Pierre Bonnet, Henning Müller",
+    "task": null,
+    "kind": "ECIR preview"
+  },
+  {
+    "year": 2020,
+    "title": "Overview of LifeCLEF Plant Identification task 2020",
+    "authors": "Hervé Goëau, Pierre Bonnet, Alexis Joly",
+    "url": "https://ceur-ws.org/Vol-2696/paper_140.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2020,
+    "title": "Overview of the SnakeCLEF 2020: Automatic Snake Species Identification Challenge",
+    "authors": "Lukáš Picek, Isabelle Bolon, Andrew Durso, Rafael Ruiz de Castañeda",
+    "url": "https://ceur-ws.org/Vol-2696/paper_258.pdf",
+    "task": "SnakeCLEF"
+  },
+  {
+    "year": 2020,
+    "title": "Overview of BirdCLEF 2020: Bird Sound Recognition in Complex Acoustic Environments",
+    "authors": "Stefan Kahl, Mary Clapp, W. Alexander Hopping, Hervé Goëau, Hervé Glotin, Robert Planqué, Willem-Pier Vellinga, Alexis Joly",
+    "url": "https://ceur-ws.org/Vol-2696/paper_262.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2020,
+    "title": "Overview of LifeCLEF Location-based Species Prediction Task 2020 (GeoLifeCLEF)",
+    "authors": "Benjamin Deneu, Titouan Lorieul, Elijah Cole, Maximilien Servajean, Christophe Botella, Pierre Bonnet, Alexis Joly",
+    "url": "https://ceur-ws.org/Vol-2696/paper_272.pdf",
+    "task": "GeoLifeCLEF"
+  },
+  {
+    "year": 2020,
+    "title": "Xception Based Method for Bird Sound Recognition of BirdCLEF 2020",
+    "authors": "Jisheng Bai, Chen Chen, Jianfeng Chen",
+    "url": "https://ceur-ws.org/Vol-2696/paper_127.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2020,
+    "title": "Combination of Image and Location Information for Snake Species Identification using Object Detection and EfficientNets",
+    "authors": "Louise Bloch, Adrian Boketta, Christopher Keibel, Eric Mense, Alex Michailutschenko, Obioma Pelka, Johannes Rückert, Leon Willemeit, Christoph M. Friedrich",
+    "url": "https://ceur-ws.org/Vol-2696/paper_201.pdf",
+    "task": "SnakeCLEF"
+  },
+  {
+    "year": 2020,
+    "title": "Herbarium-Field Triplet Network for Cross-domain Plant Identification. NEUON Submission to LifeCLEF 2020 Plant",
+    "authors": "Sophia Chulif, Yang Loong Chang",
+    "url": "https://ceur-ws.org/Vol-2696/paper_158.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2020,
+    "title": "Using Triplet Loss for Bird Species Recognition on BirdCLEF 2020",
+    "authors": "Thailsson Clementino, Juan Colonna",
+    "url": "https://ceur-ws.org/Vol-2696/paper_143.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2020,
+    "title": "Participation of LIRMM / Inria to the GeoLifeCLEF 2020 Challenge",
+    "authors": "Benjamin Deneu, Maximilien Servajean, Pierre Bonnet, François Munoz, Alexis Joly",
+    "url": "https://ceur-ws.org/Vol-2696/paper_192.pdf",
+    "task": "GeoLifeCLEF"
+  },
+  {
+    "year": 2020,
+    "title": "Impact of Pretrained Networks For Snake Species Classification",
+    "authors": "Moorthy Gokula Krishnan",
+    "url": "https://ceur-ws.org/Vol-2696/paper_194.pdf",
+    "task": "SnakeCLEF"
+  },
+  {
+    "year": 2020,
+    "title": "Plant Species Identification Using Transfer Learning - PlantCLEF 2020",
+    "authors": "Nanda H Krishna, Rakesh M, Ram Kaushik R",
+    "url": "https://ceur-ws.org/Vol-2696/paper_139.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2020,
+    "title": "Bird Species Recognition via Neural Architecture Search",
+    "authors": "Markus Mühling, Jakob Franz, Nikolaus Korfhage, Bernd Freisleben",
+    "url": "https://ceur-ws.org/Vol-2696/paper_188.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2020,
+    "title": "Domain Adaptation in the Context of Herbarium Collections: A submission to PlantCLEF 2020",
+    "authors": "Juan Villacis, Hervé Goëau, Pierre Bonnet, Alexis Joly, Erick Mata-Montero",
+    "url": "https://ceur-ws.org/Vol-2696/paper_141.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2020,
+    "title": "Adversarial Consistent Learning on Partial Domain Adaptation of PlantCLEF 2020 Challenge",
+    "authors": "Youshan Zhang, Brian D. Davison",
+    "url": "https://ceur-ws.org/Vol-2696/paper_123.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2019,
+    "title": "Overview of LifeCLEF 2019: Identification of Amazonian Plants, South & North American Birds, and Niche Prediction",
+    "url": "https://doi.org/10.1007/978-3-030-28577-7_29",
+    "authors": "Alexis Joly, Hervé Goëau, Christophe Botella, Stefan Kahl, Maximillien Servajean, Hervé Glotin, Pierre Bonnet, Robert Planqué, Fabian Robert-Stöter, Willem-Pier Vellinga, Henning Müller",
+    "task": null,
+    "kind": "Lab overview"
+  },
+  {
+    "year": 2019,
+    "title": "LifeCLEF 2019: Biodiversity Identification and Prediction Challenges",
+    "url": "https://doi.org/10.1007/978-3-030-15719-7_37",
+    "authors": "Alexis Joly, Hervé Goëau, Christophe Botella, Stefan Kahl, Marion Poupard, Maximillien Servajean, Hervé Glotin, Pierre Bonnet, Willem-Pier Vellinga, Robert Planqué, Jan Schlüter, Fabian-Robert Stöter, Henning Müller",
+    "task": null,
+    "kind": "ECIR preview"
+  },
+  {
+    "year": 2019,
+    "title": "Overview of LifeCLEF Plant Identification Task 2019: diving into Data Deficient Tropical Countries",
+    "authors": "Hervé Goëau, Pierre Bonnet, Alexis Joly",
+    "url": "https://ceur-ws.org/Vol-2380/paper_247.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2019,
+    "title": "Overview of BirdCLEF 2019: Large-Scale Bird Recognition in Soundscapes",
+    "authors": "Stefan Kahl, Fabian-Robert Stöter, Hervé Goëau, Hervé Glotin, Bob Planque, Willem-Pier Vellinga, Alexis Joly",
+    "url": "https://ceur-ws.org/Vol-2380/paper_256.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2019,
+    "title": "Overview of GeoLifeCLEF 2019: Plant Species Prediction using Environment and Animal Occurrences",
+    "authors": "Christophe Botella, Maximilien Servajean, Pierre Bonnet, Alexis Joly",
+    "url": "https://ceur-ws.org/Vol-2380/paper_257.pdf",
+    "task": "GeoLifeCLEF"
+  },
+  {
+    "year": 2019,
+    "title": "Location-Based Species Recommendation - GeoLifeCLEF 2019 Challenge",
+    "authors": "Costel-Sergiu Atodiresei, Adrian Iftene",
+    "url": "https://ceur-ws.org/Vol-2380/paper_60.pdf",
+    "task": "GeoLifeCLEF"
+  },
+  {
+    "year": 2019,
+    "title": "Inception-v3 Based Method of LifeCLEF 2019 Bird Recognition",
+    "authors": "Jisheng Bai, Bolun Wang, Chen Chen, Jianfeng Chen, Zhonghua Fu",
+    "url": "https://ceur-ws.org/Vol-2380/paper_52.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2019,
+    "title": "Plant Identification on Amazonian and Guiana Shield Flora: NEUON submission to LifeCLEF 2019 Plant",
+    "authors": "Sophia Chulif, Kiat Jing Heng, Teck Wei Chan, Mohammad Abdullah Al Monnaf, Yang Loong Chang",
+    "url": "https://ceur-ws.org/Vol-2380/paper_168.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2019,
+    "title": "Species Recommendation using Machine Learning - GeoLifeCLEF 2019",
+    "authors": "Nanda H Krishna, Praveen Kumar R, Ram Kaushik R, Mirunalini P, Aravindan Chandrabose, Jaisakthi S M",
+    "url": "https://ceur-ws.org/Vol-2380/paper_71.pdf",
+    "task": "GeoLifeCLEF"
+  },
+  {
+    "year": 2019,
+    "title": "Bird Sound Classification Using Convolutional Neural Networks",
+    "authors": "Chih-Yuan Koh, Jaw-Yuan Chang, Chiang-Lin Tai, Da-Yo Huang, Han-Hsing Hsieh, Yi-Wen Liu",
+    "url": "https://ceur-ws.org/Vol-2380/paper_68.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2019,
+    "title": "Bird Species Identification in Soundscapes",
+    "authors": "Mario Lasseck",
+    "url": "https://ceur-ws.org/Vol-2380/paper_86.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2019,
+    "title": "Species Recommendation using Intensity Models and Sampling Bias Correction (GeoLifeCLEF 2019: Lof_of_Lof team)",
+    "authors": "Pascal Monestiez, Christophe Botella",
+    "url": "https://ceur-ws.org/Vol-2380/paper_170.pdf",
+    "task": "GeoLifeCLEF"
+  },
+  {
+    "year": 2019,
+    "title": "Location-Based Plant Species Prediction Using A CNN Model Trained On Several Kingdoms - Best Method Of GeoLifeCLEF 2019 Challenge",
+    "authors": "Mathilde Negri, Maximilien Servajean, Benjamin Deneu, Alexis Joly",
+    "url": "https://ceur-ws.org/Vol-2380/paper_97.pdf",
+    "task": "GeoLifeCLEF"
+  },
+  {
+    "year": 2019,
+    "title": "Non-local DenseNet for Plant CLEF 2019 Contest",
+    "authors": "Dat Nguyen Thanh, Georges Quénot, Lorraine Goeuriot",
+    "url": "https://ceur-ws.org/Vol-2380/paper_114.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2019,
+    "title": "Recognition of the Amazonian flora by Inception Networks with Test-time Class Prior Estimation",
+    "authors": "Lukáš Picek, Milan Šulc, Jiří Matas",
+    "url": "https://ceur-ws.org/Vol-2380/paper_108.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2019,
+    "title": "Plant Recommendation using Environment and Biotic Associations",
+    "authors": "Sara Si-Moussi, Mickael Hedde, Wilfried Thuiller",
+    "url": "https://ceur-ws.org/Vol-2380/paper_72.pdf",
+    "task": "GeoLifeCLEF"
+  },
+  {
+    "year": 2018,
+    "title": "Overview of LifeCLEF 2018: A Large-Scale Evaluation of Species Identification and Recommendation Algorithms in the Era of AI",
+    "url": "https://doi.org/10.1007/978-3-319-98932-7_24",
+    "authors": "Alexis Joly, Hervé Goëau, Christophe Botella, Hervé Glotin, Pierre Bonnet, Willem-Pier Vellinga, Robert Planqué, Henning Müller",
+    "task": null,
+    "kind": "Lab overview"
+  },
+  {
+    "year": 2018,
+    "title": "Overview of GeoLifeCLEF 2018: Location-based Species Recommendation",
+    "authors": "Christophe Botella, Pierre Bonnet, François Munoz, Pascal Monestiez, Alexis Joly",
+    "url": "https://ceur-ws.org/Vol-2125/invited_paper_8.pdf",
+    "task": "GeoLifeCLEF"
+  },
+  {
+    "year": 2018,
+    "title": "Overview of BirdCLEF 2018: Monospecies vs. Soundscape Bird Identification",
+    "authors": "Hervé Goëau, Stefan Kahl, Hervé Glotin, Bob Planque, Willem-Pier Vellinga, Alexis Joly",
+    "url": "https://ceur-ws.org/Vol-2125/invited_paper_9.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2018,
+    "title": "Overview of ExpertLifeCLEF 2018: how far Automated Identification Systems are from the Best Experts?",
+    "authors": "Hervé Goëau, Pierre Bonnet, Alexis Joly",
+    "url": "https://ceur-ws.org/Vol-2125/invited_paper_10.pdf",
+    "task": "ExperLifeCLEF"
+  },
+  {
+    "year": 2018,
+    "title": "Plant Identification with Deep Learning Ensembles",
+    "authors": "Sara Atito, Berri Yanikoglu, Erchan Aptoula, Îpek Ganiyusufoglu, Aras Yildiz, Kerem Yildirir, Baris Sevilmis, M. Umut Sen",
+    "url": "https://ceur-ws.org/Vol-2125/paper_176.pdf",
+    "task": "ExperLifeCLEF"
+  },
+  {
+    "year": 2018,
+    "title": "Location-based Species Recommendation using Co-occurrences and Environment- GeoLifeCLEF 2018 Challenge",
+    "authors": "Benjamin Deneu, Maximilien Servajean, Christophe Botella, Alexis Joly",
+    "url": "https://ceur-ws.org/Vol-2125/paper_119.pdf",
+    "task": "GeoLifeCLEF"
+  },
+  {
+    "year": 2018,
+    "title": "Large-Scale Plant Classification using Deep Convolutional Neural Networks",
+    "authors": "Josef Haupt, Stefan Kahl, Danny Kowerko, Maximilian Eibl",
+    "url": "https://ceur-ws.org/Vol-2125/paper_92.pdf",
+    "task": "ExperLifeCLEF"
+  },
+  {
+    "year": 2018,
+    "title": "A Baseline for Large-Scale Bird Species Identification in Field Recordings",
+    "authors": "Stefan Kahl, Thomas Wilhelm-Stein, Holger Klinck, Danny Kowerko, Maximilian Eibl",
+    "url": "https://ceur-ws.org/Vol-2125/paper_85.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2018,
+    "title": "Audio-based Bird Species Identification with Deep Convolutional Neural Networks",
+    "authors": "Mario Lasseck",
+    "url": "https://ceur-ws.org/Vol-2125/paper_140.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2018,
+    "title": "Machines vs. Human Experts: Contribution to the ExpertLifeCLEF 2018 Plant Identification Task",
+    "authors": "Mario Lasseck",
+    "url": "https://ceur-ws.org/Vol-2125/paper_151.pdf",
+    "task": "ExperLifeCLEF"
+  },
+  {
+    "year": 2018,
+    "title": "Convolutional Long Short-Term Memory Neural Networks for Hierarchical Species Prediction",
+    "authors": "Nithish B Moudhgalya, Sharan Sundar S, Siddharth Divi, P Mirunalini, Chandrabose Aravindan, S. M. Jaisakthi",
+    "url": "https://ceur-ws.org/Vol-2125/paper_184.pdf",
+    "task": "GeoLifeCLEF"
+  },
+  {
+    "year": 2018,
+    "title": "Bird Sound Classification using a Bidirectional LSTM",
+    "authors": "Lukas Müller, Mario Marti",
+    "url": "https://ceur-ws.org/Vol-2125/paper_134.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2018,
+    "title": "Bird Identification from Timestamped, Geotagged Audio Recordings",
+    "authors": "Jan Schlüter",
+    "url": "https://ceur-ws.org/Vol-2125/paper_181.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2018,
+    "title": "Plant Recognition by Inception Networks with Test-time Class Prior Estimation",
+    "authors": "Milan Šulc, Lukáš Picek, Jiří Matas",
+    "url": "https://ceur-ws.org/Vol-2125/paper_152.pdf",
+    "task": "ExperLifeCLEF"
+  },
+  {
+    "year": 2018,
+    "title": "Species Prediction based on Environmental Variables using Machine Learning Techniques",
+    "authors": "Stefan Taubert, Max Mauermann, Stefan Kahl, Danny Kowerko, Maximilian Eibl",
+    "url": "https://ceur-ws.org/Vol-2125/paper_93.pdf",
+    "task": "GeoLifeCLEF"
+  },
+  {
+    "year": 2018,
+    "title": "Construction and Improvements of Bird Songs' Classification System",
+    "authors": "Haiwei Wu, Ming Li",
+    "url": "https://ceur-ws.org/Vol-2125/paper_77.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2017,
+    "title": "LifeCLEF 2017 Lab Overview: Multimedia Species Identification Challenges",
+    "url": "https://doi.org/10.1007/978-3-319-65813-1_24",
+    "authors": "Alexis Joly, Hervé Goëau, Hervé Glotin, Concetto Spampinato, Pierre Bonnet, Willem-Pier Vellinga, Jean-Christophe Lombardo, Robert Planqué, Simone Palazzo, Henning Müller",
+    "task": null,
+    "kind": "Lab overview"
+  },
+  {
+    "year": 2017,
+    "title": "LifeCLEF Bird Identification Task 2017",
+    "authors": "Hervé Goëau, Hervé Glotin, Willem-Pier Vellinga, Bob Planque, Alexis Joly",
+    "url": "https://ceur-ws.org/Vol-1866/invited_paper_8.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2017,
+    "title": "Plant Identification Based on Noisy Web Data: the Amazing Performance of Deep Learning (LifeCLEF 2017)",
+    "authors": "Hervé Goëau, Pierre Bonnet, Alexis Joly",
+    "url": "https://ceur-ws.org/Vol-1866/invited_paper_9.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2017,
+    "title": "Plant Identification with Large Number of Classes: SabanciU-GebzeTU System in PlantCLEF 2017",
+    "authors": "Sara Atito, Berrin Yanikoglu, Erchan Aptoula",
+    "url": "https://ceur-ws.org/Vol-1866/paper_175.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2017,
+    "title": "A Multi-modal Deep Neural Network approach to Bird-song Identification",
+    "authors": "Botond Fazekas, Alexander Schindler, Thomas Lidy",
+    "url": "https://ceur-ws.org/Vol-1866/paper_179.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2017,
+    "title": "Recognizing Bird Species in Audio Files Using Transfer Learning",
+    "authors": "Andreas Fritzler, Sven Koitka, Christoph M. Friedrich",
+    "url": "https://ceur-ws.org/Vol-1866/paper_169.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2017,
+    "title": "Residual Network with Delayed Max Pooling for Very Large Scale Plant Identification",
+    "authors": "Siang Thye Hang, Masaki Aono",
+    "url": "https://ceur-ws.org/Vol-1866/paper_134.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2017,
+    "title": "Automatic Whale Matching System using Feature Descriptor",
+    "authors": "S.M. Jaisakthi, P. Mirunalini, Rutuja Jadhav",
+    "url": "https://ceur-ws.org/Vol-1866/paper_155.pdf",
+    "task": "SeaCLEF"
+  },
+  {
+    "year": 2017,
+    "title": "Large-Scale Bird Sound Classification using Convolutional Neural Networks",
+    "authors": "Stefan Kahl, Thomas Wilhelm-Stein, Hussein Hussein, Holger Klinck, Danny Kowerko, Marc Ritter, Maximilian Eibl",
+    "url": "https://ceur-ws.org/Vol-1866/paper_143.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2017,
+    "title": "Image-based Plant Species Identification with Deep Convolutional Neural Networks",
+    "authors": "Mario Lasseck",
+    "url": "https://ceur-ws.org/Vol-1866/paper_174.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2017,
+    "title": "LifeClef 2017 Plant Identification Challenge: Classifying Plants using Generic-Organ Correlation Features",
+    "authors": "Sue Han Lee, Yang Loong Chang, Chee Seng Chan",
+    "url": "https://ceur-ws.org/Vol-1866/paper_162.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2017,
+    "title": "Improving Model Performance for Plant Image Classification With Filtered Noisy Images",
+    "authors": "Andreas R. Ludwig, Helga Piorek, Andreas H. Kelch, David Rex, Sven Koitka, Christoph M. Friedrich",
+    "url": "https://ceur-ws.org/Vol-1866/paper_168.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2017,
+    "title": "Image Matching for Individual Recognition with SIFT, RANSAC and MCL",
+    "authors": "Dávid Papp, Ferenc Mogyorósi, Gábor Szücs",
+    "url": "https://ceur-ws.org/Vol-1866/paper_163.pdf",
+    "task": "SeaCLEF"
+  },
+  {
+    "year": 2017,
+    "title": "Audio Bird Classification with Inception-v4 extended with Time and Time-Frequency Attention Mechanisms",
+    "authors": "Antoine Sevilla, Hervé Glotin",
+    "url": "https://ceur-ws.org/Vol-1866/paper_177.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2017,
+    "title": "UPB HES SO @ PlantCLEF 2017: Automatic Plant Image Identification using Transfer Learning via Convolutional Neural Networks",
+    "authors": "Alexandru Toma, Liviu Daniel Stefan, Bogdan Ionescu",
+    "url": "https://ceur-ws.org/Vol-1866/paper_165.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2017,
+    "title": "Marine Animal Detection and Recognition with Advanced Deep Learning Models",
+    "authors": "Peiqin Zhuang, Linjie Xing, Yanlin Liu, Sheng Guo, Yu Qiao",
+    "url": "https://ceur-ws.org/Vol-1866/paper_166.pdf",
+    "task": "SeaCLEF"
+  },
+  {
+    "year": 2017,
+    "title": "Learning with Noisy and Trusted Labels for Fine-Grained Plant Recognition",
+    "authors": "Milan Šulc, Jiří Matas",
+    "url": "https://ceur-ws.org/Vol-1866/paper_167.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2016,
+    "title": "LifeCLEF 2016: Multimedia Life Species Identification Challenges",
+    "url": "https://doi.org/10.1007/978-3-319-44564-9_26",
+    "authors": "Alexis Joly, Hervé Goëau, Hervé Glotin, Concetto Spampinato, Pierre Bonnet, Willem-Pier Vellinga, Julien Champ, Robert Planqué, Simone Palazzo, Henning Müller",
+    "task": null,
+    "kind": "Lab overview"
+  },
+  {
+    "year": 2016,
+    "title": "Plant Identification in an Open-world (LifeCLEF 2016)",
+    "authors": "Hervé Goëau, Pierre Bonnet, Alexis Joly",
+    "url": "https://ceur-ws.org/Vol-1609/16090428.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2016,
+    "title": "LifeCLEF Bird Identification Task 2016: The arrival of Deep learning",
+    "authors": "Hervé Goëau, Hervé Glotin, Willem-Pier Vellinga, Robert Planqué, Alexis Joly",
+    "url": "https://ceur-ws.org/Vol-1609/16090440.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2016,
+    "title": "Floristic participation at LifeCLEF 2016 Plant Identification Task",
+    "authors": "Julien Champ, Hervé Goëau, Alexis Joly",
+    "url": "https://ceur-ws.org/Vol-1609/16090450.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2016,
+    "title": "Bluefield (KDE TUT) at LifeCLEF 2016 Plant Identification Task",
+    "authors": "Siang Thye Hang, Atsushi Tatsuma, Masaki Aono",
+    "url": "https://ceur-ws.org/Vol-1609/16090459.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2016,
+    "title": "Unsupervised Individual Whales Identification: Spot the Difference in the Ocean",
+    "authors": "Alexis Joly, Jean-Christophe Lombardo, Julien Champ, Anjara Saloma",
+    "url": "https://ceur-ws.org/Vol-1609/16090469.pdf",
+    "task": "SeaCLEF"
+  },
+  {
+    "year": 2016,
+    "title": "SeaCLEF 2016: Object Proposal Classification for Fish Detection in Underwater Videos",
+    "authors": "Jonas Jäger, Erik Rodner, Joachim Denzler, Viviane Wolff, Klaus Fricke-Neuderth",
+    "url": "https://ceur-ws.org/Vol-1609/16090481.pdf",
+    "task": "SeaCLEF"
+  },
+  {
+    "year": 2016,
+    "title": "Improving Bird Identification using Multiresolution Template Matching and Feature Selection during Training",
+    "authors": "Mario Lasseck",
+    "url": "https://ceur-ws.org/Vol-1609/16090490.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2016,
+    "title": "Plant Identification System based on a Convolutional Neural Network for the LifeClef 2016 Plant Classification Task",
+    "authors": "Sue Han Lee, Yang Loong Chang, Chee Seng Chan, Paolo Remagnino",
+    "url": "https://ceur-ws.org/Vol-1609/16090502.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2016,
+    "title": "Feature Learning via Mixtures of DCNNs for Fine-Grained Plant Classification",
+    "authors": "Chris McCool, Zongyuan Ge, Peter Corke",
+    "url": "https://ceur-ws.org/Vol-1609/16090511.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2016,
+    "title": "Open-set Plant Identification Using an Ensemble of Deep Convolutional Neural Networks",
+    "authors": "Mostafa Mehdipour Ghazi, Berrin Yanikoglu, Erchan Aptoula",
+    "url": "https://ceur-ws.org/Vol-1609/16090518.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2016,
+    "title": "Object Detection, Classification, Tracking and individual Recognition for Sea Images and Videos",
+    "authors": "Dávid Papp, Dániel Lovas, Gábor Szücs",
+    "url": "https://ceur-ws.org/Vol-1609/16090525.pdf",
+    "task": "SeaCLEF"
+  },
+  {
+    "year": 2016,
+    "title": "Recognizing Bird Species in Audio Recordings using Deep Convolutional Neural Networks",
+    "authors": "Karol Piczak",
+    "url": "https://ceur-ws.org/Vol-1609/16090534.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2016,
+    "title": "Bag of MFCC-based Words for Bird Identification",
+    "authors": "Julien Ricard, Hervé Glotin",
+    "url": "https://ceur-ws.org/Vol-1609/16090544.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2016,
+    "title": "Audio Based Bird Species Identification using Deep Learning Techniques",
+    "authors": "Elias Sprengel, Martin Jaggi, Yannic Kilcher, Thomas Hofmann",
+    "url": "https://ceur-ws.org/Vol-1609/16090547.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2016,
+    "title": "Convolutional Neural Networks for Large-Scale Bird Song Classification in Noisy Environment",
+    "authors": "Bálint Pál Tóth, Bálint Czeba",
+    "url": "https://ceur-ws.org/Vol-1609/16090560.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2016,
+    "title": "Deep Learning and SVM Classification for Plant Recognition in Content-Based Large Scale Image Retrieval",
+    "authors": "Bálint Pál Tóth, Márton Tóth, Dávid Papp, Gábor Szücs",
+    "url": "https://ceur-ws.org/Vol-1609/16090569.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2016,
+    "title": "Very Deep Residual Networks with MaxOut for Plant Identification in the Wild",
+    "authors": "Milan Šulc, Dmytro Mishkin, Jiří Matas",
+    "url": "https://ceur-ws.org/Vol-1609/16090579.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2015,
+    "title": "LifeCLEF 2015: Multimedia Life Species Identification Challenges",
+    "url": "https://doi.org/10.1007/978-3-319-24027-5_46",
+    "authors": "Alexis Joly, Hervé Goëau, Hervé Glotin, Concetto Spampinato, Pierre Bonnet, Willem-Pier Vellinga, Robert Planqué, Andreas Rauber, Simone Palazzo, Bob Fisher, Henning Müller",
+    "task": null,
+    "kind": "Lab overview"
+  },
+  {
+    "year": 2015,
+    "title": "LifeCLEF Bird Identification Task 2015",
+    "authors": "Hervé Goëau, Hervé Glotin, Willem-Pier Vellinga, Bob Planque, Andreas Rauber, Alexis Joly",
+    "url": "https://ceur-ws.org/Vol-1391/156-CR.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2015,
+    "title": "LifeCLEF Plant Identification Task 2015",
+    "authors": "Hervé Goëau, Pierre Bonnet, Alexis Joly",
+    "url": "https://ceur-ws.org/Vol-1391/157-CR.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2015,
+    "title": "Shared Nearest Neighbors Match Kernel for Bird Songs Identification - LifeCLEF 2015 Challenge",
+    "authors": "Alexis Joly, Valentin Leveau, Julien Champ, Olivier Buisson",
+    "url": "https://ceur-ws.org/Vol-1391/138-CR.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2015,
+    "title": "Exploring the Use of Local Descriptors for Fish Recognition in LifeCLEF 2015",
+    "authors": "Jorge Cabrera-Gámez, Modesto Castrillón Santana, Antonio Domínguez-Brito, Daniel Hernandez-Sosa, Josep Isern-González, Javier Lorenzo-Navarro",
+    "url": "https://ceur-ws.org/Vol-1391/49-CR.pdf",
+    "task": "FishCLEF"
+  },
+  {
+    "year": 2015,
+    "title": "A Comparative Study of Fine-grained Classification Methods in the Context of the LifeCLEF Plant Identification Challenge 2015",
+    "authors": "Julien Champ, Titouan Lorieul, Maximilien Servajean, Alexis Joly",
+    "url": "https://ceur-ws.org/Vol-1391/30-CR.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2015,
+    "title": "Plant Identification with Deep Convolutional Neural Network: SNUMedinfo at LifeCLEF Plant Identification Task 2015",
+    "authors": "Sungbin Choi",
+    "url": "https://ceur-ws.org/Vol-1391/82-CR.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2015,
+    "title": "Fish Identification in Underwater Video with Deep Convolutional Neural Network: SNUMedinfo at LifeCLEF Fish task 2015",
+    "authors": "Sungbin Choi",
+    "url": "https://ceur-ws.org/Vol-1391/110-CR.pdf",
+    "task": "FishCLEF"
+  },
+  {
+    "year": 2015,
+    "title": "SVM classification of moving objects tracked by Kalman filter and Hungarian method",
+    "authors": "Gábor Szűcs, Dávid Papp, Dániel Lovas",
+    "url": "https://ceur-ws.org/Vol-1391/40-CR.pdf",
+    "task": "FishCLEF"
+  },
+  {
+    "year": 2015,
+    "title": "Content Specific Feature Learning for Fine-Grained Plant Classification",
+    "authors": "Zongyuan Ge, Chris Mccool, Conrad Sanderson, Peter Corke",
+    "url": "https://ceur-ws.org/Vol-1391/39-CR.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2015,
+    "title": "Improved Automatic Bird Identification through Decision Tree based Feature Selection and Bagging",
+    "authors": "Mario Lasseck",
+    "url": "https://ceur-ws.org/Vol-1391/160-CR.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2015,
+    "title": "MICA at LifeCLEF 2015: Multi-organ Plant Identification",
+    "authors": "Thi-Lan Le, Duong Nam-Duong, Hai Vu, Thanh-Nhan Nguyen",
+    "url": "https://ceur-ws.org/Vol-1391/21-CR.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2015,
+    "title": "Sabanci-Okan System in LifeCLEF 2015 Plant Identification Competition",
+    "authors": "Mostafa Mehdipour Ghazi, Berrin Yanikoglu, Erchan Aptoula, Ozlem Muslu, Murat Can Ozdemir",
+    "url": "https://ceur-ws.org/Vol-1391/43-CR.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2015,
+    "title": "A Fast Baseline System for Large Scale Bird Identification",
+    "authors": "Ivan Vladimir Meza Ruiz, Adrian Espino Gamez, Frine A. Sonalo Hernandez, Toaki Esaú Villarreal Olvera",
+    "url": "https://ceur-ws.org/Vol-1391/79-CR.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2015,
+    "title": "A MARFCLEF Approach to LifeCLEF 2015 Tasks",
+    "authors": "Serguei Mokhov",
+    "url": "https://ceur-ws.org/Vol-1391/165-CR.pdf",
+    "task": null
+  },
+  {
+    "year": 2015,
+    "title": "Fine-tuning Deep Convolutional Networks for Plant Recognition",
+    "authors": "Angie K. Reyes, Juan C. Caicedo, Jorge E. Camargo",
+    "url": "https://ceur-ws.org/Vol-1391/121-CR.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2015,
+    "title": "BirdCLEF 2015 Submission: Unsupervised Feature Learning from Audio",
+    "authors": "Dan Stowell",
+    "url": "https://ceur-ws.org/Vol-1391/4-CR.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2015,
+    "title": "The Xeno-canto Collection and its Relation to Sound Recognition and Classification",
+    "authors": "Willem-Pier Vellinga, Bob Planque",
+    "url": "https://ceur-ws.org/Vol-1391/166-CR.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2014,
+    "title": "LifeCLEF 2014: Multimedia Life Species Identification Challenges",
+    "url": "https://doi.org/10.1007/978-3-319-11382-1_20",
+    "authors": "Alexis Joly, Hervé Goëau, Hervé Glotin, Concetto Spampinato, Pierre Bonnet, Willem-Pier Vellinga, Robert Planque, Andreas Rauber, Robert Fisher, Henning Müller",
+    "task": null,
+    "kind": "Lab overview"
+  },
+  {
+    "year": 2014,
+    "title": "LifeCLEF Bird Identification Task 2014",
+    "authors": "Hervé Goëau, Hervé Glotin, Willem-Pier Vellinga, Robert Planqué, Andreas Rauber, Alexis Joly",
+    "url": "https://ceur-ws.org/Vol-1180/CLEF2014wn-Life-GoeauEt2014a.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2014,
+    "title": "LifeCLEF Plant Identification Task 2014",
+    "authors": "Alexis Joly, Hervé Goëau",
+    "url": "https://ceur-ws.org/Vol-1180/CLEF2014wn-Life-JolyEt2014a.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2014,
+    "title": "Overview of the LifeCLEF 2014 Fish Task",
+    "authors": "Concetto Spampinato, Simone Palazzo, Bas Boom, Robert Fisher",
+    "url": "https://ceur-ws.org/Vol-1180/CLEF2014wn-Life-SpampinatoEt2014.pdf",
+    "task": "FishCLEF"
+  },
+  {
+    "year": 2014,
+    "title": "Instance-based Bird Species Identification with Undiscriminant Features Pruning",
+    "authors": "Alexis Joly, Julien Champ, Olivier Buisson",
+    "url": "https://ceur-ws.org/Vol-1180/CLEF2014wn-Life-JolyEt2014b.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2014,
+    "title": "A Deep Neural Network Approach to the LifeCLEF 2014 Bird Task",
+    "authors": "Hendrik Vincent Koops, Jan van Balen, Frans Wiering",
+    "url": "https://ceur-ws.org/Vol-1180/CLEF2014wn-Life-KoopsEt2014.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2014,
+    "title": "Large-scale Identification of Birds in Audio Recordings",
+    "authors": "Mario Lasseck",
+    "url": "https://ceur-ws.org/Vol-1180/CLEF2014wn-Life-Lasseck2014.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2014,
+    "title": "Bird Classification using Ensemble Classifiers",
+    "authors": "Yi Ren Leng, Jonathan William Dennis, Huy Dat Tran",
+    "url": "https://ceur-ws.org/Vol-1180/CLEF2014wn-Life-LengEt2014.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2014,
+    "title": "SVM Candidates and Sparse Representation for Bird Identification",
+    "authors": "Rodrigo Martinez, Laura Silva, Toaki Esaú Villareal Olvera, Gibran Fuentes, Ivan Vladimir Meza Ruiz",
+    "url": "https://ceur-ws.org/Vol-1180/CLEF2014wn-Life-MartinezEt2014.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2014,
+    "title": "Participation of Group SCS to LifeCLEF Bird Identification Challenge 2014",
+    "authors": "James Northcott",
+    "url": "https://ceur-ws.org/Vol-1180/CLEF2014wn-Life-Northcott2014.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2014,
+    "title": "Audio-only Bird Classification Using Unsupervised Feature Learning",
+    "authors": "Dan Stowell, Mark Plumbley",
+    "url": "https://ceur-ws.org/Vol-1180/CLEF2014wn-Life-StowellEt2014.pdf",
+    "task": "BirdCLEF"
+  },
+  {
+    "year": 2014,
+    "title": "Wlab of University of Szeged at ImageCLEF 2014 Plant Identification Task",
+    "authors": "András Bánhalmi, Dénes Paczolay, Vilmos Bilicki, László Nyúl, Árpád Sárosi",
+    "url": "https://ceur-ws.org/Vol-1180/CLEF2014wn-Life-BanhalmiEt2014.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2014,
+    "title": "IBM Research Australia at LifeCLEF2014: Plant Identification Task",
+    "authors": "Qiang Chen, Mani Abedini, Rahil Garnavi, Xi Liang",
+    "url": "https://ceur-ws.org/Vol-1180/CLEF2014wn-Life-ChenEt2014.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2014,
+    "title": "Maestra at LifeCLEF 2014 Plant Task: Plant Identification using Visual Data",
+    "authors": "Ivica Dimitrovski, Gjorgji Madjarov, Dragi Kocev, Petre Lameski",
+    "url": "https://ceur-ws.org/Vol-1180/CLEF2014wn-Life-DimitrovskiEt2014.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2014,
+    "title": "A Visual Search of Multimedia Documents in ImageCLEF 2014",
+    "authors": "Sana Fakhfakh Akrout, Belhassen Akrout, Mohamed Tmar, Walid Mahdi",
+    "url": "https://ceur-ws.org/Vol-1180/CLEF2014wn-Life-FakhfakhEt2014.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2014,
+    "title": "PlantNet Participation at LifeCLEF2014 Plant Identification Task",
+    "authors": "Hervé Goëau, Alexis Joly, Itheri Yahiaoui",
+    "url": "https://ceur-ws.org/Vol-1180/CLEF2014wn-Life-GoeauEt2014b.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2014,
+    "title": "Plant Species Recognition using Bag-Of-Word with SVM Classifier in the Context of the LifeCLEF Challenge",
+    "authors": "Mohamed Issolah, Diane Lingrand, Frederic Precioso",
+    "url": "https://ceur-ws.org/Vol-1180/CLEF2014wn-Life-IssolahEt2014.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2014,
+    "title": "MIRACL at ImageCLEF 2014: Plant Identification Task",
+    "authors": "Hanen Karamti, Sana Fakhfakh, Mohamed Tmar, Faiez Gargouri",
+    "url": "https://ceur-ws.org/Vol-1180/CLEF2014wn-Life-KaramtiEt2014.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2014,
+    "title": "Fine-Grained Plant Classification Using Convolutional Neural Networks for Feature Extraction",
+    "authors": "Niko Sunderhauf, Chris Mccool, Ben Upcroft, Tristan Perez",
+    "url": "https://ceur-ws.org/Vol-1180/CLEF2014wn-Life-SunderhaufEt2014.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2014,
+    "title": "Viewpoints Combined Classification Method in Image-based Plant Identification Task",
+    "authors": "Gábor Szűcs, Dávid Papp, Dániel Lovas",
+    "url": "https://ceur-ws.org/Vol-1180/CLEF2014wn-Life-SzucsEt2014.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2014,
+    "title": "Sabanci-Okan System at LifeCLEF 2014 Plant Identification Competition",
+    "authors": "Berrin Yanikoglu, S.Tolga Yildiran, Caglar Tirkaz, Erchan Aptoula",
+    "url": "https://ceur-ws.org/Vol-1180/CLEF2014wn-Life-YanicogluEt2014.pdf",
+    "task": "PlantCLEF"
+  },
+  {
+    "year": 2014,
+    "title": "Fish Species Recognition from Video using SVM Classifier",
+    "authors": "Katy Blanc, Diane Lingrand, Frédéric Precioso",
+    "url": "https://ceur-ws.org/Vol-1180/CLEF2014wn-Life-BlancEt2014.pdf",
+    "task": "FishCLEF"
+  },
+  {
+    "year": 2014,
+    "title": "Efficient Instance-based Fish Species Visual Identification by Global Representation",
+    "authors": "Pierre-Hugues Joalland, Sébastien Paris, Hervé Glotin",
+    "url": "https://ceur-ws.org/Vol-1180/CLEF2014wn-Life-JoallandEt2014.pdf",
+    "task": "FishCLEF"
+  }
+]

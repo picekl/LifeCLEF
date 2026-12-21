@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SnakeCLEF 2024 · LifeCLEF</title>
+<meta name="description" content="Identify snakes from photographs and locality data while limiting costly mistakes. The organizers expanded the private test set to cover more underrepresented regions.">
+<link rel="icon" href="../../assets/mark.svg"><link rel="stylesheet" href="../../style.css">
+<script defer src="../../site.js"></script></head>
+<body class="inner">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/mark.svg" width="38" height="38" alt="">LifeCLEF</a>
+<nav id="nav" aria-label="Main"><a href="../../index.html#challenges">Challenges</a><a href="../../index.html#schedule">Schedule</a><a href="../../index.html#archive">Archive</a><a href="../../index.html#about">About</a></nav>
+<a class="conference" href="https://clef2027.clef-initiative.eu/">CLEF 2027 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<button id="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 7h20M2 17h20"/></svg></button>
+</div></header>
+<main id="main" tabindex="-1">
+<div class="past-head">
+<div class="wrap">
+<div class="trail" role="navigation" aria-label="Breadcrumb"><a href="../../index.html#archive">← Past editions</a>
+<span aria-hidden="true">/</span><a href="index.html">LifeCLEF 2024</a>
+</div>
+<h1>SnakeCLEF <span>2024</span></h1>
+<p>Identify snakes from photographs and locality data while limiting costly mistakes. The organizers expanded the private test set to cover more underrepresented regions.</p>
+<div class="siblings" role="navigation" aria-label="LifeCLEF 2024 challenges"><a href="index.html"  >Overview</a><a href="birdclef.html"  >BirdCLEF</a><a href="fungiclef.html"  >FungiCLEF</a><a href="geolifeclef.html"  >GeoLifeCLEF</a><a href="plantclef.html"  >PlantCLEF</a><a href="snakeclef.html" class="selected" aria-current="page">SnakeCLEF</a></div>
+</div></div>
+<div class="wrap reading">
+<div class="index-box" role="navigation" aria-labelledby="contents">
+<h2 id="contents">On this page</h2>
+<a href="#facts">Challenge summary</a>
+<a href="#resources">Key resources</a>
+<a href="#papers-section">Publications</a>
+<a href="#record">Original description</a>
+<a href="#section-1">Tentative Timeline</a><a href="#section-2">Results</a><a href="#section-3">Private Leaderboard Evaluation</a><a href="#section-4">Motivation</a><a href="#section-5">Task Description</a><a href="#section-6">Participation requirements</a><a href="#section-7">Publication Track</a><a href="#section-8">Context</a><a href="#section-9">Data</a><a href="#section-10">Evaluation process</a><a href="#section-11">Other Resources</a><a href="#section-12">Organizers</a><a href="#section-13">Machine Learning</a><a href="#section-14">Herpatology</a><a href="#section-15">Clinical Expert</a><a href="#section-16">Credits</a><a href="#section-17">Acknowledgement</a>
+<a href="#uploads">Attachments (2)</a>
+<a class="origin" href="https://www.imageclef.org/node/319">View on ImageCLEF <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+</div>
+<article aria-label="SnakeCLEF 2024">
+
+<dl id="facts" aria-label="Challenge summary"><div><dt>Dataset</dt><dd>The 2023 development set covered 1,784 snake species. Supplementary tables related species to countries and indicated which species were venomous.</dd></div><div><dt>Evaluation</dt><dd>Accuracy, macro F1, venomous species confusion error and measures that penalize different mistakes according to their consequences.</dd></div><div><dt>Results</dt><dd>upupup placed first, followed by jack-etheredge and TZTEK.</dd></div></dl>
+<h2 id="resources">Key resources</h2><div class="resource-links"><a href="https://huggingface.co/spaces/BVRA/SnakeCLEF2024">Competition and results <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://ptak.felk.cvut.cz/plants/plants/SnakeCLEF2023/SnakeCLEF2023-TrainMetadata-iNat.csv">Training metadata <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://ptak.felk.cvut.cz/plants/plants/SnakeCLEF2023/SnakeCLEF2023-TrainMetadata-HM.csv">Additional training metadata <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://ptak.felk.cvut.cz/plants/plants/SnakeCLEF2023/SnakeCLEF2023-ValMetadata.csv">Validation metadata <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+<h2 id="papers-section">Publications</h2>
+  <ul class="related" role="list"><li class="paper"><small>2024 · SnakeCLEF</small>
+  <a href="https://ceur-ws.org/Vol-3740/paper-188.pdf">Overview of SnakeCLEF 2024: Revisiting Snake Species Identification in Medically Important Scenarios <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Lukas Picek, Marek Hrúz, Andrew M. Durso</p></li><li class="paper"><small>2024 · SnakeCLEF</small>
+  <a href="https://ceur-ws.org/Vol-3740/paper-194.pdf">Generalizable Training Techniques for Fine-Grained Long-Tailed Image Recognition: Transferring Methods Optimized for FungiCLEF 2024 to SnakeCLEF 2024 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Jack N. Etheredge</p></li><li class="paper"><small>2024 · SnakeCLEF</small>
+  <a href="https://ceur-ws.org/Vol-3740/paper-203.pdf">Transfer Learning with Self-Supervised Vision Transformers for Snake Identification <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Anthony Miyaguchi, Murilo Gustineli, Austin Fischer, Ryan Lundqvist</p></li><li class="paper"><small>2024 · SnakeCLEF</small>
+  <a href="https://ceur-ws.org/Vol-3740/paper-207.pdf">Do Not Lose to Losses for SnakeCLEF2024 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Matěj Sieber, Tomáš Železný</p></li><li class="paper"><small>2024 · SnakeCLEF</small>
+  <a href="https://ceur-ws.org/Vol-3740/paper-210.pdf">Multibranch Co-training to Mine Venomous Feature Representation: A Solution to SnakeCLEF2024 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Peng Wang, Yangyang Li, Bao-Feng Tan, Yi-Chao Zhou, Yong Li, Xiu-Shen Wei</p></li></ul>
+  <a class="all-papers" href="../../publications.html#year-2024">All 2024 papers <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
+<h2 id="record">Original description</h2>
+<p class="notice">Archived from 2024. Dates, registration instructions and external links reflect that edition.</p>
+<div class="legacy"><p><img alt="SnakeCLEF" loading="lazy" src="../files/beab9c5c20-new-banner-snake-clef_0.png"/></p>
+<h3 id="section-1">Tentative Timeline</h3>
+<ul>
+<li><strong>December 2023</strong>: Registration opens for all LifeCLEF challenges <a href="https://clef2024-labs-registration.dei.unipd.it/registrationForm.php">Registration is free of charge</a></li>
+<li><strong>29 February 2024</strong>: Competition Start </li>
+<li><strong>24 May 2024</strong>: Competition Deadline</li>
+<li><strong>31 May 2024</strong>: Deadline for submission of working note papers by participants [CEUR-WS proceedings]</li>
+<li><strong>21 June 2024</strong>: Notification of acceptance of working note papers [CEUR-WS proceedings]</li>
+<li><strong>8 July 2024</strong>: Camera-ready deadline for working note papers.</li>
+<li><strong>9-12 Sept 2024</strong>: CLEF 2024 Grenoble - France</li>
+</ul>
+<p><i>All deadlines are at 11:59 PM CET on a corresponding day unless otherwise noted. The competition organizers reserve the right to update the contest timeline if they deem it necessary.</i></p>
+<h3 id="section-2">Results
+</h3><p><b>All teams that provided a runnable code were scored, and their scores are available on <a href="https://huggingface.co/spaces/BVRA/SnakeCLEF2024">HuggingFace</a>.<br/>
+Official competition results are listed in the Private and Public leaderboards, respectively.</b></p>
+<ul>
+<li><b>The 1st place team: upupup </b>(<i>Peng Wang, Yangyang Li, Bao-Feng Tan, Yi-Chao Zhou, Yong Li and Xiu-Shen Wei</i>)</li>
+<li>The 2nd place team: jack-etheredge(<i>Jack Etheredge</i>)</li>
+<li>The 3rd place team: TZTEK </li>
+</ul>
+<h4 id="section-3">Private Leaderboard Evaluation</h4>
+<p> (orange = baseline)<br/>
+<img alt="Track1-Score" loading="lazy" src="../files/3994f13817-SnakeCLEF-Track1.png"/><img alt="Track2-Score" loading="lazy" src="../files/489d302e6b-SnakeCLEF-Track2.png"/><img alt="Track1-Score" loading="lazy" src="../files/e8e1c0315a-SnakeCLEF2024-PrivateEvaluation-Track1.png"/><img alt="Track2-Score" loading="lazy" src="../files/25d8744177-SnakeCLEF2024-PrivateEvaluation-Track2.png"/></p>
+<h3 id="section-4">Motivation</h3>
+<p>Creating a robust system to identify snake species from photos is crucial for biodiversity and global health, given the significant impact of venomous snakebites. With over half a million annual deaths and disabilities, understanding the global distribution of 4,000+ snake species through image differentiation enhances epidemiology and treatment outcomes. Despite machines showing accuracy in predictions, especially with long-tailed distributions and 1800 species, challenges persist in neglected regions. The next step involves testing in specific tropical and subtropical countries while considering species' medical importance for more reliable machine predictions.</p>
+<p>Snake species identification, challenging for both humans and machines, is hindered by high intra-class and low inter-class variance, influenced by factors like location, color, sex, and age. Visual similarities and mimicry further complicate identification. Incomplete knowledge of species distribution by country and images originating from limited locations adds complexity. Many snake species resemble those from different continents, emphasizing the importance of knowing the geographic origin for accurate identification. Regularization across all countries is vital, considering that no location hosts more than 126 of the 4,000 snake species.</p>
+<h3 id="section-5">Task Description</h3>
+<p>The SnakeCLEF challenge aims to be a major benchmark for observation-based snake species identification. The goal of the task is to create a classification model that returns a ranked list of predicted species for each set of images and location (i.e., snake observation) and minimize the danger to human life and the waste of antivenom if a bite from the snake in the image were treated as coming from the top-ranked prediction.</p>
+<p><b>The classification model will have to fit limits for memory footprint and a prediction time limit within a given HuggingFace server instance (Nvidia T4 small 4vCPU, 15GB RAM, 16GB VRAM).</b></p>
+<h3 id="section-6">Participation requirements</h3>
+<ul>
+<li> 1. Subscribe to CLEF (SnakeCLEF task) by filling this <a href="https://clef2024-labs-registration.dei.unipd.it/registrationForm.php"> form</a> </li>
+<li> 2. Submit your solution before the competition deadline. <a href="https://huggingface.co/spaces/BVRA/SnakeCLEF2024"><b>More info on a HuggingFace competition platform.</b></a><br/>
+</li>
+</ul>
+<h3 id="section-7"> Publication Track</h3>
+<p>All registered participants are encouraged to submit a working-note paper to peer-reviewed LifeCLEF proceedings (CEUR-WS) after the competition ends.<br/>
+This paper must provide sufficient information to reproduce the final submitted runs.</p>
+<p><b>Only participants who submitted a working-note paper will be part of the officially published ranking used for scientific communication.</b></p>
+<p>The results of the campaign appear in the working notes proceedings published by CEUR Workshop Proceedings (<a href="https://www.CEUR-WS.org">CEUR-WS.org</a>).<br/>
+Selected contributions among the participants will be invited for publication in the following year in the Springer Lecture Notes in Computer Science (LNCS).</p>
+<p>For detailed instructions, please refer to <a href="https://drive.google.com/file/d/1EK4PHw3OpEPwRG488RQDrKqiONlUNhWH/view?usp=sharing">SUBMISSION INSTRUCTIONS</a>. </p>
+<p>A summary of the most important points:</p>
+<ul>
+<li>All participating teams with at least one graded submission, regardless of the score, should submit a CEUR working notes paper. </li>
+<li>Submission of reports is done through <a href="https://easychair.org/conferences/?conf=clef2024">EasyChair</a> – please <b>make absolutely sure</b> that the <b>author (names and order), title, and affiliation</b> information you provide in EasyChair match the submitted PDF exactly
+</li><li>Deadline for the submission of initial CEUR-WS Working Notes Papers (for the peer-review process): <b>31 May 2024</b></li>
+<li>Deadline for the submission of Camera Ready CEUR-WS Working Notes Papers:: <b>8 July 2024</b></li>
+<li>Templates are available <a href="https://drive.google.com/file/d/1KPW1f5DBqZ7kX3CnMXgEQ9gSSSAul1KG/view?usp=sharing">here</a></li>
+<li>Working Notes Papers should cite both the LifeCLEF 2024 overview paper as well as the PlantCLEF task overview paper, citation information will be added in the <b>Citations</b> section below as soon as the titles have been finalized.</li>
+</ul>
+<h3 id="section-8">Context</h3>
+<p>This competition is held jointly as part of:</p>
+<ul>
+<li>the <a href="../2024/index.html">LifeCLEF 2024 lab</a> of the <a href="https://clef2023.clef-initiative.eu/">CLEF 2024 conference</a>, and of</li>
+<li>the <a href="https://sites.google.com/view/fgvc11">FGVC11 workshop</a>, organized in conjunction with <a href="https://cvpr.thecvf.com/Conferences/2024">CVPR 2024</a></li>
+</ul>
+<h3 id="section-9">Data</h3>
+<p>The development dataset from the previous year will be re-used. The dataset covers 1,784 snake species from around the world, with a minimum of three observations (i.e., multiple images of the same specimen) per species. Additionally, country-species and venomous-species mapping will be provided. The evaluation will be carried out on the same datasets as last year in order to allow direct comparison. Additionally, we will enrich the private test dataset with new data from additional neglected regions to allow testing generalization capabilities. The region won't be known to the participants. Since the competition test set is composed of private images with highly restricted licenses from individuals and natural history museums, the dataset will be undisclosed, and participants will not have access to this data.</p>
+<p><b>Using additional data or metadata is not permitted!</b></p>
+<div class="scroll-table" tabindex="0"><table>
+<tr>
+<td><b>Image Data (Training set)</b>
+<ul>
+<li><a href="https://ptak.felk.cvut.cz/plants/plants/SnakeCLEF2023/SnakeCLEF2023-train-large_size.tar.gz">Training set - Full size images [~60GB]</a> </li>
+<li><a href="https://ptak.felk.cvut.cz/plants/plants/SnakeCLEF2023/SnakeCLEF2023-train-medium_size.tar.gz">Training set - Max side size - 500px [~17GB]</a> </li>
+<li><a href="https://ptak.felk.cvut.cz/plants/plants/SnakeCLEF2023/SnakeCLEF2023-train-small_size.tar.gz">Training set - Max side size - 240px [~4.5GB]</a></li>
+<li><a href="https://ptak.felk.cvut.cz/plants/plants/SnakeCLEF2023/SnakeCLEF2023-trainHMP.tar.gz">Additional Training Images for rare classes [~5.1GB]</a></li>
+</ul>
+</td>
+<td><b>Image Data (Validation and Test sets)</b>
+<ul>
+<li><a href="https://ptak.felk.cvut.cz/plants/plants/SnakeCLEF2023/SnakeCLEF2023-val-large_size.tar.gz">Validation set - Full size images [~5.5GB]</a></li>
+<li><a href="https://ptak.felk.cvut.cz/plants/plants/SnakeCLEF2023/SnakeCLEF2023-val-medium_size.tar.gz">Validation set - Max side size - 500px [~1.5GB]</a></li>
+<li><a href="https://ptak.felk.cvut.cz/plants/plants/SnakeCLEF2023/SnakeCLEF2023-val-small_size.tar.gz">Validation set - Max side size - 240px [~0.5GB]</a></li>
+</ul>
+</td>
+<td><b>Metadata</b>
+<ul>
+<li><a href="https://ptak.felk.cvut.cz/plants/plants/SnakeCLEF2023/SnakeCLEF2023-TrainMetadata-iNat.csv">Training metadata</a></li>
+<li><a href="https://ptak.felk.cvut.cz/plants/plants/SnakeCLEF2023/SnakeCLEF2023-TrainMetadata-HM.csv">Metadata for additional training images</a></li>
+<li><a href="https://ptak.felk.cvut.cz/plants/plants/SnakeCLEF2023/SnakeCLEF2023-ValMetadata.csv">Validation metadata</a></li>
+</ul>
+</td>
+</tr>
+</table></div>
+<h3 id="section-10">Evaluation process</h3>
+<p>
+This competition provides an evaluation ground for the development of methods suitable for not just snake species recognition. We want you to evaluate new bright ideas rather than finishing first on the leaderboard. Thus, same as this year, we will award an authorship / co-authorship on a Journal publication and payment for an OpenAccess fee.</p>
+<p>The evaluation process will require you to submit a code on the HuggingFace (Links will be announced.)</p>
+<p><b>Metrics:</b> As last year, we will calculate various metrics. First, we will calculate standard Accuracy and macro averaged F1. Besides, we will calculate venomous species confusion error, i.e., a number of samples with venomous species confused for harmless and divided by the number of venomous species in the test set.</p>
+<p>To motivate research in recognition scenarios with uneven costs for different errors, such as mistaking a venomous snake for a harmless one, this year's challenge goes beyond the 0-1 loss common in classification. We make some assumptions to reduce the complexity of the evaluation. We consider that there exists a <b>universal antivenom</b> that is applicable to all venomous snake bites. Furthermore, such antivenom is not harmful when applied to a healthy human. Hence, we will penalize the misclassification of a venomous species with a harmless one but not the other way around. Although this solution is not perfect, it is a first step into a more complex evaluation of snake bites.</p>
+<p>Let us consider a function <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi></mrow></math> such that <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo><mo>=</mo><mn>1</mn></mrow></math> if species <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>s</mi></mrow></math> is venomous, otherwise <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo><mo>=</mo><mn>0</mn></mrow></math>.<br/>
+    For a correct species <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>y</mi></mrow></math> and predicted species <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mover><mi>y</mi><mo stretchy="false">^</mo></mover></mrow></math>, the loss <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>L</mi><mo stretchy="false">(</mo><mi>y</mi><mo>,</mo><mover><mi>y</mi><mo stretchy="false">^</mo></mover><mo stretchy="false">)</mo></mrow></math> is given as follows:<br/>
+<span class="formula" tabindex="0"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>L</mi><mo stretchy="false">(</mo><mi>y</mi><mo>,</mo><mover><mi>y</mi><mo stretchy="false">^</mo></mover><mo stretchy="false">)</mo><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="true">{</mo><mtable><mtr><mtd columnalign="left"><mn>0</mn></mtd><mtd columnalign="left"><mtext> if </mtext><mi>y</mi><mo>=</mo><mover><mi>y</mi><mo stretchy="false">^</mo></mover></mtd></mtr><mtr><mtd columnalign="left"><mn>1</mn></mtd><mtd columnalign="left"><mtext> if </mtext><mi>y</mi><mo>≠</mo><mover><mi>y</mi><mo stretchy="false">^</mo></mover><mtext> and </mtext><mi>p</mi><mo stretchy="false">(</mo><mi>y</mi><mo stretchy="false">)</mo><mo>=</mo><mn>0</mn><mtext> and </mtext><mi>p</mi><mo stretchy="false">(</mo><mi>y</mi><mo stretchy="false">)</mo><mo>=</mo><mn>0</mn></mtd></mtr><mtr><mtd columnalign="left"><mn>2</mn></mtd><mtd columnalign="left"><mtext> if </mtext><mi>y</mi><mo>≠</mo><mover><mi>y</mi><mo stretchy="false">^</mo></mover><mtext> and </mtext><mi>p</mi><mo stretchy="false">(</mo><mi>y</mi><mo stretchy="false">)</mo><mo>=</mo><mn>0</mn><mtext> and </mtext><mi>p</mi><mo stretchy="false">(</mo><mover><mi>y</mi><mo stretchy="false">^</mo></mover><mo stretchy="false">)</mo><mo>=</mo><mn>1</mn></mtd></mtr><mtr><mtd columnalign="left"><mn>2</mn></mtd><mtd columnalign="left"><mtext> if </mtext><mi>y</mi><mo>≠</mo><mover><mi>y</mi><mo stretchy="false">^</mo></mover><mtext> and </mtext><mi>p</mi><mo stretchy="false">(</mo><mi>y</mi><mo stretchy="false">)</mo><mo>=</mo><mn>1</mn><mtext> and </mtext><mi>p</mi><mo stretchy="false">(</mo><mover><mi>y</mi><mo stretchy="false">^</mo></mover><mo stretchy="false">)</mo><mo>=</mo><mn>1</mn></mtd></mtr><mtr><mtd columnalign="left"><mn>5</mn></mtd><mtd columnalign="left"><mtext> if </mtext><mi>y</mi><mo>≠</mo><mover><mi>y</mi><mo stretchy="false">^</mo></mover><mtext> and </mtext><mi>p</mi><mo stretchy="false">(</mo><mi>y</mi><mo stretchy="false">)</mo><mo>=</mo><mn>1</mn><mtext> and </mtext><mi>p</mi><mo stretchy="false">(</mo><mover><mi>y</mi><mo stretchy="false">^</mo></mover><mo stretchy="false">)</mo><mo>=</mo><mn>0</mn></mtd></mtr></mtable><mo fence="true" form="postfix" stretchy="true"></mo></mrow></mrow></math></span></p>
+<p><i>Note: The costs were selected to illustrate a higher cost when a venomous snake is mistaken for a harmless one. We do not claim the selected costs reflect the risks in a practical scenario: practical costs would have to be determined by assessing what exactly follows after the recognition process. One can imagine several aspects, e.g., the health risks of the venom, the cost of the antivenom, and so on.</i></p>
+<p>The challenge metric is the sum of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>L</mi></mrow></math> overall test observations:<br/>
+<span class="formula" tabindex="0"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi mathvariant="bold">L</mi><mo>=</mo><munder><mo>∑</mo><mi>i</mi></munder><mi>L</mi><mo stretchy="false">(</mo><msub><mi>y</mi><mi>i</mi></msub><mo>,</mo><msub><mover><mi>y</mi><mo stretchy="false">^</mo></mover><mi>i</mi></msub><mo stretchy="false">)</mo></mrow></math></span></p>
+<p>The other one will include the overall classification rate (F1) and the venomous species confusion error. The<br/>
+      metric is a weighted average between the macro F1-score and the weighted accuracies of different types of confusion.</p>
+<p> <span class="formula" tabindex="0"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>M</mi><mo>=</mo><mo stretchy="false">(</mo><msub><mi>w</mi><mn>1</mn></msub><msub><mi>F</mi><mn>1</mn></msub><mo>+</mo><msub><mi>w</mi><mn>2</mn></msub><msub><mi>C</mi><mrow><mi>h</mi><mi>→</mi><mi>h</mi></mrow></msub><mo stretchy="false">)</mo><mo>+</mo><msub><mi>w</mi><mn>3</mn></msub><msub><mi>C</mi><mrow><mi>h</mi><mi>→</mi><mi>v</mi></mrow></msub><mo>+</mo><msub><mi>w</mi><mn>4</mn></msub><msub><mi>C</mi><mrow><mi>v</mi><mi>→</mi><mi>v</mi></mrow></msub><mo>+</mo><msub><mi>w</mi><mn>5</mn></msub><msub><mi>C</mi><mrow><mi>v</mi><mi>→</mi><mi>h</mi></mrow></msub><mo stretchy="false">)</mo><mo>/</mo><munderover><mo>∑</mo><mi>i</mi><mn>5</mn></munderover><msub><mi>w</mi><mi>i</mi></msub><mo>,</mo></mrow></math></span></p>
+<p>      where <span class="formula-inline" tabindex="0"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>w</mi><mn>1</mn></msub><mo>=</mo><mn>1.0</mn><mo>,</mo><msub><mi>w</mi><mn>2</mn></msub><mo>=</mo><mn>1.0</mn><mo>,</mo><msub><mi>w</mi><mn>3</mn></msub><mo>=</mo><mn>2.0</mn><mo>.</mo><msub><mi>w</mi><mn>4</mn></msub><mo>=</mo><mn>5.0</mn><mo>.</mo><msub><mi>w</mi><mn>5</mn></msub><mo>=</mo><mn>2.0</mn></mrow></math></span> are the weights of individual terms. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>F</mi><mn>1</mn></msub></mrow></math> is the macro F1-score,<br/>
+      * <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>P</mi><mn>1</mn></msub></mrow></math> is the percentage of wrongly classified harmless species as another harmless species,<br/>
+      * <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>P</mi><mn>2</mn></msub></mrow></math> is the percentage of wrongly classified harmless species as another venomous species,<br/>
+      * <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>P</mi><mn>3</mn></msub></mrow></math> is the percentage of wrongly classified venomous species as another harmless species, and<br/>
+      * <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>P</mi><mn>4</mn></msub></mrow></math> is the percentage of wrongly classified venomous species as another venomous species.</p>
+<p>This metric has a lower bound of 0% and an upper bound of 100%. The lower bound is achieved if you misclassify every species, and furthermore, you misclassify every harmless species as a venomous one and vice-versa. On the other hand, if F1 is 100% (every species is classified correctly), every <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>P</mi><mi>i</mi></msub></mrow></math> must be equal to zero by definition, and 100% will be achieved.</p>
+<h3 id="section-11">Other Resources</h3>
+<p>For more SnakeCLEF-related info, please refer to overview papers from previous editions. Besides, you can check out other competitions from the CLEF-LifeCLEF and CVPR-FGVC workshops.</p>
+<ul>
+<li><a href="https://ceur-ws.org/Vol-3497/paper-168.pdf">SnakeCLEF2023 Overview Paper, </a><a href="https://ceur-ws.org/Vol-3180/paper-156.pdf">SnakeCLEF2022 Overview Paper, </a><a href="https://ceur-ws.org/Vol-2936/paper-125.pdf">SnakeCLEF2021 Overview Paper</a>, and <a href="https://ceur-ws.org/Vol-2696/paper_258.pdf">SnakeCLEF2020 Overview Paper</a></li>
+<li><a href="https://sites.google.com/view/fgvc10">CVPR -- FGVC workshop</a> page for more information about the FGVC10 workshop.</li>
+<li><a href="../2024/index.html">LifeCLEF</a> page for more information about LifeCLEF challenges and working notes submission procedure.</li>
+</ul>
+<h3 id="section-12"> Organizers </h3>
+<ul>
+<li><h4 id="section-13">Machine Learning</h4></li>
+<li><a href="https://www.sites.google.com/view/picekl">Lukas Picek</a>, INRIA--Montpellier, France &amp; Dept. of Cybernetics, FAV, University of West Bohemia, Czechia, <a href="mailto:lukaspicek@gmail.com">lukaspicek@gmail.com</a></li>
+<li><a href="https://kky-sw.zcu.cz/cs/people/hruz-marek">Marek Hruz</a>, Dept. of Cybernetics, FAV, University of West Bohemia, Czechia, <a href="mailto:mhruz@ntis.zcu.cz">mhruz@ntis.zcu.cz</a></li>
+<li><h4 id="section-14">Herpatology</h4></li>
+<li><a href="https://www.fgcu.edu/directory/adurso">Andrew Durso</a>, Department of Biological Sciences, Florida Gulf Coast University, Fort Myers, USA, <a href="mailto:amdurso@gmail.com">amdurso@gmail.com</a></li>
+<li><h4 id="section-15">Clinical Expert</h4></li>
+<li><a href="https://www.unige.ch/medecine/isg/staff/current-members/isabelle-bolon">Isabelle Bolon</a>,  Institute of Global Health, Department of Community Health and Medicine, University of Geneva, Switzerland</li>
+</ul>
+<h3 id="section-16">Credits</h3>
+<p> </p><a href="https://www.fav.zcu.cz/en/index.html">ZCU-FAV</a>      <a href="https://www.unige.ch/"> <img alt="“UNIGE”" loading="lazy" src="../files/f38da3f292-logo-unige-transparent.gif"/></a>       <a href="https://www.piva-ai.com"> <img alt="PiVa AI" loading="lazy" src="../files/fe31028456-piva_logo.png"/></a>      <a href="https://www.fgcu.edu"> <img alt="Florida Gulf Coast University" loading="lazy" src="../files/844b7e5cfb-gulf_logo.png"/>     </a><a href="https://www.inria.fr/en/"> <img alt="Inria" loading="lazy" src="../files/b380563d44-INRIA_LOGO.jpg"/> </a>
+<h3 id="section-17"> Acknowledgement </h3>
+<p>This workshop was supported by the Technology Agency of the Czech Republic, project No. SS05010008 and project No. SS73020004.<br/>
+<img alt="TAČR" loading="lazy" src="../files/17e663aa23-Prost-ed-pro-ivot-Programme_red.png"/> <img alt="MAMBO" loading="lazy" src="../files/0b5bfaff99-MAMBO_logo.png"/></p></div>
+<h2 id="uploads">Attachments</h2><div class="resource-links"><a href="../files/bc8fb0a311-SnakeCLEF2024-CompetitionEvaluation.csv_.zip">SnakeCLEF2024-CompetitionEvaluation.csv_.zip <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/31aa120fae-FungiCLEF2024-CompetitionEvaluation.csv_.zip">FungiCLEF2024-CompetitionEvaluation.csv_.zip <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></div>
+</article>
+</div>
+<div class="wrap adjacent" role="navigation" aria-label="Adjacent editions">
+<a href="../2023/index.html">← LifeCLEF 2023</a>
+<a href="../2025/index.html">LifeCLEF 2025 →</a>
+</div></main>
+<footer><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/mark.svg" width="38" height="38" alt="">LifeCLEF</a> <a href="../../publications.html">Publications</a> <a href="https://www.imageclef.org/LifeCLEF2027">Original LifeCLEF site <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="#main">Back to top ↑</a></div></footer>
+</body></html>

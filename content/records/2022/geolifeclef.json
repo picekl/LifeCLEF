@@ -1,0 +1,37 @@
+{
+  "source": "https://www.imageclef.org/GeoLifeCLEF2022",
+  "name": "GeoLifeCLEF",
+  "sections": [
+    [
+      "section-1",
+      "Motivation"
+    ],
+    [
+      "section-2",
+      "Data collection"
+    ],
+    [
+      "section-3",
+      "Task description"
+    ],
+    [
+      "section-4",
+      "How to participate ?"
+    ],
+    [
+      "section-5",
+      "Credit"
+    ]
+  ],
+  "uploads": [
+    {
+      "label": "GeoLifeCLEF2022_patches_sample_FR.jpg",
+      "href": "../files/1dbb493ca4-GeoLifeCLEF2022_patches_sample_FR.jpg"
+    },
+    {
+      "label": "GeoLifeCLEF2022_banner.png",
+      "href": "../files/a1ec597555-GeoLifeCLEF2022_banner.png"
+    }
+  ],
+  "html": "<p><img alt=\"GeoLifeCLEF 2022 challenge\" loading=\"lazy\" src=\"../files/a1ec597555-GeoLifeCLEF2022_banner.png\"/></p>\n<h3 id=\"section-1\">Motivation</h3>\n<p>Automatic prediction of the list of species most likely to be observed at a given location is useful for many scenarios related to biodiversity management and conservation.<br/>\nFirst, it could improve species identification tools (whether automatic, semi-automatic or based on traditional field guides) by reducing the list of candidate species observable at a given site.<br/>\nMore generally, this could facilitate biodiversity inventories through the development of location-based recommendation services (e.g. on mobile phones), encourage the involvement of citizen scientist observers, and accelerate the annotation and validation of species observations to produce large, high-quality data sets.<br/>\nLast but not least, this could be used for educational purposes through biodiversity discovery applications with features such as contextualized educational pathways.</p>\n<h3 id=\"section-2\">Data collection</h3>\n<p>The challenge relies on a collection of millions of observations of plants and animals in the US and France (from citizen science projects <a href=\"https://www.inaturalist.org/\">iNaturalist</a> and <a href=\"https://plantnet.org/\">Pl@ntNet</a>).<br/>\nIn addition to geo-coordinates and species name, each observation is matched with a set of geographic images characterizing the local landscape and environment around the observation.<br/>\nIn more detail, this includes: (i) high resolution (about 1 meter per pixel) remotely-sensed imagery (from <a href=\"https://www.fsa.usda.gov/programs-and-services/aerial-photography/imagery-programs/naip-imagery/\"> NAIP</a> for the US and from <a href=\"https://geoservices.ign.fr/bdortho\"> IGN</a> for France), (ii) bio-climatic rasters from <a href=\"https://www.worldclim.org/bioclim\"> WorldClim</a> (1 km resolution) and (iii), land cover rasters (from <a href=\"https://www.mrlc.gov/\"> NLCD</a> for the US - 30m resolution - and from <a href=\"http://osr-cesbio.ups-tlse.fr/~oso/posts/2017-03-30-carte-s2-2016/\"> Cesbio</a> for France - 10m resolution).</p>\n<p><img alt=\"Patches illustration\" loading=\"lazy\" src=\"../files/1dbb493ca4-GeoLifeCLEF2022_patches_sample_FR.jpg\"/></p>\n<h3 id=\"section-3\">Task description</h3>\n<p>The detailed description of the task is provided on the Kaggle page of the challenge.<br/>\nIn a nutshell, the observation dataset is split in a training set with known species name labels and a test set used for the evaluation.<br/>\nFor each observation in the test set (paired with the corresponding aerial image and environmental co-variates), the goal of the task will is to return a candidate set of species.<br/>\nThe evaluation metric will be the top-30 error rate.</p>\n<h3 id=\"section-4\">How to participate ?</h3>\n<p>1. Subscribe to CLEF (GeoLifeCLEF task) by filling this <a href=\"https://clef2022-labs-registration.dei.unipd.it/registrationForm.php\"> form</a><br/>\n2. Go to the <a href=\"https://www.kaggle.com/c/geolifeclef-2022-lifeclef-2022-fgvc9/\">Kaggle's GeoLifeCLEF 2022 challenge page</a></p>\n<h3 id=\"section-5\">Credit</h3>\n<p>This project has received funding from the French National Research Agency under the Investments for the Future Program, referred as ANR-16-CONV-0004 and from the European Union’s Horizon 2020 research and innovation program under grant agreement No 863463 (Cos4Cloud project).</p>"
+}

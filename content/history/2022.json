@@ -1,0 +1,121 @@
+{
+  "year": 2022,
+  "source": "https://www.imageclef.org/LifeCLEF2022",
+  "summary": "The five challenges ranged from identifying rare Hawaiian birds by sound to ranking plant species from photographs. GeoLifeCLEF paired observations in France and the United States with aerial imagery and environmental data.",
+  "tasks": [
+    {
+      "name": "BirdCLEF",
+      "source": "https://www.imageclef.org/BirdCLEF2022",
+      "summary": "Detect Hawaiian birds in continuous recordings using short examples of individual calls. A separate task tested whether stereo audio improves recognition when several birds sing together.",
+      "dataset": "About 15,000 Xeno-canto recordings covering 152 Hawaiian species for training. The stereo task used recordings from Domaine du Rayol in France.",
+      "metric": "Weighted macro F1 across 21 target species in the main task.",
+      "results": "The best submission in the main soundscape task scored 0.8527 on the private leaderboard.",
+      "resources": [
+        {
+          "label": "Results and task overview (PDF)",
+          "url": "https://ceur-ws.org/Vol-3180/paper-154.pdf"
+        },
+        {
+          "label": "Large-scale soundscape task",
+          "url": "https://www.imageclef.org/BirdCLEF2022MainTask"
+        },
+        {
+          "label": "Stereo soundscape task",
+          "url": "https://www.imageclef.org/BirdCocktailParty2022"
+        },
+        {
+          "label": "Kaggle competition",
+          "url": "https://www.kaggle.com/c/birdclef-2022"
+        }
+      ]
+    },
+    {
+      "name": "GeoLifeCLEF",
+      "source": "https://www.imageclef.org/GeoLifeCLEF2022",
+      "summary": "Predict which plant or animal species an observer recorded at a given location. Teams could use landscape imagery, climate and land cover to narrow the list.",
+      "dataset": "Millions of iNaturalist and Pl@ntNet observations in the US and France, paired with aerial imagery at about one metre per pixel and environmental rasters.",
+      "metric": "Top-30 error rate, the fraction of cases where the observed species fell outside the first 30 predictions.",
+      "results": "Sensio Team won the competition with an ensemble combining imagery and environmental data.",
+      "resources": [
+        {
+          "label": "Results and task overview (PDF)",
+          "url": "https://ceur-ws.org/Vol-3180/paper-155.pdf"
+        },
+        {
+          "label": "Kaggle competition",
+          "url": "https://www.kaggle.com/c/geolifeclef-2022-lifeclef-2022-fgvc9/"
+        }
+      ]
+    },
+    {
+      "name": "FungiCLEF",
+      "source": "https://www.imageclef.org/FungiCLEF2022",
+      "summary": "Rank three candidate fungal species for each image using photographs of the same specimen and details such as habitat, location and substrate.",
+      "dataset": "Danish Fungi 2020 provided 295,938 training images from 1,604 species. The test set contained 59,420 observations across 3,134 species.",
+      "metric": "Macro F1 across species.",
+      "results": "Team xiong won with 80.43% macro F1 on the private test set.",
+      "resources": [
+        {
+          "label": "Results and task overview (PDF)",
+          "url": "https://ceur-ws.org/Vol-3180/paper-157.pdf"
+        },
+        {
+          "label": "Danish Fungi 2020 paper",
+          "url": "https://openaccess.thecvf.com/content/WACV2022/papers/Picek_Danish_Fungi_2020_-_Not_Just_Another_Image_Recognition_Dataset_WACV_2022_paper.pdf"
+        },
+        {
+          "label": "Kaggle competition",
+          "url": "https://www.kaggle.com/c/fungiclef2022"
+        }
+      ]
+    },
+    {
+      "name": "PlantCLEF",
+      "source": "https://www.imageclef.org/PlantCLEF2022",
+      "summary": "Rank candidate species for each plant observation using several photographs and associated metadata. Teams had to handle large differences in the number and quality of examples per species.",
+      "dataset": "Around four million training images covering 80,000 species, combining expert-checked material and images collected from the web.",
+      "metric": "Macro-averaged mean reciprocal rank (MA-MRR), which gives each species equal weight.",
+      "results": "Mingle Xu led with 0.62692 MA-MRR. Eight participants submitted 45 runs.",
+      "resources": [
+        {
+          "label": "Task overview paper",
+          "url": "https://ceur-ws.org/Vol-3180/paper-153.pdf"
+        },
+        {
+          "label": "Training data guide",
+          "url": "https://www.imageclef.org/system/files/PlantCLEF%202022%20Training%20data%20description%20and%20links.txt"
+        },
+        {
+          "label": "Test data guide",
+          "url": "https://www.imageclef.org/system/files/PlantCLEF%202022%20Test%20data%20description%20and%20links.txt"
+        }
+      ]
+    },
+    {
+      "name": "SnakeCLEF",
+      "source": "https://www.imageclef.org/SnakeCLEF2022",
+      "summary": "Identify the species of a snake from one or more photographs and the location of the observation. The least represented species had just five images.",
+      "dataset": "iNaturalist contributed 318,532 photographs from 187,129 observations of 1,572 species in 208 countries.",
+      "metric": "Macro F1 across species.",
+      "results": "GG won with 86.47% macro F1 on the private test set and 94.01% accuracy on the full test set.",
+      "resources": [
+        {
+          "label": "Results and task overview (PDF)",
+          "url": "https://ceur-ws.org/Vol-3180/paper-156.pdf"
+        },
+        {
+          "label": "Kaggle competition",
+          "url": "https://www.kaggle.com/c/snakeclef2022/"
+        },
+        {
+          "label": "Training metadata",
+          "url": "http://ptak.felk.cvut.cz/plants/plants/SnakeCLEF2022/SnakeCLEF2022-TrainMetadata.csv"
+        },
+        {
+          "label": "Test metadata",
+          "url": "http://ptak.felk.cvut.cz/plants/plants/SnakeCLEF2022/SnakeCLEF2022-TestMetadata.csv"
+        }
+      ]
+    }
+  ]
+}

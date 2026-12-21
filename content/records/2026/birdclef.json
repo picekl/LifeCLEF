@@ -1,0 +1,32 @@
+{
+  "source": "https://www.imageclef.org/BirdCLEF2026",
+  "name": "BirdCLEF+",
+  "sections": [
+    [
+      "section-1",
+      "Tentative Timeline"
+    ],
+    [
+      "section-2",
+      "Motivation"
+    ],
+    [
+      "section-3",
+      "Task Description"
+    ],
+    [
+      "section-4",
+      "Kaggle competition"
+    ],
+    [
+      "section-5",
+      "Publication Track"
+    ],
+    [
+      "section-6",
+      "Acknowledgements"
+    ]
+  ],
+  "uploads": [],
+  "html": "<h3 id=\"section-1\">Tentative Timeline</h3>\n<p>- March 11, 2026 - Start Date.</p>\n<p>- May 27, 2026 - Entry Deadline. You must accept the competition rules before this date to compete.</p>\n<p>- May 27, 2026 - Team Merger Deadline. This is the last day participants may join or merge teams.</p>\n<p>- June 3, 2026 - Final Submission Deadline.</p>\n<p>All deadlines are at 11:59 PM UTC on the corresponding day unless otherwise noted. The competition organizers reserve the right to update the contest timeline if they deem it necessary.</p>\n<h3 id=\"section-2\">Motivation</h3>\n<p>How do you protect an ecosystem you can’t fully see? One way is to listen.</p>\n<p>This competition involves building models that automatically identify wildlife species from their vocalizations in audio recordings collected across the Pantanal wetlands. This work will support more reliable biodiversity monitoring in one of the world’s most diverse and threatened ecosystems.</p>\n<p>Understanding how ecological communities respond to environmental change and restoration efforts is a central challenge in conservation science. The Pantanal — a wetland spanning 150,000+ km² across Brazil and neighboring countries — is home to over 650 bird species plus countless other animals, yet much of it remains unmonitored. Seasonal flooding, wildfires, agricultural expansion, and climate change make regular fieldwork challenging.</p>\n<h3 id=\"section-3\">Task Description</h3>\n<p>Conventional biodiversity monitoring across vast, remote regions is expensive and logistically demanding. To help address these challenges, a growing network of 1,000 acoustic recorders is being deployed across the Pantanal, running continuously to capture wildlife sounds across different habitats and seasons. Continuous audio recording allows researchers to capture multi-species soundscapes over extended periods, providing a community-level perspective on biodiversity dynamics. But the sheer volume of audio is too large to review manually, and labeled species data is limited.</p>\n<p>This competition focuses on the development of machine learning models that identify wildlife species from passive acoustic monitoring (PAM). Proposed approaches should work across different habitats, withstand the constraints of messy, field-collected data, and support evidence-based conservation decisions. Successful solutions will help advance biodiversity monitoring in the last wild places on Earth, including research initiatives in the Pantanal wetlands of Brazil.</p>\n<p>Listening carefully, and at scale, may be one of the most effective tools available to protect this landscape.</p>\n<h3 id=\"section-4\">Kaggle competition</h3>\n<p>This competition will be held entirely on Kaggle: <a href=\"https://www.kaggle.com/competitions/birdclef-2026/overview\">https://www.kaggle.com/competitions/birdclef-2026/overview</a></p>\n<h3 id=\"section-5\">Publication Track</h3>\n<p>We encourage participants to submit a working note write-up of their approach to the CLEF conference. Organizers will award $5,000 in prize money ($2,500 each) for the two best working note submissions.</p>\n<p>Submission dates are:</p>\n<p>- June 17, 2026 - Working note submission deadline<br/>\n- June 24, 2026 - Notification of acceptance<br/>\n- July 6, 2026 - Camera-ready submission deadline</p>\n<p>Additional information on the submission process will be posted ahead of time on the discussion forum.</p>\n<h3 id=\"section-6\">Acknowledgements</h3>\n<p>The development of the competition dataset was supported by the Bezos Earth Fund AI for Climate and Nature Grand Challenge.</p>\n<p>Compiling this extensive dataset was a major undertaking, and we are very thankful to the many domain experts who helped to collect and manually annotate the data for this competition. Specifically, we would like to thank (institutions and individual contributors in alphabetic order):</p>\n<p><b>Chemnitz University of Technology</b><br/>\nStefan Kahl, Mario Lasseck, and Maximilian Eibl</p>\n<p><b>Google Deepmind</b><br/>\nTom Denton</p>\n<p><b>iNaturalist</b><br/>\nGrant van Horn</p>\n<p><b>Instituto Homem Pantaneiro</b><br/>\nWener Hugo Arruda Moreno</p>\n<p><b>Instituto Nacional de Pesquisa do Pantanal (INPP)</b><br/>\nCarolline Zatta Fieker, Karl-L. Schuchmann, Kirk Thiago Pedroso Azevedo, Lucas Korzune Sampaio Teles, Marinez Isaac Marques and Matheus Gonçalves dos Reis</p>\n<p><b>K. Lisa Yang Center for Conservation Bioacoustics</b><br/>\nStefan Kahl, Larissa Sugai and Holger Klinck</p>\n<p><b>LifeCLEF</b><br/>\nAlexis Joly and Henning Müller</p>\n<p><b>Sauá Consultoria Ambiental</b><br/>\nCarolina Martins Garcia</p>\n<p><b>Universidade Federal de Mato Grosso do Sul (UFMS)</b><br/>\nAlyson Vieira de Melo, Daiene Louveira Hokama Sousa, José Luiz Massao Moreira Sugai, João Emílio de Almeida Júnior, Liliana Piatti, Mariana Motti Barbosa, Matheus de Oliveira Neves, Priscila do Nascimento Lopes and Ryan Christopher Kridler</p>\n<p><b>Xeno-canto</b><br/>\nWillem-Pier Vellinga, Bob Planqué</p>"
+}

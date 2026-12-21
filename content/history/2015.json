@@ -1,0 +1,69 @@
+{
+  "year": 2015,
+  "source": "https://www.imageclef.org/LifeCLEF2015",
+  "summary": "PlantCLEF grew to 1,000 species and BirdCLEF to 999. FishCLEF tested how accurately teams could count fish of each species in underwater videos.",
+  "tasks": [
+    {
+      "name": "PlantCLEF",
+      "source": "https://www.imageclef.org/lifeclef/2015/plant",
+      "summary": "Identify a plant from several views of the same individual. Teams could also submit predictions for each image separately to compare the value of combining views.",
+      "dataset": "Pl@ntView covered 1,000 species and seven types of view. There were 27,907 training observations and 13,887 test observations.",
+      "metric": "Reciprocal rank of the correct species, averaged first over each contributor’s observations and then over contributors.",
+      "results": "SNUMED INFO run 4 scored 0.667 on the main task. Seven teams submitted 19 official and 14 supplementary runs.",
+      "resources": [
+        {
+          "label": "Task overview paper",
+          "url": "http://ceur-ws.org/Vol-1391/157-CR.pdf"
+        },
+        {
+          "label": "Dataset, scoring script and working notes",
+          "url": "https://lab.plantnet.org/LifeCLEF/PlantCLEF2015/"
+        }
+      ]
+    },
+    {
+      "name": "BirdCLEF",
+      "source": "https://www.imageclef.org/lifeclef/2015/bird",
+      "summary": "Rank the birds audible in each recording, using sound alone or combining it with metadata such as date and location.",
+      "dataset": "Xeno-canto recordings of 999 species from Brazil, Colombia, Venezuela, Guyana, Suriname and French Guiana.",
+      "metric": "Mean average precision across recordings, reported separately for foreground species alone and with background species.",
+      "results": "MNB TSA Run 4 scored 0.454 for foreground species and 0.414 with background species. Six groups submitted 17 runs.",
+      "resources": [
+        {
+          "label": "Task overview paper",
+          "url": "http://ceur-ws.org/Vol-1391/156-CR.pdf"
+        },
+        {
+          "label": "Official scores",
+          "url": "http://www.imageclef.org/system/files/results-bird2015.png"
+        },
+        {
+          "label": "Xeno-canto archive",
+          "url": "http://www.xeno-canto.org/"
+        }
+      ]
+    },
+    {
+      "name": "FishCLEF",
+      "source": "https://www.imageclef.org/lifeclef/2015/fish",
+      "summary": "Locate fish in underwater footage and label each detection by species. The counts had to remain accurate even when some species never appeared.",
+      "dataset": "Twenty annotated training videos and 73 test videos covered a target list of 15 fish species. Training also included over 20,000 sample images.",
+      "metric": "Normalized counting score multiplies the counting score by precision and is averaged over videos and species.",
+      "results": "SNUMED_RUN1 led with a normalized counting score of 0.72, a counting score of 0.89 and precision of 0.81.",
+      "resources": [
+        {
+          "label": "LifeCLEF overview paper",
+          "url": "http://publications.hevs.ch/index.php/attachments/single/931"
+        },
+        {
+          "label": "Detailed scores",
+          "url": "http://www.imageclef.org/system/files/detailed.png"
+        },
+        {
+          "label": "Scores by species",
+          "url": "http://www.imageclef.org/system/files/NCS_values.png"
+        }
+      ]
+    }
+  ]
+}

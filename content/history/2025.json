@@ -1,0 +1,133 @@
+{
+  "year": 2025,
+  "source": "https://www.imageclef.org/LifeCLEF2025",
+  "summary": "AnimalCLEF asked models to recognize individual animals, while BirdCLEF+ extended soundscape recognition across taxonomic groups. The other three tasks covered rare fungi, plant distributions and species identification in vegetation plots.",
+  "tasks": [
+    {
+      "name": "AnimalCLEF",
+      "source": "https://www.imageclef.org/AnimalCLEF2025",
+      "summary": "Decide whether each photograph shows an animal already in a reference database. For known animals, return the individual’s identity.",
+      "dataset": "Loggerhead sea turtles from Zakynthos, Greece, and salamanders and Eurasian lynxes from Czechia. WildlifeReID-10k offered about 140,000 images for pretraining.",
+      "metric": "Geometric mean of balanced accuracy for known individuals (BAKS) and unknown individuals (BAUS).",
+      "results": "DataBoom placed first and webmaking second. The organizers found that DataBoom performed more consistently across the three species.",
+      "resources": [
+        {
+          "label": "Results and task overview (PDF)",
+          "url": "https://ceur-ws.org/Vol-4038/paper_231.pdf"
+        },
+        {
+          "label": "Kaggle competition",
+          "url": "https://www.kaggle.com/c/animal-clef-2025/"
+        },
+        {
+          "label": "WildlifeReID-10k dataset",
+          "url": "https://www.kaggle.com/datasets/wildlifedatasets/wildlifereid-10k"
+        },
+        {
+          "label": "Scoring code",
+          "url": "https://www.kaggle.com/code/wildlifedatasets/balanced-accuracy"
+        }
+      ]
+    },
+    {
+      "name": "BirdCLEF+",
+      "source": "https://www.imageclef.org/BirdCLEF2025",
+      "summary": "Detect species from several taxonomic groups in Colombian soundscapes. The challenge explored whether unlabeled audio could help models recognize rare species with few labeled examples.",
+      "dataset": "Continuous audio from the Middle Magdalena Valley in Colombia, including El Silencio Natural Reserve.",
+      "metric": "A variant of macro-averaged ROC-AUC.",
+      "results": "The winning submission reached 0.930 ROC-AUC on the private leaderboard. All 25 leading teams scored above 0.905.",
+      "resources": [
+        {
+          "label": "Results and task overview (PDF)",
+          "url": "https://ceur-ws.org/Vol-4038/paper_232.pdf"
+        },
+        {
+          "label": "Kaggle competition",
+          "url": "https://www.kaggle.com/competitions/birdclef-2025"
+        }
+      ]
+    },
+    {
+      "name": "FungiCLEF",
+      "source": "https://www.imageclef.org/FungiCLEF2025",
+      "summary": "Rank fungal species from observations that combine photographs, location, weather and satellite imagery. The focus was on rare species represented by very few training examples.",
+      "dataset": "Mycologists labeled observations submitted to the Atlas of Danish Fungi through 2023. FungiTastic pairs images with habitat, substrate and environmental data.",
+      "metric": "Recall@5, the proportion of observations with the correct species among the five highest-ranked predictions.",
+      "results": "Jack Etheredge led with 78.9% top-five accuracy on the private test set, ahead of hard_work at 78.1%.",
+      "resources": [
+        {
+          "label": "Results and task overview (PDF)",
+          "url": "https://ceur-ws.org/Vol-4038/paper_233.pdf"
+        },
+        {
+          "label": "Kaggle competition",
+          "url": "https://www.kaggle.com/competitions/fungi-clef-2025/"
+        },
+        {
+          "label": "FungiTastic dataset paper",
+          "url": "https://arxiv.org/pdf/2408.13632"
+        }
+      ]
+    },
+    {
+      "name": "GeoLifeCLEF",
+      "source": "https://www.imageclef.org/GeoLifeCLEF2025",
+      "summary": "Predict which plant species should grow at a given location using satellite imagery, climate, land cover and human activity. Survey records helped distinguish an unreported species from a genuinely absent one.",
+      "dataset": "Around five million GBIF occurrence records and presence–absence surveys covering roughly 10,000 species of European plants.",
+      "metric": "Sample-averaged F1.",
+      "results": "webmaking placed first with 0.2302 F1, followed by PredComX at 0.2215 and Miss Qiu at 0.2169.",
+      "resources": [
+        {
+          "label": "Results and task overview (PDF)",
+          "url": "https://ceur-ws.org/Vol-4038/paper_234.pdf"
+        },
+        {
+          "label": "Kaggle competition",
+          "url": "https://www.kaggle.com/c/geolifeclef-2025/"
+        },
+        {
+          "label": "Competition data",
+          "url": "https://www.kaggle.com/competitions/geolifeclef-2025/data"
+        },
+        {
+          "label": "Observation data repository",
+          "url": "https://lab.plantnet.org/seafile/d/979791609d0e4016a68a/"
+        },
+        {
+          "label": "GeoPlant environmental rasters",
+          "url": "https://www.kaggle.com/datasets/picekl/geoplant?select=EnviromentalRasters"
+        }
+      ]
+    },
+    {
+      "name": "PlantCLEF",
+      "source": "https://www.imageclef.org/PlantCLEF2025",
+      "summary": "Identify every plant species visible in a vegetation quadrat. An additional collection of unlabeled cover photographs let teams explore self-supervised learning.",
+      "dataset": "Single-plant photographs covering about 7,800 species in southwestern Europe, unlabeled LUCAS cover images and expert vegetation plot photographs.",
+      "metric": "F1 calculated for each quadrat and averaged across samples.",
+      "results": "TheHeartOfNoise moved from third on the public leaderboard to first on the private leaderboard with an F1 of 0.3648.",
+      "resources": [
+        {
+          "label": "Results and task overview (PDF)",
+          "url": "https://ceur-ws.org/Vol-4038/paper_235.pdf"
+        },
+        {
+          "label": "Kaggle competition",
+          "url": "https://www.kaggle.com/competitions/plantclef-2025"
+        },
+        {
+          "label": "Training metadata",
+          "url": "https://lab.plantnet.org/LifeCLEF/PlantCLEF2024/single_plant_training_data/PlantCLEF2024singleplanttrainingdata.csv"
+        },
+        {
+          "label": "LUCAS dataset paper",
+          "url": "https://essd.copernicus.org/articles/14/4463/2022/"
+        },
+        {
+          "label": "Test images (TAR)",
+          "url": "https://lab.plantnet.org/LifeCLEF/PlantCLEF2025/vegetation_plot_test_data/PlantCLEF2025test.tar"
+        }
+      ]
+    }
+  ]
+}

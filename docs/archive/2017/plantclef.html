@@ -1,0 +1,573 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PlantCLEF 2017 · LifeCLEF</title>
+<meta name="description" content="Rank species for Pl@ntNet observations. Teams compared trusted Encyclopedia of Life images with noisier images collected through web searches.">
+<link rel="icon" href="../../assets/mark.svg"><link rel="stylesheet" href="../../style.css">
+<script defer src="../../site.js"></script></head>
+<body class="inner">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/mark.svg" width="38" height="38" alt="">LifeCLEF</a>
+<nav id="nav" aria-label="Main"><a href="../../index.html#challenges">Challenges</a><a href="../../index.html#schedule">Schedule</a><a href="../../index.html#archive">Archive</a><a href="../../index.html#about">About</a></nav>
+<a class="conference" href="https://clef2027.clef-initiative.eu/">CLEF 2027 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<button id="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 7h20M2 17h20"/></svg></button>
+</div></header>
+<main id="main" tabindex="-1">
+<div class="past-head">
+<div class="wrap">
+<div class="trail" role="navigation" aria-label="Breadcrumb"><a href="../../index.html#archive">← Past editions</a>
+<span aria-hidden="true">/</span><a href="index.html">LifeCLEF 2017</a>
+</div>
+<h1>PlantCLEF <span>2017</span></h1>
+<p>Rank species for Pl@ntNet observations. Teams compared trusted Encyclopedia of Life images with noisier images collected through web searches.</p>
+<div class="siblings" role="navigation" aria-label="LifeCLEF 2017 challenges"><a href="index.html"  >Overview</a><a href="plantclef.html" class="selected" aria-current="page">PlantCLEF</a><a href="birdclef.html"  >BirdCLEF</a><a href="seaclef.html"  >SeaCLEF</a><a href="geolifeclef.html"  >GeoLifeCLEF (pilot)</a></div>
+</div></div>
+<div class="wrap reading">
+<div class="index-box" role="navigation" aria-labelledby="contents">
+<h2 id="contents">On this page</h2>
+<a href="#facts">Challenge summary</a>
+<a href="#resources">Key resources</a>
+<a href="#papers-section">Publications</a>
+<a href="#record">Original description</a>
+<a href="#section-1">Usage scenario</a><a href="#section-2">Data collection and evaluated challenge</a><a href="#section-3">Task description</a><a href="#section-4">Metric</a><a href="#section-5">Results</a>
+<a href="#uploads">Attachments (2)</a>
+<a class="origin" href="https://www.imageclef.org/lifeclef/2017/plant">View on ImageCLEF <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+</div>
+<article aria-label="PlantCLEF 2017">
+
+<dl id="facts" aria-label="Challenge summary"><div><dt>Dataset</dt><dd>Both training collections targeted the same 10,000 plant species. The test observations came from Pl@ntNet mobile users.</dd></div><div><dt>Evaluation</dt><dd>Mean reciprocal rank of the correct species across observations.</dd></div><div><dt>Results</dt><dd>MarioTsaBerlin Run 4 scored 0.92 mean reciprocal rank. Eight groups submitted 29 runs.</dd></div></dl>
+<h2 id="resources">Key resources</h2><div class="resource-links"><a href="http://ceur-ws.org/Vol-1866/invited_paper_9.pdf">Task overview paper <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://lab.plantnet.org/LifeCLEF/PlantCLEF2017/TrainPackages/">Training packages <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://lab.plantnet.org/LifeCLEF/PlantCLEF2017/TestPackage/PlantCLEF2017Test.tar.gz">Test data <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://lab.plantnet.org/LifeCLEF/PlantCLEF2017/FinalPackage/PlantCLEF2017FinalPackage.tar.gz">Final package <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+<h2 id="papers-section">Publications</h2>
+  <ul class="related" role="list"><li class="paper"><small>2017 · PlantCLEF</small>
+  <a href="https://ceur-ws.org/Vol-1866/invited_paper_9.pdf">Plant Identification Based on Noisy Web Data: the Amazing Performance of Deep Learning (LifeCLEF 2017) <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Hervé Goëau, Pierre Bonnet, Alexis Joly</p></li><li class="paper"><small>2017 · PlantCLEF</small>
+  <a href="https://ceur-ws.org/Vol-1866/paper_175.pdf">Plant Identification with Large Number of Classes: SabanciU-GebzeTU System in PlantCLEF 2017 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Sara Atito, Berrin Yanikoglu, Erchan Aptoula</p></li><li class="paper"><small>2017 · PlantCLEF</small>
+  <a href="https://ceur-ws.org/Vol-1866/paper_134.pdf">Residual Network with Delayed Max Pooling for Very Large Scale Plant Identification <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Siang Thye Hang, Masaki Aono</p></li><li class="paper"><small>2017 · PlantCLEF</small>
+  <a href="https://ceur-ws.org/Vol-1866/paper_174.pdf">Image-based Plant Species Identification with Deep Convolutional Neural Networks <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Mario Lasseck</p></li><li class="paper"><small>2017 · PlantCLEF</small>
+  <a href="https://ceur-ws.org/Vol-1866/paper_162.pdf">LifeClef 2017 Plant Identification Challenge: Classifying Plants using Generic-Organ Correlation Features <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Sue Han Lee, Yang Loong Chang, Chee Seng Chan</p></li><li class="paper"><small>2017 · PlantCLEF</small>
+  <a href="https://ceur-ws.org/Vol-1866/paper_168.pdf">Improving Model Performance for Plant Image Classification With Filtered Noisy Images <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Andreas R. Ludwig, Helga Piorek, Andreas H. Kelch, David Rex, Sven Koitka, Christoph M. Friedrich</p></li><li class="paper"><small>2017 · PlantCLEF</small>
+  <a href="https://ceur-ws.org/Vol-1866/paper_165.pdf">UPB HES SO @ PlantCLEF 2017: Automatic Plant Image Identification using Transfer Learning via Convolutional Neural Networks <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Alexandru Toma, Liviu Daniel Stefan, Bogdan Ionescu</p></li><li class="paper"><small>2017 · PlantCLEF</small>
+  <a href="https://ceur-ws.org/Vol-1866/paper_167.pdf">Learning with Noisy and Trusted Labels for Fine-Grained Plant Recognition <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Milan Šulc, Jiří Matas</p></li></ul>
+  <a class="all-papers" href="../../publications.html#year-2017">All 2017 papers <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
+<h2 id="record">Original description</h2>
+<p class="notice">Archived from 2017. Dates, registration instructions and external links reflect that edition.</p>
+<div class="legacy"><p><img alt="banniere" loading="lazy" src="../files/2a0668cfe8-BanniereMini.png"/></p>
+<p><br/></p>
+<div class="scroll-table" tabindex="0"><table>
+<tbody>
+<tr>
+<td> News </td>
+</tr>
+<tr>
+<td><em><strong>A direct link to the overview of the task</strong>:<br/>
+<a href="http://ceur-ws.org/Vol-1866/invited_paper_9.pdf">Plant Identification Based on Noisy Web Data: the Amazing Performance of Deep Learning, Hervé Goëau, Pierre Bonnet, Alexis Joly, LifeCLEF 2017 working notes, Dublin, Ireland</a></em></td>
+</tr>
+<tr>
+<td><em><strong>Packages containing all the data of the LifeCLEF 2017 plant retrieval task are now available:</strong><br/>
+    The training datasets are here: <a href="https://lab.plantnet.org/LifeCLEF/PlantCLEF2017/TrainPackages/">https://lab.plantnet.org/LifeCLEF/PlantCLEF2017/TrainPackages/</a><br/>
+        - "trusted": <a href="https://lab.plantnet.org/LifeCLEF/PlantCLEF2017/TrainPackages/PlantCLEF2017Train1EOL/PlantCLEF2017Train1EOL.tar.gz">https://lab.plantnet.org/LifeCLEF/PlantCLEF2017/TrainPackages/PlantCLEF2...</a><br/>
+        - "noisy": <a href="https://lab.plantnet.org/LifeCLEF/PlantCLEF2017/TrainPackages/PlantCLEF2017Train2Web/">https://lab.plantnet.org/LifeCLEF/PlantCLEF2017/TrainPackages/PlantCLEF2...</a> (split tar archive, use the command 'cat plantclef2017trainweb2000.tar.part-a* &gt; plantclef2017trainweb2000.tar' to concatenate the archive before decompressing it)<br/>
+    The test dataset:<br/>
+        - <a href="https://lab.plantnet.org/LifeCLEF/PlantCLEF2017/TestPackage/PlantCLEF2017Test.tar.gz">https://lab.plantnet.org/LifeCLEF/PlantCLEF2017/TestPackage/PlantCLEF201...</a><br/>
+    The ground-truth, the run files, the working notes, a script for computing the scores:<br/>
+        - <a href="https://lab.plantnet.org/LifeCLEF/PlantCLEF2017/FinalPackage/PlantCLEF2017FinalPackage.tar.gz">https://lab.plantnet.org/LifeCLEF/PlantCLEF2017/FinalPackage/PlantCLEF20...</a>
+<p></p></em></td>
+</tr>
+</tbody>
+</table></div>
+<p><br/></p>
+<h3 id="section-1">Usage scenario</h3>
+<p>Crowdsourced initiatives such as iNaturalist, Tela Botanica, or iSpot produce big amounts of biodiversity data that are intended in the long term, to renew today’s ecological monitoring approaches with much more timely and cheaper raw input data. At the same time, with the recent advances in computer vision, we see the emergence of more and more effective mobile search tools allowing to set-up large scale data collection platforms such as the popular Pl@ntNet initiative. This platform is already being used by more than 500K people who produce tens of thousands of validated plant observations each year. This explicitly shared and validated data is only the tip of the iceberg. The real potential relies on the millions of raw image queries submitted by the users of the mobile application for which there is no human validation. People make such requests to get information on a plant along a hike or something they find in their garden but not know anything about. Allowing the exploitation of such contents in a fully automatic way could scale up the world-wide collection of plant observations by several orders of magnitude, and potentially bring a valuable resource for ecological monitoring studies. </p>
+<h3 id="section-2">Data collection and evaluated challenge</h3>
+<p>The test data to be analyzed is a large sample of the raw query images submitted by the users of the mobile application Pl@ntNet (iPhone &amp; Androïd), covering a large number of wild plant species mostly coming from the Western Europe Flora and the North American Flora, but also plant species used all around the world as cultivated or ornamental plants, or even endangered species precisely because of their non-regulated commerce.</p>
+<p>As training data, we will provide two main sets based both on the same list of 10 000 plant species:<br/>
+ - a “trusted” training set based on the online collaborative Encyclopedia Of Life (EoL)<br/>
+ - a “noisy” training set built through from web crawlers (more exactly from google and bing image search results)</p>
+<p>The main idea of providing both datasets is to evaluate to what extent machine learning and computer vision techniques can learn from noisy data compared to trusted data (as usually done in supervised classification). </p>
+<p>Pictures of EoL are themselves coming from several public databases (such as Wikimedia, iNaturalist, Flickr) or from some Institutions or less formal websites dedicated to botany. All the pictures can be potentially revised and rated on the EOL website. </p>
+<p>On the other side, the noisy training set will contain more images for a lot of species, but with several type and level of noises which are basically impossible to automatically entirely control and clean: a picture can be associated to the wrong species but the correct genus or family, a picture can be a portrait of a botanist working on the species, the pictures can be associated to the correct species but be a drawing or an herbarium sheet of a dry specimen, etc.</p>
+<h3 id="section-3">Task description</h3>
+<p>The task will consist of automatically detecting in the Pl@ntNet query images, specimens of plants belonging to the provided training data. More practically, the run file to be submitted has to contain as much lines as the number of predictions, each prediction being composed of an ObservationId (the identifier of a specimen that can be itself composed of several images), a ClassId, a Probability and a Rank (used in case of equal probabilities). Each line should have the following format:<br/>
+&lt;ObservationId;ClassId;Probability;Rank&gt;</p>
+<p>where Probability is a scalar in [0,1] representing the confidence of the system in that recognition (Probability=1 means that the system is very confident) and Rank is an integer between in [1:100] (i.e. one single test ObservationId might be associated to at most 100 species predictions). </p>
+<p>Here is a short fake run example respecting this format for only 3 observations:<br/>
+<a href="../files/d270feb073-myTeam_PlantCLEF2017_run2.txt">myTeam_PlantCLEF2017_run2.txt</a></p>
+<p>Each participating group is allowed to submit up to 4 runs built from different methods. Semi-supervised, interactive or crowdsourced approaches are allowed but will be compared independently from fully automatic methods. Any human assistance in the processing of the test queries has therefore to be signaled in the submitted runs.</p>
+<p>We encourage participants to compare the use of the noisy and the trusted training setswithin their runs and it will be required to mention which training set were used in each run (EOL, WEB or EOL+WEB). Please note that the two training sets can have some common pictures (even if we excluded EOL domain from the web crawl). </p>
+<p>Participants are allowed to use complementary training data (e.g. for pre-training purposes) but at the condition that (i) the experiment is entirely re-produceable, i.e. that the used external resource is clearly referenced and accessible to any other research group in the world, (ii) the use of external training data or not is mentioned for each run, and (iii) the additional resource does not contain any of the test observations. </p>
+<h3 id="section-4">Metric</h3>
+<p>The used metric will be the Mean Reciprocal Rank (MRR). The MRR is a statistic measure for evaluating any process that produces a list of possible responses to a sample of queries ordered by probability of correctness. The reciprocal rank of a query response is the multiplicative inverse of the rank of the first correct answer. The MRR is the average of the reciprocal ranks for the whole test set:<br/><br/>
+<a href="https://wikimedia.org/api/rest_v1/media/math/render/svg/d16e3616105fd3cbad78fa61e2f60c6abb458e26">MRR formula</a><br/>
+<br/>where |Q| is the total number of query occurrences in the test set.</p>
+<h2> </h2>
+<p><br/></p>
+<h3 id="section-5">Results</h3>
+<p>A total of 8 participating groups submitted 29 runs. Thanks to all of you for your efforts and your constructive feedbacks regarding the organization!<br/>
+<br/><br/>
+<img alt="plantclef2017results" loading="lazy" src="../files/188213228c-PlantCLEF2017_results_1.png"/></p>
+<p><br/><br/>
+The following table and figure give the results and report with more details which dataset(s) were used as training set(s): <br/><br/>
+-	E: trusted training set EOL <br/><br/>
+-	P: trusted training set PlantCLEF 2016 <br/><br/>
+-	W: noisy training set Web <br/><br/>
+-	FW: Filtered noisy training Web)<br/> </p>
+<p><br/></p>
+<div class="scroll-table" tabindex="0"><table>
+<tr>
+<th>Run Name</th>
+<th>Run</th>
+<th>Score</th>
+<th>Train</th>
+</tr>
+<tr>
+<th></th>
+<th></th>
+<th></th>
+<th>Trusted</th>
+<th>Trusted</th>
+<th>Noisy</th>
+<th>Noisy</th>
+<th>Noisy</th>
+<th>Noisy</th>
+<th>Noisy</th>
+<th>Top1</th>
+<th>Top5</th>
+</tr>
+<tr>
+<th></th>
+<th></th>
+<th></th>
+<th>E</th>
+<th>E,P</th>
+<th>W</th>
+<th>E,W</th>
+<th>E,P,W</th>
+<th>E,P,FW</th>
+<th>E,FW</th>
+<th> </th>
+<th> </th>
+</tr>
+<tr>
+<td>MarioTsaBerlin Run 4</td>
+<td>MarioTsaBerlin_04_EolAndWeb_Avr_All_v4</td>
+<td>0,92</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>X</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>0,885</td>
+<td>0,962</td>
+</tr>
+<tr>
+<td>MarioTsaBerlin Run 2</td>
+<td>MarioTsaBerlin_02_EolAndWeb_Avr_6x5</td>
+<td>0,915</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>X</td>
+<td> </td>
+<td> </td>
+<td>0,877</td>
+<td>0,96</td>
+</tr>
+<tr>
+<td>MarioTsaBerlin Run 3</td>
+<td>MarioTsaBerlin_03_EolAndFilteredWeb_Avr_3x5_v4</td>
+<td>0,894</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>X</td>
+<td> </td>
+<td>0,857</td>
+<td>0,94</td>
+</tr>
+<tr>
+<td>KDETUT Run 4</td>
+<td>bluefield.average.</td>
+<td>0,853</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>X</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>0,793</td>
+<td>0,927</td>
+</tr>
+<tr>
+<td>MarioTsaBerlin Run1</td>
+<td>MarioTsaBerlin_01_Eol_Avr_3x5_v2</td>
+<td>0,847</td>
+<td> </td>
+<td>X</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>0,794</td>
+<td>0,911</td>
+</tr>
+<tr>
+<td>CMP Run 1</td>
+<td>CMP_run1_combination</td>
+<td>0,843</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>X</td>
+<td>0,786</td>
+<td>0,913</td>
+</tr>
+<tr>
+<td>KDETUT Run 3</td>
+<td>bluefield.mixed</td>
+<td>0,837</td>
+<td></td>
+<td></td>
+<td></td>
+<td>X</td>
+<td></td>
+<td></td>
+<td></td>
+<td>0,769</td>
+<td>0,922</td>
+</tr>
+<tr>
+<td>KDETUT Run 2</td>
+<td>bluefield.noisy</td>
+<td>0,824</td>
+<td></td>
+<td></td>
+<td>X</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>0,754</td>
+<td>0,911</td>
+</tr>
+<tr>
+<td>CMP Run 3</td>
+<td>CMP_run3_eol</td>
+<td>0,807</td>
+<td>X</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>0,741</td>
+<td>0,887</td>
+</tr>
+<tr>
+<td>FHDO_BCSG Run 2</td>
+<td>FHDO_BCSG_2_finetuned_inception-resnet-v2_top-5-subset-web_eol</td>
+<td>0,806</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>X</td>
+<td>0,738</td>
+<td>0,893</td>
+</tr>
+<tr>
+<td>FHDO_BCSG Run 3</td>
+<td>FHDO_BCSG_3_ensemble_1_2</td>
+<td>0,804</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>X</td>
+<td>0,736</td>
+<td>0,891</td>
+</tr>
+<tr>
+<td>UM Run 2</td>
+<td>UM_WEB_ave_run2</td>
+<td>0,799</td>
+<td></td>
+<td></td>
+<td>X</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>0,726</td>
+<td>0,888</td>
+</tr>
+<tr>
+<td>UM Run 3</td>
+<td>UM_COM_ave_run3</td>
+<td>0,798</td>
+<td></td>
+<td></td>
+<td></td>
+<td>X</td>
+<td></td>
+<td></td>
+<td></td>
+<td>0,727</td>
+<td>0,886</td>
+</tr>
+<tr>
+<td>FHDO_BCSG Run 1</td>
+<td>FHDO_BCSG_1_finetuned_inception-resnet-v2</td>
+<td>0,792</td>
+<td>X</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>0,723</td>
+<td>0,878</td>
+</tr>
+<tr>
+<td>UM Run 4</td>
+<td>UM_COM_max_run4</td>
+<td>0,789</td>
+<td></td>
+<td></td>
+<td></td>
+<td>X</td>
+<td></td>
+<td></td>
+<td></td>
+<td>0,715</td>
+<td>0,882</td>
+</tr>
+<tr>
+<td>KDETUT Run 1</td>
+<td>bluefield.trusted</td>
+<td>0,772</td>
+<td>X</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>0,707</td>
+<td>0,85</td>
+</tr>
+<tr>
+<td>CMP Run 2</td>
+<td>CMP_run2_combination_prior</td>
+<td>0,765</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>X</td>
+<td>0,68</td>
+<td>0,87</td>
+</tr>
+<tr>
+<td>CMP Run 4</td>
+<td>CMP_run4_eol_prior</td>
+<td>0,733</td>
+<td>X</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>0,641</td>
+<td>0,849</td>
+</tr>
+<tr>
+<td>UM Run 1</td>
+<td>UM_EOL_ave_run1</td>
+<td>0,7</td>
+<td>X</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>0,621</td>
+<td>0,795</td>
+</tr>
+<tr>
+<td>SabanciUGebzeTU Run 4</td>
+<td>Sabanci-GebzeTU_Run4</td>
+<td>0,638</td>
+<td></td>
+<td></td>
+<td></td>
+<td>X</td>
+<td></td>
+<td></td>
+<td></td>
+<td>0,557</td>
+<td>0,738</td>
+</tr>
+<tr>
+<td>SabanciUGebzeTU Run 1</td>
+<td>Sabanci-GebzeTU_Run1</td>
+<td>0,636</td>
+<td></td>
+<td></td>
+<td></td>
+<td>X</td>
+<td></td>
+<td></td>
+<td></td>
+<td>0,556</td>
+<td>0,737</td>
+</tr>
+<tr>
+<td>SabanciUGebzeTU Run 3</td>
+<td>Sabanci-GebzeTU_Run3</td>
+<td>0,622</td>
+<td></td>
+<td></td>
+<td></td>
+<td>X</td>
+<td></td>
+<td></td>
+<td></td>
+<td>0,537</td>
+<td>0,728</td>
+</tr>
+<tr>
+<td>PlantNet Run 1</td>
+<td>PlantNet_PlantCLEF2017_runTrusted-repaired</td>
+<td>0,613</td>
+<td>X</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>0,513</td>
+<td>0,734</td>
+</tr>
+<tr>
+<td>SabanciUGebzeTU Run 2</td>
+<td>Sabanci-GebzeTU_Run2_EOLonly</td>
+<td>0,581</td>
+<td>X</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>0,508</td>
+<td>0,68</td>
+</tr>
+<tr>
+<td>UPB HES SO Run 3</td>
+<td>UPB-HES-SO_PlantCLEF2017_run3</td>
+<td>0,361</td>
+<td>X</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>0,293</td>
+<td>0,442</td>
+</tr>
+<tr>
+<td>UPB HES SO Run 4</td>
+<td>UPB-HES-SO_PlantCLEF2017_run4</td>
+<td>0,361</td>
+<td>X</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>0,293</td>
+<td>0,442</td>
+</tr>
+<tr>
+<td>UPB HES SO Run 1</td>
+<td>UPB-HES-SO_PlantCLEF2017_run1</td>
+<td>0,326</td>
+<td>X</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>0,26</td>
+<td>0,406</td>
+</tr>
+<tr>
+<td>UPB HES SO Run 2</td>
+<td>UPB-HES-SO_PlantCLEF2017_run2</td>
+<td>0,305</td>
+<td>X</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>0,239</td>
+<td>0,383</td>
+</tr>
+<tr>
+<td>FHDO_BCSG Run 4</td>
+<td>FHDO_BCSG_4_finetuned_inception-v4</td>
+<td>0</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>X</td>
+<td></td>
+<td></td>
+<td>0</td>
+<td>0</td>
+</tr>
+</table></div>
+<p><img alt="plantclef2017resultsdetailed" loading="lazy" src="../files/ec8418edef-PlantCLEF2017_results_3.png"/></p></div>
+<h2 id="uploads">Attachments</h2><div class="resource-links"><a href="../files/188213228c-PlantCLEF2017_results_1.png">PlantCLEF2017_results_1.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/ec8418edef-PlantCLEF2017_results_3.png">PlantCLEF2017_results_3.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></div>
+</article>
+</div>
+<div class="wrap adjacent" role="navigation" aria-label="Adjacent editions">
+<a href="../2016/index.html">← LifeCLEF 2016</a>
+<a href="../2018/index.html">LifeCLEF 2018 →</a>
+</div></main>
+<footer><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/mark.svg" width="38" height="38" alt="">LifeCLEF</a> <a href="../../publications.html">Publications</a> <a href="https://www.imageclef.org/LifeCLEF2027">Original LifeCLEF site <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="#main">Back to top ↑</a></div></footer>
+</body></html>

@@ -1,0 +1,36 @@
+{
+  "source": "https://www.imageclef.org/GeoLifeCLEF2020",
+  "name": "GeoLifeCLEF",
+  "sections": [
+    [
+      "section-1",
+      "Motivation"
+    ],
+    [
+      "section-2",
+      "Data collection"
+    ],
+    [
+      "section-3",
+      "Task description"
+    ],
+    [
+      "section-4",
+      "How to participate ?"
+    ],
+    [
+      "section-5",
+      "Reward"
+    ],
+    [
+      "section-6",
+      "Results"
+    ],
+    [
+      "section-7",
+      "Credits"
+    ]
+  ],
+  "uploads": [],
+  "html": "<p><img alt=\"Location-Based Species Recommendation\" loading=\"lazy\" src=\"../files/5d10b251fc-Capture-d-e-cran-2017-01-10-a-10.22.24.png\"/></p>\n<h3 id=\"section-1\">Motivation</h3>\n<p>Automatic prediction of the list of species most likely to be observed at a given location is useful for many scenarios related to biodiversity management and conservation. First, it could improve species identification tools (whether automatic, semi-automatic or based on traditional field guides) by reducing the list of candidate species observable at a given site.  More generally, this could facilitate biodiversity inventories through the development of location-based recommendation services (e.g. on mobile phones), encourage the involvement of citizen scientist observers, and accelerate the annotation and validation of species observations to produce large, high-quality data sets.  Last but not least, this could be used for educational purposes through biodiversity discovery applications with features such as contextualized educational pathways.</p>\n<h3 id=\"section-2\">Data collection</h3>\n<p>The challenge will rely on a collection of millions of occurrences of plants and animals in the US and France (primarily from <a href=\"https://www.gbif.org/\"> GBIF </a>,  <a href=\"https://www.inaturalist.org/\"> iNaturalist </a>, <a href=\"https://plantnet.org/\"> Pl@ntNet </a> and a few expert collections). In addition to geo-coordinates and species name, each occurrence will be matched with a set of geographic images characterizing the local landscape and environment around the occurrence. In more detail, this will include: (i) high resolution (about 1 meter per pixel) remotely sensed imagery (from <a href=\"https://www.fsa.usda.gov/programs-and-services/aerial-photography/imagery-programs/naip-imagery/\"> NAIP</a> for the US and from <a href=\"http://professionnels.ign.fr/bdortho\"> IGN</a> for France, (ii) bio-climatic rasters from <a href=\"https://www.worldclim.org/bioclim\"> WorldClim</a> (1 km resolution) and (iii), land cover rasters (from <a href=\"https://www.mrlc.gov/\"> NLCD</a> for the US (30m resolution) and from <a href=\"http://osr-cesbio.ups-tlse.fr/~oso/posts/2017-03-30-carte-s2-2016/\"> Cesbio</a> for France (10m resolution).</p>\n<h3 id=\"section-3\">Task description</h3>\n<p>The detailed description of the challenge is provided on the AICrowd page of the challenge: <a href=\"https://www.aicrowd.com/challenges/lifeclef-2020-geo\"> GeoLifeCLEF 2020 </a>.<br/>\nIn a nutshell, the occurrence dataset is split in a training set with known species name labels and a test set used for the evaluation. For each occurrence in the test set (paired with the corresponding satellite image and environmental co-variates), the goal of the task will is to return a candidate set of species with associated confidence scores. The evaluation metric will be an adaptive top-K accuracy.</p>\n<h3 id=\"section-4\">How to participate ?</h3>\n<p>See registrations instructions <a href=\"../2020/index.html\">here</a>. Fast link to the GeoLifeCLEF challenge on AICrowd: <a href=\"https://www.aicrowd.com/challenges/lifeclef-2020-geo\"> GeoLifeCLEF 2020 </a></p>\n<h3 id=\"section-5\">Reward</h3>\n<p>The winner of each of the four LifeCLEF 2020 challenges will be offered a cloud credit grants of 5k USD as part of Microsoft's <a href=\"https://www.microsoft.com/en-us/ai/ai-for-earth\">AI for earth</a> program.<br/>\n<a href=\"https://www.microsoft.com/en-us/ai/ai-for-earth\"> <img alt=\"Pl@ntNet\" loading=\"lazy\" src=\"../files/09556e4d36-microsoft.png\"/></a></p>\n<h3 id=\"section-6\">Results</h3>\n<p>The overview paper presenting the results of the challenge is available <a href=\"http://ceur-ws.org/Vol-2696/paper_272.pdf\"> here (ceur-ws proceeedings)</a></p>\n<p>Two participants submitted a total of 8 runs but only 3 runs were finally considered as valid:<br/>\n<img alt=\"geolifeclef2020results\" loading=\"lazy\" src=\"../files/89c4253a96-geo2020.png\"/><br/>\nThe method achieving the best results (LIRMM Submission 3) was based solely on a convolutional neural network (CNN) trained on the high-resolution covariates (RGB-IR imagery, land cover, and altitude). It did not make use of any bioclimatic or soil variables, which are often considered to be the most informative in the ecological literature. On the contrary, LIRMM Submission 1 was a machine learning method classically used for species distribution models (Random Forest) trained solely on the climatic and soil variables.  Submission 3 of Stanford was a baseline method that always predicted the list of the most frequent species in the training set.</p>\n<h3 id=\"section-7\">Credits</h3>\n<p><a href=\"https://plantnet.org/en/\"> <img alt=\"Pl@ntNet\" loading=\"lazy\" src=\"../files/8d18352083-PlantNet_logo.png\"/> </a>       <a href=\"https://www.inria.fr/en/\"> <img alt=\"Inria\" loading=\"lazy\" src=\"../files/b380563d44-INRIA_LOGO.jpg\"/></a>           <a href=\"https://www.caltech.edu/\"><img alt=\"Caltech\" loading=\"lazy\" src=\"../files/024e41c10f-caltech.jpg\"/></a>       <a href=\"https://www.umontpellier.fr/\"><img alt=\"UM\" loading=\"lazy\" src=\"../files/e71b9027ce-UM.png\"/></a>       <a href=\"https://www.cos4cloud-eosc.eu/\"><img alt=\"Cos4Cloud\" loading=\"lazy\" src=\"../files/b04aef994d-loCos4Cloud.png\"/></a></p>"
+}

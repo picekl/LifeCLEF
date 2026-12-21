@@ -1,0 +1,28 @@
+{
+  "source": "https://www.imageclef.org/BirdCLEF2022MainTask",
+  "name": "BirdCLEF · Main task",
+  "sections": [
+    [
+      "section-1",
+      "Motivation"
+    ],
+    [
+      "section-2",
+      "Data collection"
+    ],
+    [
+      "section-3",
+      "Task description"
+    ],
+    [
+      "section-4",
+      "How to participate ?"
+    ],
+    [
+      "section-5",
+      "Prizes"
+    ]
+  ],
+  "uploads": [],
+  "html": "<p><a href=\"https://storage.googleapis.com/kaggle-media/competitions/Birdsong/Screen%20Shot%202022-02-08%20at%202.04.09%20PM.png\">banniere</a></p>\n<h3 id=\"section-1\">Motivation</h3>\n<p>As the “extinction capital of the world,” Hawaii has lost 68% of its bird species, the consequences of which can harm entire food chains. Researchers use population monitoring to understand how native birds react to changes in the environment and conservation efforts. But many of the remaining birds across the islands are isolated in difficult-to-access, high-elevation habitats. With physical monitoring difficult, scientists have turned to sound recordings. Known as bioacoustic monitoring, this approach could provide a passive, low labor, and cost-effective strategy for studying endangered bird populations.</p>\n<p>Current methods for processing large bioacoustic datasets involve manual annotation of each recording. This requires specialized training and prohibitively large amounts of time. Thankfully, recent advances in machine learning have made it possible to automatically identify bird songs for common species with ample training data. However, it remains challenging to develop such tools for rare and endangered species, such as those in Hawaii.</p>\n<p>In this competition, you’ll use your machine learning skills to identify bird species by sound. Specifically, you'll develop a model that can process continuous audio data and then acoustically recognize the species. The best entries will be able to train reliable classifiers with limited training data.</p>\n<h3 id=\"section-2\">Data collection</h3>\n<p>The training set used for the challenge will contain approximately 15K recordings covering 152 species from the chain of islands of Hawaii. Training recordings were collected by citizen scientists for the Xeno-canto network. The test set will contain soundscape recordings from different recording locations on Hawaii. In this challenge, we're targeting 10 endangered Hawaiian species for which only very few training recordings are provided (due to the lack of publicly available data). The test data contains expert labels for all ten target species (plus some additional off-target species) and will remain hidden as in previous editions. </p>\n<h3 id=\"section-3\">Task description</h3>\n<p>Participants will have to develop a detection model using short recordings of individual birds. For testing, the model will be applied to continuous soundscape recordings of varying complexity. Participants are asked to train classifiers that can detect the 21 target species in complex acoustic environments, despite the lack of training data. Due to this, this year's challenge can be seen as a few-shot learning problem.</p>\n<h3 id=\"section-4\">How to participate ?</h3>\n<p>BirdCLEF 2022 will be held on Kaggle.</p>\n<p>Click here to participate: <a href=\"https://www.kaggle.com/c/birdclef-2022\">BirdCLEF 2022 Competition Website on Kaggle.</a></p>\n<h3 id=\"section-5\">Prizes</h3>\n<p>The best scoring submissions will be awarded a cash prize:</p>\n<p>1st Place - $2,500<br/>\n2nd Place - $1,500<br/>\n3rd Place - $1,000</p>\n<p>We will also award the two best working notes:</p>\n<p>Participants of this competition are encouraged to submit working notes to the BirdCLEF 2022 conference. As part of the conference, a BirdCLEF working note competition will be held. The two winners of the best working note award will be granted GCP cloud credit funds of $2,500.</p>"
+}

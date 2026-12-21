@@ -1,0 +1,28 @@
+{
+  "source": "https://www.imageclef.org/BirdCLEF2021MainTask",
+  "name": "BirdCLEF · Main task",
+  "sections": [
+    [
+      "section-1",
+      "Motivation"
+    ],
+    [
+      "section-2",
+      "Data collection"
+    ],
+    [
+      "section-3",
+      "Task description"
+    ],
+    [
+      "section-4",
+      "How to participate ?"
+    ],
+    [
+      "section-5",
+      "Prizes"
+    ]
+  ],
+  "uploads": [],
+  "html": "<p><img alt=\"banniere\" loading=\"lazy\" src=\"../files/6ea17b98fb-bird_soundsc.jpg\"/></p>\n<h3 id=\"section-1\">Motivation</h3>\n<p>There are already many projects underway to extensively monitor birds by continuously recording natural soundscapes over long periods. However, as many living and nonliving things make noise, the analysis of these datasets is often done manually by domain experts. These analyses are painstakingly slow, and results are often incomplete. Data science may be able to assist, so researchers have turned to large crowdsourced databases of focal recordings of birds to train AI models. Unfortunately, there is a domain mismatch between the training data (short recording of individual birds) and the soundscape recordings (long recordings with often multiple species calling at the same time) used in monitoring applications. This is one of the reasons why the performance of the currently used AI models has been subpar.</p>\n<p>To unlock the full potential of these extensive and information-rich sound archives, researchers need good machine listeners to reliably extract as much information as possible to aid data-driven conservation.</p>\n<h3 id=\"section-2\">Data collection</h3>\n<p>The training set used for the challenge will contain approximately 60K recordings covering 397 species from North, Central and South America. Training recordings were collected by citizen scientists for the Xeno-canto network. The test set will contain soundscape recordings from four different recording locations: Eastern and Western United States, Costa Rica, and Colombia. Each recording is accompanied by metadata revealing the recording location which will help participants to evaluate location-dependent models. The validation data includes example soundscape recordings for two of the four recording sites.</p>\n<h3 id=\"section-3\">Task description</h3>\n<p>Participants will have to train a classifier using short recordings of individual birds. For testing, the classifier will be applied to continuous soundscape recordings of varying complexity. Participants are asked to bridge the gap in acoustic domains between training and test recordings by crating models that generalize well across acoustic domains. Finally, a list of audible species for each five-second segment of soundscape data has to be retrieved.</p>\n<h3 id=\"section-4\">How to participate ?</h3>\n<p>BirdCLEF 2021 will be held on Kaggle.</p>\n<p>Click here to participate: <a href=\"https://www.kaggle.com/c/birdclef-2021/overview\">BirdCLEF 2021 Competition Website</a></p>\n<h3 id=\"section-5\">Prizes</h3>\n<p>The best scoring submissions will be awarded a cash prize:</p>\n<p>1st Place - $2,500<br/>\n2nd Place - $1,500<br/>\n3rd Place - $1,000</p>\n<p>We will also award the best working note:</p>\n<p>Participants of this competition are encouraged to submit working notes to the BirdCLEF 2021 conference. As part of the conference, a best BirdCLEF working note competition will be held. The winner of the best working note award will be granted GCP cloud credit funds of $5,000.</p>"
+}

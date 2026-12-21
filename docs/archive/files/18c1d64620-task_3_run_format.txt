@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!-- "run" tag: a submitted run.
+     Occurrences: 1
+     Attributes:
+     - id: run id; teams can submit up to 3 runs per task, each in a separate XML file
+     - team_name: must be consistent in all submitted run files
+-->
+<run id="1" team_name="TeamName">
+	<!-- "image" tag: predicted class for an image
+	     Occurrences: as many as test images
+	     Attributes:
+	     - url: the image URL, as provided in the accompanying Excel spreadsheet
+	-->
+	<image id="http://www.example.com/image_1.png">
+		<!-- "prediction" tag: ranked predicted class for an image
+		     Occurrences: at least 1, at most 5
+		     Attributes:
+		     - fish_species: the predicted species; the name must match one of the directory names in the training set
+		     - rank: a value from 1 (highest confidence) to 5 (lowest confidence); should be unique within an image
+		-->
+		<prediction fish_species="Species 10" rank="1" />
+		<prediction fish_species="Species 15" rank="2" />
+		<prediction fish_species="Species 7" rank="3" />
+		<prediction fish_species="Species 9" rank="4" />
+		<prediction fish_species="Species 12" rank="5" />
+	</image>
+	<image id="http://www.example.com/image_2.png">
+		<prediction fish_species="Species 10" rank="1" />
+		<prediction fish_species="Species 15" rank="2" />
+		<prediction fish_species="Species 7" rank="3" />
+		<prediction fish_species="Species 9" rank="4" />
+		<prediction fish_species="Species 12" rank="5" />
+	</image>
+	<image id="http://www.example.com/image_3.png">
+		<prediction fish_species="Species 10" rank="1" />
+		<prediction fish_species="Species 15" rank="2" />
+		<prediction fish_species="Species 7" rank="3" />
+		<prediction fish_species="Species 9" rank="4" />
+		<prediction fish_species="Species 12" rank="5" />
+	</image>
+</run>

@@ -1,0 +1,109 @@
+{
+  "year": 2026,
+  "source": "https://www.imageclef.org/LifeCLEF2026",
+  "summary": "Five challenges brought together wildlife re-identification, soundscape analysis, marine detection, plant pest reporting and vegetation surveys. The lab presented its work at CLEF in Jena, Germany.",
+  "tasks": [
+    {
+      "name": "AnimalCLEF",
+      "source": "https://www.imageclef.org/AnimalCLEF2026",
+      "summary": "Teams grouped photographs of the same individual animal without knowing how many individuals were present. The final evaluation covered Eurasian lynxes, fire salamanders, loggerhead sea turtles and Texas horned lizards.",
+      "dataset": "The published test sets comprised 946 lynx, 689 salamander, 500 sea turtle and 274 lizard photographs. WildlifeReID-10k provided additional training data.",
+      "metric": "Adjusted Rand index (ARI) penalized both splitting and merging identities.",
+      "results": "M.I.A placed first among 230 teams. Three teams perfectly grouped the lizard images in at least one submission.",
+      "resources": [
+        {
+          "label": "Results and task overview (PDF)",
+          "url": "https://ceur-ws.org/Vol-4283/paper316.pdf"
+        },
+        {
+          "label": "Kaggle competition",
+          "url": "https://www.kaggle.com/competitions/animal-clef-2026"
+        },
+        {
+          "label": "WildlifeReID-10k",
+          "url": "https://www.kaggle.com/datasets/wildlifedatasets/wildlifereid-10k"
+        }
+      ]
+    },
+    {
+      "name": "BirdCLEF+",
+      "source": "https://www.imageclef.org/BirdCLEF2026",
+      "summary": "Teams identified wildlife species from their calls in the Pantanal wetlands. Models had to handle varied habitats and noisy field recordings.",
+      "dataset": "Passive acoustic recordings from the Pantanal.",
+      "metric": "A variant of macro-averaged ROC-AUC for five-second soundscape segments.",
+      "results": "The first-place system scored 0.96588 ROC-AUC on the private leaderboard, ahead of 0.96014 for the runner-up.",
+      "resources": [
+        {
+          "label": "Results and task overview (PDF)",
+          "url": "https://ceur-ws.org/Vol-4283/paper317.pdf"
+        },
+        {
+          "label": "Kaggle competition",
+          "url": "https://www.kaggle.com/competitions/birdclef-2026/overview"
+        }
+      ]
+    },
+    {
+      "name": "FathomNetCLEF",
+      "source": "https://www.imageclef.org/FathomNetCLEF2026",
+      "summary": "Teams located marine organisms in underwater images using training examples in which some organisms had no bounding box.",
+      "dataset": "FathomNet supplied 6,463 partially labeled training images and 1,425 fully annotated test images across 32 categories.",
+      "metric": "Mean average precision (mAP) on the fully annotated evaluation set.",
+      "results": "HSU Lab won with a private score of 0.3042 mAP. The same submission scored 0.321 on the public leaderboard.",
+      "resources": [
+        {
+          "label": "Results and task overview (PDF)",
+          "url": "https://ceur-ws.org/Vol-4283/paper318.pdf"
+        },
+        {
+          "label": "Kaggle competition",
+          "url": "https://www.kaggle.com/competitions/fathomnet-2026"
+        },
+        {
+          "label": "Evaluation code",
+          "url": "https://www.kaggle.com/code/lauravchrobak/map50-95"
+        }
+      ]
+    },
+    {
+      "name": "PestCLEF",
+      "source": "https://www.imageclef.org/PestCLEF2026",
+      "summary": "Teams extracted a knowledge graph about plant pests from web documents, identifying entities and relationships in plant health reports.",
+      "dataset": "The EPOP collection contains 247 documents about 20 monitored pests, annotated by 30 experts.",
+      "metric": "F1 for the extracted relationships in the knowledge graph.",
+      "results": "Seine A. Shintani placed first with a private F1 of 0.51. Four of the twelve teams beat the baseline.",
+      "resources": [
+        {
+          "label": "Results and task overview (PDF)",
+          "url": "https://ceur-ws.org/Vol-4283/paper319.pdf"
+        },
+        {
+          "label": "Kaggle competition",
+          "url": "https://www.kaggle.com/competitions/pest-clef-2026"
+        },
+        {
+          "label": "EPOP dataset",
+          "url": "https://doi.org/10.57745/ZDNOGF"
+        }
+      ]
+    },
+    {
+      "name": "PlantCLEF",
+      "source": "https://www.imageclef.org/PlantCLEF2026",
+      "summary": "Teams predicted every plant species visible in a vegetation plot, transferring what they learned from photographs of individual plants to mixed vegetation.",
+      "dataset": "About 1.4 million images covering 7,800 species from southwestern Europe, plus unlabeled vegetation images. Test plots included Pyrenean and Mediterranean flora.",
+      "metric": "F1 averaged across quadrats within each transect, then across transects.",
+      "results": "DS@GT ARC finished third overall and first among teams that submitted working notes.",
+      "resources": [
+        {
+          "label": "Results and task overview (PDF)",
+          "url": "https://ceur-ws.org/Vol-4283/paper320.pdf"
+        },
+        {
+          "label": "Kaggle competition",
+          "url": "https://www.kaggle.com/competitions/plantclef-2026"
+        }
+      ]
+    }
+  ]
+}

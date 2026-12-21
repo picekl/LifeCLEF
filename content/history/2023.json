@@ -1,0 +1,125 @@
+{
+  "year": 2023,
+  "source": "https://www.imageclef.org/LifeCLEF2023",
+  "summary": "BirdCLEF focused on East African soundscapes and GeoLifeCLEF introduced a European plant dataset spanning 38 countries. The workshop in Thessaloniki also covered global plant recognition and the consequences of errors in snake and fungus identification.",
+  "tasks": [
+    {
+      "name": "BirdCLEF",
+      "source": "https://www.imageclef.org/node/304",
+      "summary": "Recognize East African birds by their calls in continuous audio with limited training examples. The exploratory stereo task tested whether the spatial separation of calls helps distinguish overlapping singers.",
+      "dataset": "Hidden soundscape recordings for the main task and 527 stereo clips from Domaine du Rayol in France for the exploratory task.",
+      "metric": "Padded class-wise mean average precision (cmAP) for the main task.",
+      "results": "The winning entry in the main task scored 0.764 padded cmAP on the private leaderboard.",
+      "resources": [
+        {
+          "label": "Results and task overview (PDF)",
+          "url": "https://ceur-ws.org/Vol-3497/paper-164.pdf"
+        },
+        {
+          "label": "Large-scale soundscape task",
+          "url": "https://www.imageclef.org/BirdCLEF2023"
+        },
+        {
+          "label": "Stereo soundscape task",
+          "url": "https://www.imageclef.org/BirdCocktailParty2023"
+        },
+        {
+          "label": "Kaggle competition",
+          "url": "https://www.kaggle.com/competitions/birdclef-2023"
+        }
+      ]
+    },
+    {
+      "name": "FungiCLEF",
+      "source": "https://www.imageclef.org/FungiCLEF2023",
+      "summary": "Rank fungal species for each observation using multiple photographs and location data. The challenge highlighted the risk of confusing poisonous and edible species.",
+      "dataset": "Danish Fungi 2020 supplied 295,938 training images. The public test set contained 60,225 images from 30,130 observations.",
+      "metric": null,
+      "results": "meng18 placed first, followed by stefanwolf and word2vector.",
+      "resources": [
+        {
+          "label": "Task overview paper",
+          "url": "https://ceur-ws.org/Vol-3497/paper-165.pdf"
+        },
+        {
+          "label": "Competition and results",
+          "url": "https://huggingface.co/spaces/competitions/FungiCLEF2023"
+        },
+        {
+          "label": "Training metadata",
+          "url": "http://ptak.felk.cvut.cz/plants/DanishFungiDataset/FungiCLEF2023_train_metadata_PRODUCTION.csv"
+        },
+        {
+          "label": "Public test metadata",
+          "url": "http://ptak.felk.cvut.cz/plants/DanishFungiDataset/FungiCLEF2023_public_test_metadata_PRODUCTION.csv"
+        }
+      ]
+    },
+    {
+      "name": "GeoLifeCLEF",
+      "source": "https://www.imageclef.org/GeoLifeCLEF2023",
+      "summary": "Predict the full list of plants recorded at a surveyed location using satellite imagery and environmental variables. Test locations had complete plant inventories.",
+      "dataset": "Around five million GBIF records across 38 European countries, paired with Sentinel-2 imagery and time series, elevation, climate and soil data.",
+      "metric": "Micro F1 across species and surveyed locations.",
+      "results": "KDDI Research led with a micro F1 of 0.273 for its ensemble.",
+      "resources": [
+        {
+          "label": "Results and task overview (PDF)",
+          "url": "https://ceur-ws.org/Vol-3497/paper-166.pdf"
+        },
+        {
+          "label": "Kaggle competition",
+          "url": "https://www.kaggle.com/competitions/geolifeclef-2023-lifeclef-2023-x-fgvc10/"
+        }
+      ]
+    },
+    {
+      "name": "PlantCLEF",
+      "source": "https://www.imageclef.org/PlantCLEF2023",
+      "summary": "Identify a plant from several images of a single observation by ranking possible species. The challenge continued the global benchmark introduced in 2022.",
+      "dataset": "The shared 2022–2023 collection included about four million images across 80,000 species, with both expert-checked and web-sourced training examples.",
+      "metric": "Macro-averaged mean reciprocal rank (MA-MRR), which gives each species equal weight.",
+      "results": "Mingle Xu led with 0.67395 MA-MRR. Three participants submitted 22 runs.",
+      "resources": [
+        {
+          "label": "Task overview paper",
+          "url": "https://ceur-ws.org/Vol-3497/paper-167.pdf"
+        },
+        {
+          "label": "Training data guide",
+          "url": "https://www.imageclef.org/system/files/PlantCLEF%202022%20Training%20data%20description%20and%20links.txt"
+        },
+        {
+          "label": "Test data guide",
+          "url": "https://www.imageclef.org/system/files/PlantCLEF%202022%20Test%20data%20description%20and%20links.txt"
+        }
+      ]
+    },
+    {
+      "name": "SnakeCLEF",
+      "source": "https://www.imageclef.org/SnakeCLEF2023",
+      "summary": "Rank snake species using photographs and locality information. Evaluation accounted for the consequences of mistaking a venomous snake for a harmless one.",
+      "dataset": "The development set combined 182,261 iNaturalist and HerpMapper photographs from 103,404 observations of 1,784 species across 214 countries.",
+      "metric": "Accuracy, macro F1, venomous species confusion error and measures that assign different costs to different mistakes.",
+      "results": "word2vector placed first, followed by BBracke and BAOfanting.",
+      "resources": [
+        {
+          "label": "Task overview paper",
+          "url": "https://ceur-ws.org/Vol-3497/paper-168.pdf"
+        },
+        {
+          "label": "Competition and results",
+          "url": "https://huggingface.co/spaces/competitions/SnakeCLEF2023"
+        },
+        {
+          "label": "Training metadata",
+          "url": "https://ptak.felk.cvut.cz/plants/plants/SnakeCLEF2023/SnakeCLEF2023-TrainMetadata-iNat.csv"
+        },
+        {
+          "label": "Public test metadata",
+          "url": "https://ptak.felk.cvut.cz/plants/plants/SnakeCLEF2023/SnakeCLEF2023-PubTestMetadata.csv"
+        }
+      ]
+    }
+  ]
+}

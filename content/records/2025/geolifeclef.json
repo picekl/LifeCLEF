@@ -1,0 +1,48 @@
+{
+  "source": "https://www.imageclef.org/GeoLifeCLEF2025",
+  "name": "GeoLifeCLEF",
+  "sections": [
+    [
+      "section-1",
+      "Schedule"
+    ],
+    [
+      "section-2",
+      "Motivation"
+    ],
+    [
+      "section-3",
+      "Task Description"
+    ],
+    [
+      "section-4",
+      "Data collection"
+    ],
+    [
+      "section-5",
+      "Observations data"
+    ],
+    [
+      "section-6",
+      "Environmental data"
+    ],
+    [
+      "section-7",
+      "❗Data availability❗"
+    ],
+    [
+      "section-8",
+      "Participation requirements"
+    ],
+    [
+      "section-9",
+      "Publication Track"
+    ],
+    [
+      "section-10",
+      "Credit"
+    ]
+  ],
+  "uploads": [],
+  "html": "<p></p><img alt=\"GeoLifeCLEF\" loading=\"lazy\" src=\"../files/73aef454e3-banner-geolife-clef25.png\"/>\n<h3 id=\"section-1\">Schedule</h3>\n<ul>\n<li><strong>December 2024</strong>: Registration opens for all LifeCLEF challenges <a href=\"https://clef2025-labs-registration.dei.unipd.it/registrationForm.php\">Registration is free of charge</a></li>\n<li><strong>12 March 2025</strong>: Competition Start </li>\n<li><strong>19 May 2025</strong>: Competition Deadline</li>\n<li><strong>7 June 2025</strong>: Deadline for submission of working note papers by participants [CEUR-WS proceedings]</li>\n<li><strong>23 June 2025</strong>: Notification of acceptance of working note papers [CEUR-WS proceedings]</li>\n<li><strong>30 June 2025</strong>: Camera-ready deadline for working note papers.</li>\n<li><strong>9-12 Sept 2025</strong>: CLEF 2025 Madrid - Spain</li>\n</ul>\n<p><i>All deadlines are at 11:59 PM CET on a corresponding day unless otherwise noted. The competition organizers reserve the right to update the contest timeline if they deem it necessary.</i></p>\n<h3 id=\"section-2\">Motivation</h3>\n<p>Modeling and predicting species distribution is a central problem in ecology and a crucial issue for biodiversity conservation. Knowing which species are (or could be) present in a given area is essential to many decision-making processes, whether for land use planning, the definition of protected areas or the implementation of more ecological agricultural practices. The models classically used in ecology are very useful but have the drawback of covering only a limited number of species at spatial resolutions often quite coarse in the order of kilometers. The objective of GeoLifeCLEF is to evaluate models with orders of magnitude never experienced in the past, whether in terms of the number of species covered (tens of thousands), spatial resolution (on the order of a meter), or the number of occurrences used as training data (several million). These models have the potential to greatly improve biodiversity management processes, especially at the local level (e.g. municipalities), where the need for spatial and taxonomic precision is greatest.<br/>\n</p><img alt=\"SDMs\" loading=\"lazy\" src=\"../files/866105c268-SDMs.png\"/>\n<h3 id=\"section-3\">Task Description</h3>\n<h2></h2>\n<p>\n<b>This challenge is all about predicting plant species presence.</b><br/>\n        Given GPS coordinates and various predictors, e.g., satellite images, climatic time series, land cover, human footprint, etc., a participant/team must predict a set of species that should grow there. To do so, we provide observation data comprising approximately 5 million Presence-Only (PO) occurrences and around 90 thousand Presence-Absence (PA) survey records. </p>\n<p><b>For more info about the data, please see  <a href=\"https://www.kaggle.com/competitions/geolifeclef-2025/data\">the Data tab</a></b>.\n    </p>\n<h3 id=\"section-4\">Data collection</h3>\n<p>The training data comprises <strong>species observations</strong> and <strong>environmental data</strong>.<br/>\nBelow, we explain the data in detail.</p>\n<h4 id=\"section-5\">Observations data</h4>\n<p>The species-related <strong>training data</strong> comprises:</p>\n<ol>\n<li>\n<strong>Presence-Absence (PA) surveys</strong>: including around 100 thousand surveys with roughly 10,000 species of the European flora. The presence-absence data (PA) is provided to compensate for the problem of false-absences of PO data and calibrate models to avoid associated biases.\n    </li>\n<li>\n<strong>Presence-Only (PO) occurrences</strong>: combines around five million observations from numerous datasets gathered from the Global Biodiversity Information Facility (<a href=\"https://www.gbif.org\">GBIF</a>). This data constitutes the larger piece of the training data and covers all countries of our study area, but it has been sampled opportunistically (without a standardized sampling protocol), leading to various sampling biases. The local absence of a species among PO data doesn't mean it is truly absent. An observer might not have reported it because it was difficult to \"see\" it at this time of the year, to identify it as not a monitoring target, or just unattractive.\n    </li>\n</ol>\n<p>There are two CSVs with species occurrence data on the Seafile available for training.<br/>\n    The detailed description is provided again on <strong>SeaFile</strong> in separate ReadME files in relevant folders.</p>\n<ul>\n<li>The PO metadata are available in <i>PresenceOnlyOccurences/GLC25_PO_metadata_train.csv</i>.</li>\n<li>The PA metadata are available in <i>PresenceAbsenceSurveys/GLC25_PA_metadata_train.csv</i>.</li>\n</ul>\n<h4 id=\"section-6\">Environmental data</h4>\n<p>Besides species data, we provide spatialized geographic and environmental data as additional input variables (see Figure 1).</p>\n<p>More precisely, for each species observation location, we provide:</p>\n<ol>\n<li><strong>Satellite image patches</strong>: 3-band (RGB) and 1-band (NIR) 128x128 images at 10m resolution.</li>\n<li><strong>Satellite time series</strong>: Up to 20 years of values for six satellite bands (R, G, B, NIR, SWIR1, and SWIR2).</li>\n<li>\n<strong>Environmental rasters</strong>: Various climatic, pedologic, land use, and human footprint variables at the European scale.<br/>\n        We provide scalar values, time-series, and original rasters from which you may extract local 2D images.\n    </li>\n</ol>\n<h4 id=\"section-7\">❗Data availability❗</h4>\n<ol>\n<li><strong>All Presence Absence (PA) data are provided through Kaggle.</strong></li>\n<li><strong>All Presence Only (PO) data are available on <a href=\"https://lab.plantnet.org/seafile/d/979791609d0e4016a68a/\">Seafile repository</a>. The PO-related \"tabular data\" are available on Kaggle.</strong></li>\n<li><strong>All the original rasters are provided on the Seafile. Or on <a href=\"https://www.kaggle.com/datasets/picekl/geoplant?select=EnviromentalRasters\">GeoPlant Kaggle dataset</a>.</strong></li>\n</ol>\n<h3 id=\"section-8\">Participation requirements</h3>\n<ul>\n<li> 1. Subscribe to CLEF (AnimalCLEF task) by filling this <a href=\"https://clef2025-labs-registration.dei.unipd.it/registrationForm.php\"> form</a> </li>\n<li> 2. Submit your solution before the competition deadline. <a href=\"https://www.kaggle.com/c/geolifeclef-2025/\"><b>More info on a Kaggle competition platform.</b></a><br/>\n</li>\n</ul>\n<h3 id=\"section-9\"> Publication Track</h3>\n<p>All registered participants are encouraged to submit a working-note paper to peer-reviewed LifeCLEF proceedings (CEUR-WS) after the competition ends.<br/>\nThis paper must provide sufficient information to reproduce the final submitted runs.</p>\n<p><b>Only participants who submitted a working-note paper will be part of the officially published ranking used for scientific communication.</b></p>\n<p>The results of the campaign appear in the working notes proceedings published by CEUR Workshop Proceedings (<a href=\"https://www.CEUR-WS.org\">CEUR-WS.org</a>).<br/>\nSelected contributions among the participants will be invited for publication in the Springer Lecture Notes in Computer Science (LNCS) the following year.</p>\n<h3 id=\"section-10\">Credit</h3>\n<p><b>This project has received funding from the European Union’s Horizon research and innovation program under grant agreement No 101060639 (MAMBO project) and No 101060693 (GUARDEN project).</b><br/>\n</p><br/>\n<img alt=\"GUARDEN\" loading=\"lazy\" src=\"../files/8ebbb81dfa-GUARDEN.LOGO_.webp\"/> <img alt=\"MAMBO\" loading=\"lazy\" src=\"../files/0b5bfaff99-MAMBO_logo.png\"/><br/>"
+}

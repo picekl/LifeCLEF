@@ -1,0 +1,28 @@
+{
+  "source": "https://www.imageclef.org/GeoLifeCLEF2023",
+  "name": "GeoLifeCLEF",
+  "sections": [
+    [
+      "section-1",
+      "Motivation"
+    ],
+    [
+      "section-2",
+      "Data collection"
+    ],
+    [
+      "section-3",
+      "Task description"
+    ],
+    [
+      "section-4",
+      "How to participate ?"
+    ],
+    [
+      "section-5",
+      "Credit"
+    ]
+  ],
+  "uploads": [],
+  "html": "<p><img alt=\"GeoLifeCLEF 2023 challenge\" loading=\"lazy\" src=\"../files/adb033a366-GeoLifeCLEF-Banner_0.png\"/></p>\n<h3 id=\"section-1\">Motivation</h3>\n<p>Predicting which species are present in a given area through species distribution modeling is a central problem in ecology and a crucial issue for biodiversity conservation. Such predictions are a fundamental element of many decision-making processes, whether for land use planning, the definition of protected areas or the implementation of more ecological agricultural practices. The models classically used in ecology are well-established but have the drawback of covering only a limited number of species at spatial resolutions often coarse in the order of kilometers or hundreds of meters at best. The objective of GeoLifeCLEF is to evaluate models with orders of magnitude hitherto unseen, whether in terms of the number of species covered (thousands), spatial resolution (on the order of 10 meters), or the number of occurrences used as training data (several million). These models have the potential to greatly improve biodiversity management processes, especially at the local level (e.g. municipalities), where the need for spatial and taxonomic precision is greatest.</p>\n<h3 id=\"section-2\">Data collection</h3>\n<p>A brand new dataset was built for the 2023 edition of GeoLifeCLEF in collaboration with two European projects related to biodiversity monitoring (<a href=\"http://www.mambo-project.eu/\">MAMBO</a> and <a href=\"https://guarden.org/\">GUARDEN</a>). It contains about 5 million species occurrences extracted from various selected datasets of the Global Biodiversity Information Facility (GBIF) and covering the whole EU territory (38 countries including E.U. members). For the explanatory variables, each occurrence is associated with rich multimodal data including both high resolution remote sensing images and time series (i.e., Sentinel-2 RGB, Near-IR, Red-Edge and SWIR, along with altitude) and coarser resolution environmental raster data (e.g., Chelsa climate, SoilGrids, land use, etc.). </p>\n<h3 id=\"section-3\">Task description</h3>\n<p>Given a test set of locations (i.e., geo-coordinates) and corresponding high-resolution remote sensing images and environmental covariates, the goal of the task will be to return for each location the set of species that were inventoried at that location. The test set includes only locations for which an exhaustive plant species inventory is available (i.e., in the form or presence/absence data). </p>\n<h3 id=\"section-4\">How to participate ?</h3>\n<p>1. Subscribe to CLEF (GeoLifeCLEF task) by filling this <a href=\"https://clef2023-labs-registration.dei.unipd.it/registrationForm.php\"> form</a><br/>\n2. Go to the Kaggle's GeoLifeCLEF 2023 challenge page: <a href=\"https://www.kaggle.com/competitions/geolifeclef-2023-lifeclef-2023-x-fgvc10/\"> Kaggle challenge</a> </p>\n<h3 id=\"section-5\">Credit</h3>\n<p>This project has received funding from the European Union’s Horizon research and innovation program under grant agreement No 101060639 (MAMBO project) and No 101060693 (GUARDEN project).</p>"
+}

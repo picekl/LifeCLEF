@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FungiCLEF 2022 · LifeCLEF</title>
+<meta name="description" content="Rank three candidate fungal species for each image using photographs of the same specimen and details such as habitat, location and substrate.">
+<link rel="icon" href="../../assets/mark.svg"><link rel="stylesheet" href="../../style.css">
+<script defer src="../../site.js"></script></head>
+<body class="inner">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/mark.svg" width="38" height="38" alt="">LifeCLEF</a>
+<nav id="nav" aria-label="Main"><a href="../../index.html#challenges">Challenges</a><a href="../../index.html#schedule">Schedule</a><a href="../../index.html#archive">Archive</a><a href="../../index.html#about">About</a></nav>
+<a class="conference" href="https://clef2027.clef-initiative.eu/">CLEF 2027 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<button id="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 7h20M2 17h20"/></svg></button>
+</div></header>
+<main id="main" tabindex="-1">
+<div class="past-head">
+<div class="wrap">
+<div class="trail" role="navigation" aria-label="Breadcrumb"><a href="../../index.html#archive">← Past editions</a>
+<span aria-hidden="true">/</span><a href="index.html">LifeCLEF 2022</a>
+</div>
+<h1>FungiCLEF <span>2022</span></h1>
+<p>Rank three candidate fungal species for each image using photographs of the same specimen and details such as habitat, location and substrate.</p>
+<div class="siblings" role="navigation" aria-label="LifeCLEF 2022 challenges"><a href="index.html"  >Overview</a><a href="birdclef.html"  >BirdCLEF</a><a href="geolifeclef.html"  >GeoLifeCLEF</a><a href="fungiclef.html" class="selected" aria-current="page">FungiCLEF</a><a href="plantclef.html"  >PlantCLEF</a><a href="snakeclef.html"  >SnakeCLEF</a></div>
+</div></div>
+<div class="wrap reading">
+<div class="index-box" role="navigation" aria-labelledby="contents">
+<h2 id="contents">On this page</h2>
+<a href="#facts">Challenge summary</a>
+<a href="#resources">Key resources</a>
+<a href="#papers-section">Publications</a>
+<a href="#record">Original description</a>
+<a href="#section-1">FungiCLEF 2022</a><a href="#section-2">Tentative Schedule</a><a href="#section-3">Motivation</a><a href="#section-4">Data</a><a href="#section-5">Images</a><a href="#section-6">Metadata</a><a href="#section-7">Task description</a><a href="#section-8">How to participate ?</a><a href="#section-9">Publication</a><a href="#section-10">Organizers</a><a href="#section-11">Machine Learning</a><a href="#section-12">Mycology</a><a href="#section-13">Acknowledgement</a>
+<a href="#uploads">Attachments (2)</a>
+<a class="origin" href="https://www.imageclef.org/FungiCLEF2022">View on ImageCLEF <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+</div>
+<article aria-label="FungiCLEF 2022">
+
+<dl id="facts" aria-label="Challenge summary"><div><dt>Dataset</dt><dd>Danish Fungi 2020 provided 295,938 training images from 1,604 species. The test set contained 59,420 observations across 3,134 species.</dd></div><div><dt>Evaluation</dt><dd>Macro F1 across species.</dd></div><div><dt>Results</dt><dd>Team xiong won with 80.43% macro F1 on the private test set.</dd></div></dl>
+<h2 id="resources">Key resources</h2><div class="resource-links"><a href="https://ceur-ws.org/Vol-3180/paper-157.pdf">Results and task overview (PDF) <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://openaccess.thecvf.com/content/WACV2022/papers/Picek_Danish_Fungi_2020_-_Not_Just_Another_Image_Recognition_Dataset_WACV_2022_paper.pdf">Danish Fungi 2020 paper <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://www.kaggle.com/c/fungiclef2022">Kaggle competition <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+<h2 id="papers-section">Publications</h2>
+  <ul class="related" role="list"><li class="paper"><small>2022 · FungiCLEF</small>
+  <a href="https://ceur-ws.org/Vol-3180/paper-157.pdf">Overview of FungiCLEF 2022: Fungi Recognition as an Open Set Classification Problem <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Lukáš Picek, Milan Šulc, Jiří Matas, Jacob Heilmann-Clausen</p></li><li class="paper"><small>2022 · FungiCLEF</small>
+  <a href="https://ceur-ws.org/Vol-3180/paper-162.pdf">Classification of Fungi Species: A Deep Learning Based Image Feature Extraction and Gradient Boosting Ensemble Approach <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Karthik Desingu, Anirudh Bhaskar, Mirunalini Palaniappan, Eeswara Anvesh Chodisetty, Haricharan Bharathi</p></li><li class="paper"><small>2022 · FungiCLEF</small>
+  <a href="https://ceur-ws.org/Vol-3180/paper-163.pdf">Does Closed-Set Training Generalize to Open-Set Recognition? <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Fan Gao, Zining Chen, Weiqiu Wang, Yinan Song, Fei Su, Zhicheng Zhao, Hong Chen</p></li><li class="paper"><small>2022 · FungiCLEF</small>
+  <a href="https://ceur-ws.org/Vol-3180/paper-177.pdf">Transformer-based Fine-Grained Fungi Classification in an Open-Set Scenario <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Stefan Wolf, Jürgen Beyerer</p></li><li class="paper"><small>2022 · FungiCLEF</small>
+  <a href="https://ceur-ws.org/Vol-3180/paper-178.pdf">1st Place Solution for FungiCLEF 2022 Competition: Fine-grained Open-set Fungi Recognition <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Zihua Xiong, Yumeng Ruan, Yifei Hu, Yue Zhang, Yuke Zhu, Sheng Guo, Bing Han</p></li><li class="paper"><small>2022 · FungiCLEF</small>
+  <a href="https://ceur-ws.org/Vol-3180/paper-182.pdf">Bag of Tricks and a Strong Baseline for FGVC <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Jun Yu, Hao Chang, Keda Lu, Guochen Xie, Liwen Zhang, Zhongpeng Cai, Shenshen Du, Zhihong Wei, Zepeng Liu, Fang Gao, Feng Shuang</p></li></ul>
+  <a class="all-papers" href="../../publications.html#year-2022">All 2022 papers <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
+<h2 id="record">Original description</h2>
+<p class="notice">Archived from 2022. Dates, registration instructions and external links reflect that edition.</p>
+<div class="legacy"><h3 id="section-1">FungiCLEF 2022
+</h3><p><img alt="SnakeCLEF" loading="lazy" src="../files/8d63fc3cba-pexels-johannes-plenio-1118865_crop.jpg"/></p>
+<h3 id="section-2">Tentative Schedule</h3>
+<ul>
+<li>Jan 2022: registration opens for all LifeCLEF challenges</li>
+<li><b>13 Feb 2022: training data release</b></li>
+<li><b>13 May 2022: deadline for submission of runs by participants</b></li>
+<li>20 May 2022: release of processed results by the task organizers</li>
+<li><b>27 May 2022: deadline for submission of working note papers by participants [CEUR-WS proceedings]</b></li>
+<li>June 2022: notification of acceptance of working note papers [CEUR-WS proceedings]</li>
+<li>July 2022: camera ready working note papers by participants and organizers</li>
+<li>5-9 Sept 2022: <a href="https://clef2022.clef-initiative.eu/">CLEF 2022</a> Università di Bologna</li>
+</ul>
+<h3 id="section-3">Motivation</h3>
+<p>Automatic recognition of fungi species assists mycologists, citizen scientists and nature enthusiasts in species identification in the wild. Its availability supports the collection of valuable biodiversity data. In practice, species identification typically does not depend solely on the visual observation of the specimen but also on other information available to the observer — such as habitat, substrate, location and time. Thanks to rich metadata, precise annotations, and baselines available to all competitors, the challenge provides a benchmark for image recognition with the use of additional information. Moreover, the toxicity of a mushroom can be crucial for the decision of a mushroom picker. We will explore the decision process within the competition beyond the commonly assumed 0/1 cost function.</p>
+<h3 id="section-4">Data</h3>
+<p>The challenge dataset is based on the data from the <a href="https://openaccess.thecvf.com/content/WACV2022/papers/Picek_Danish_Fungi_2020_-_Not_Just_Another_Image_Recognition_Dataset_WACV_2022_paper.pdf">Danish Fungi 2020</a> dataset, which contains 295,938 training images belonging to 1,604 species observed mostly in Denmark.  All training samples passed an expert validation process, guaranteeing high-quality labels. Rich observation metadata about habitat, substrate, time, location, EXIF etc. are provided.</p>
+<p>The test set contains 59,420 observations with 118,676 images and 3,134 species, covering the whole year and includes observations collected across all substrate and habitat types.</p>
+<p><b>The FungiCLEF2022 competition is based on data submited to the <a href="https://svampe.databasen.org">Atlas of Danish Fungi</a>. <b></b></b></p>
+<h4 id="section-5">Images</h4>
+<ul>
+<li><a href="http://ptak.felk.cvut.cz/plants/DanishFungiDataset/DF20-train_val.tar.gz">Development set - Full Size</a> (Including Exif) [~110Gb]</li>
+<li>Development set - Small Images (Max. side size of 300px) (No Exif) [~6.5Gb]</li>
+<li>Test set - Full Size</li>
+<li><a href="http://ptak.felk.cvut.cz/plants/DanishFungiDataset/DF20-300px.tar.gz">Test set - Small Size</a> (Max. side size of 300px)(No Exif)</li>
+</ul>
+<h4 id="section-6">Metadata</h4>
+<ul>
+<li><a href="http://ptak.felk.cvut.cz/plants/DanishFungiDataset/DF20-metadata.zip">Train metadata</a></li>
+<li>Test metadata</li>
+</ul>
+<h3 id="section-7">Task description</h3>
+<p>Given the set of fungi observations — multiple photographs of the same individual — and coresponding observation metadata, the goal of the task is to return for each image a ranked list of 3 species sorted according to the likelihood that they might have been observed at that location.</p>
+<h3 id="section-8">How to participate ?</h3>
+<p>1. Subscribe to CLEF (LifeCLEF - FungiCLEF task) by filling this <a href="https://clef2022-labs-registration.dei.unipd.it">form</a>. .<br/>
+2. Go to the Kaggle FungiCLEF2022 challenge <a href="https://www.kaggle.com/c/fungiclef2022">page</a>.</p>
+<h3 id="section-9"> Publication </h3>
+<p>LifeCLEF 2022 is an evaluation campaign that is being organized as part of the <a href="http://clef2022.clef-initiative.eu">CLEF initiative labs</a>. The campaign offers several research tasks that welcome participation from teams around the world. </p>
+<p>The results of the campaign appear in the working notes proceedings, published by CEUR Workshop Proceedings (CEUR-WS.org).<br/>
+Selected contributions among the participants will be invited for publication in the following year in the Springer Lecture Notes in Computer Science (LNCS) together with the annual lab overviews.</p>
+<h3 id="section-10"> Organizers </h3>
+<ul>
+<li><h4 id="section-11">Machine Learning</h4></li>
+<li><a href="https://www.sites.google.com/view/picekl">Lukas Picek</a>, Dept. of Cybernetics, FAV, University of West Bohemia, Czechia, <a href="mailto:lukaspicek@gmail.com">lukaspicek@gmail.com</a></li>
+<li><a href="https://sulc.github.io">Milan Sulc</a>, Rossum.ai, Czechia, <a href="mailto:milansulc01@gmail.com">milansulc01@gmail.com</a> </li>
+<li><a href="https://cmp.felk.cvut.cz/~matas/">Jiri Matas</a>, The Center for Machine Perception Dept. of Cybernetics, FEE, Czech Technical University, Czechia, <a href="mailto:matas@cmp.felk.cvut.cz">matas@cmp.felk.cvut.cz</a></li>
+<li><h4 id="section-12">Mycology</h4></li>
+<li><a href="https://globe.ku.dk/staff-list/?pure=en%2Fpersons%2F14882"> Jacob Heilmann-Clausen</a>, Center for Macroecology, Evolution and Climate University of Copenhagen, Denmark, <a href="mailto:jheilmann-clausen@sund.ku.dk">jheilmann-clausen@sund.ku.dk</a></li>
+</ul>
+<h3 id="section-13"> Acknowledgement </h3>
+<p><img alt="TAČR" loading="lazy" src="../files/17e663aa23-Prost-ed-pro-ivot-Programme_red.png"/></p></div>
+<h2 id="uploads">Attachments</h2><div class="resource-links"><a href="../files/8d63fc3cba-pexels-johannes-plenio-1118865_crop.jpg">pexels-johannes-plenio-1118865_crop.jpg <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/17e663aa23-Prost-ed-pro-ivot-Programme_red.png">Prostředí pro život Programme_red.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></div>
+</article>
+</div>
+<div class="wrap adjacent" role="navigation" aria-label="Adjacent editions">
+<a href="../2021/index.html">← LifeCLEF 2021</a>
+<a href="../2023/index.html">LifeCLEF 2023 →</a>
+</div></main>
+<footer><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/mark.svg" width="38" height="38" alt="">LifeCLEF</a> <a href="../../publications.html">Publications</a> <a href="https://www.imageclef.org/LifeCLEF2027">Original LifeCLEF site <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="#main">Back to top ↑</a></div></footer>
+</body></html>

@@ -1,0 +1,170 @@
+[
+  {
+    "year": 2026,
+    "title": "Overview of LifeCLEF 2026: AI Challenges for Biodiversity Understanding and Ecosystem Management",
+    "url": "https://doi.org/10.1007/978-3-032-39150-6_31",
+    "authors": "Lukáš Picek, Lukáš Adam, Stefan Kahl, Robert Bossy, Laura Chrobak, Hervé Goëau, Kostas Papafitsoros, Holger Klinck, Willem-Pier Vellinga, Robert Planqué, Tom Denton, Kevin Barnard, Claire Nédellec, Louise Deléger, Marine Courtin, Giulio Martellucci, Ilyass Moummad, Fabrice Vinatier, Pierre Bonnet, Alexis Joly",
+    "task": null,
+    "kind": "Lab overview"
+  },
+  {
+    "year": 2026,
+    "title": "LifeCLEF 2026 Teaser: AI Challenges for Biodiversity Understanding and Ecosystem Management",
+    "url": "https://doi.org/10.1007/978-3-032-21321-1_39",
+    "authors": "Alexis Joly, Lukáš Picek, Stefan Kahl, Hervé Goëau, Lukáš Adam, Robert Bossy, Kostas Papafitsoros, Vojtěch Čermák, Holger Klinck, Willem-Pier Vellinga, Robert Planqué, Tom Denton, Laura Chrobak, Kevin Barnard, Claire Nédellec, Louise Deléger, Marine Courtin, Giulio Martellucci, Fabrice Vinatier, Pierre Bonnet",
+    "task": null,
+    "kind": "ECIR preview"
+  },
+  {
+    "year": 2025,
+    "title": "Overview of LifeCLEF 2025: Challenges on Species Presence Prediction and Identification, and Individual Animal Identification",
+    "url": "https://doi.org/10.1007/978-3-032-04354-2_19",
+    "authors": "Lukáš Picek, Stefan Kahl, Hervé Goëau, Lukáš Adam, Théo Larcher, Cesar Leblanc, Maximilien Servajean, Klára Janoušková, Jiří Matas, Vojtěch Čermák, Kostas Papafitsoros, Robert Planqué, Willem-Pier Vellinga, Holger Klinck, Tom Denton, Juan Sebastián Cañas, Giulio Martellucci, Fabrice Vinatier, Pierre Bonnet, Alexis Joly",
+    "task": null,
+    "kind": "Lab overview"
+  },
+  {
+    "year": 2025,
+    "title": "LifeCLEF 2025 Teaser: Challenges on Species Presence Prediction and Identification, and Individual Animal Identification",
+    "url": "https://doi.org/10.1007/978-3-031-88720-8_57",
+    "authors": "Alexis Joly, Lukáš Picek, Stefan Kahl, Hervé Goëau, Lukáš Adam, Christophe Botella, Maximilien Servajean, Diego Marcos, Cesar Leblanc, Théo Larcher, Jiří Matas, Klára Janoušková, Vojtěch Čermák, Kostas Papafitsoros, Robert Planqué, Willem-Pier Vellinga, Holger Klinck, Tom Denton, Pierre Bonnet, Henning Müller",
+    "task": null,
+    "kind": "ECIR preview"
+  },
+  {
+    "year": 2024,
+    "title": "Overview of LifeCLEF 2024: Challenges on Species Distribution Prediction and Identification",
+    "url": "https://doi.org/10.1007/978-3-031-71908-0_9",
+    "authors": "Alexis Joly, Lukáš Picek, Stefan Kahl, Hervé Goëau, Vincent Espitalier, Christophe Botella, Diego Marcos, Joaquim Estopinan, Cesar Leblanc, Théo Larcher, Milan Šulc, Marek Hrúz, Maximilien Servajean, Hervé Glotin, Robert Planqué, Willem-Pier Vellinga, Holger Klinck, Tom Denton, Ivan Eggel, Pierre Bonnet, Henning Müller",
+    "task": null,
+    "kind": "Lab overview"
+  },
+  {
+    "year": 2024,
+    "title": "LifeCLEF 2024 Teaser: Challenges on Species Distribution Prediction and Identification",
+    "url": "https://doi.org/10.1007/978-3-031-56072-9_3",
+    "authors": "Alexis Joly, Lukáš Picek, Stefan Kahl, Hervé Goëau, Vincent Espitalier, Christophe Botella, Benjamin Deneu, Diego Marcos, Joaquim Estopinan, Cesar Leblanc, Théo Larcher, Milan Šulc, Marek Hrúz, Maximilien Servajean, Jiří Matas, Hervé Glotin, Robert Planqué, Willem-Pier Vellinga, Holger Klinck, Tom Denton, Andrew M. Durso, Ivan Eggel, Pierre Bonnet, Henning Müller",
+    "task": null,
+    "kind": "ECIR preview"
+  },
+  {
+    "year": 2023,
+    "title": "Overview of LifeCLEF 2023: Evaluation of AI Models for the Identification and Prediction of Birds, Plants, Snakes and Fungi",
+    "url": "https://doi.org/10.1007/978-3-031-42448-9_27",
+    "authors": "Alexis Joly, Christophe Botella, Lukáš Picek, Stefan Kahl, Hervé Goëau, Benjamin Deneu, Diego Marcos, Joaquim Estopinan, Cesar Leblanc, Théo Larcher, Rail Chamidullin, Milan Šulc, Marek Hrúz, Maximilien Servajean, Hervé Glotin, Robert Planqué, Willem-Pier Vellinga, Holger Klinck, Tom Denton, Ivan Eggel, Pierre Bonnet, Henning Müller",
+    "task": null,
+    "kind": "Lab overview"
+  },
+  {
+    "year": 2023,
+    "title": "LifeCLEF 2023 Teaser: Species Identification and Prediction Challenges",
+    "url": "https://doi.org/10.1007/978-3-031-28241-6_65",
+    "authors": "Alexis Joly, Hervé Goëau, Stefan Kahl, Lukáš Picek, Christophe Botella, Diego Marcos, Milan Šulc, Marek Hrúz, Titouan Lorieul, Sara Si Moussi, Maximilien Servajean, Benjamin Kellenberger, Elijah Cole, Andrew Durso, Hervé Glotin, Robert Planqué, Willem-Pier Vellinga, Holger Klinck, Tom Denton, Ivan Eggel, Pierre Bonnet, Henning Müller",
+    "task": null,
+    "kind": "ECIR preview"
+  },
+  {
+    "year": 2022,
+    "title": "Overview of LifeCLEF 2022: An Evaluation of Machine-Learning Based Species Identification and Species Distribution Prediction",
+    "url": "https://doi.org/10.1007/978-3-031-13643-6_19",
+    "authors": "Alexis Joly, Hervé Goëau, Stefan Kahl, Lukáš Picek, Titouan Lorieul, Elijah Cole, Benjamin Deneu, Maximilien Servajean, Andrew Durso, Hervé Glotin, Robert Planqué, Willem-Pier Vellinga, Amanda Navine, Holger Klinck, Tom Denton, Ivan Eggel, Pierre Bonnet, Milan Šulc, Marek Hrúz",
+    "task": null,
+    "kind": "Lab overview"
+  },
+  {
+    "year": 2022,
+    "title": "LifeCLEF 2022 Teaser: An Evaluation of Machine-Learning Based Species Identification and Species Distribution Prediction",
+    "url": "https://doi.org/10.1007/978-3-030-99739-7_49",
+    "authors": "Alexis Joly, Hervé Goëau, Stefan Kahl, Lukáš Picek, Titouan Lorieul, Elijah Cole, Benjamin Deneu, Maximilien Servajean, Andrew Durso, Isabelle Bolon, Hervé Glotin, Robert Planqué, Willem-Pier Vellinga, Holger Klinck, Tom Denton, Ivan Eggel, Pierre Bonnet, Henning Müller, Milan Šulc",
+    "task": null,
+    "kind": "ECIR preview"
+  },
+  {
+    "year": 2021,
+    "title": "Overview of LifeCLEF 2021: An Evaluation of Machine-Learning Based Species Identification and Species Distribution Prediction",
+    "url": "https://doi.org/10.1007/978-3-030-85251-1_24",
+    "authors": "Alexis Joly, Hervé Goëau, Stefan Kahl, Lukáš Picek, Titouan Lorieul, Elijah Cole, Benjamin Deneu, Maximillien Servajean, Andrew Durso, Isabelle Bolon, Hervé Glotin, Robert Planqué, Rafael Ruiz de Castañeda, Willem-Pier Vellinga, Holger Klinck, Tom Denton, Ivan Eggel, Pierre Bonnet, Henning Müller",
+    "task": null,
+    "kind": "Lab overview"
+  },
+  {
+    "year": 2021,
+    "title": "LifeCLEF 2021 Teaser: Biodiversity Identification and Prediction Challenges",
+    "url": "https://doi.org/10.1007/978-3-030-72240-1_70",
+    "authors": "Alexis Joly, Hervé Goëau, Elijah Cole, Stefan Kahl, Lukáš Picek, Hervé Glotin, Benjamin Deneu, Maximilien Servajean, Titouan Lorieul, Willem-Pier Vellinga, Pierre Bonnet, Andrew M. Durso, Rafael Ruiz de Castañeda, Ivan Eggel, Henning Müller",
+    "task": null,
+    "kind": "ECIR preview"
+  },
+  {
+    "year": 2020,
+    "title": "Overview of LifeCLEF 2020: A System-Oriented Evaluation of Automated Species Identification and Species Distribution Prediction",
+    "url": "https://doi.org/10.1007/978-3-030-58219-7_23",
+    "authors": "Alexis Joly, Hervé Goëau, Stefan Kahl, Benjamin Deneu, Maximillien Servajean, Elijah Cole, Lukáš Picek, Rafael Ruiz de Castañeda, Isabelle Bolon, Andrew Durso, Titouan Lorieul, Christophe Botella, Hervé Glotin, Julien Champ, Ivan Eggel, Willem-Pier Vellinga, Pierre Bonnet, Henning Müller",
+    "task": null,
+    "kind": "Lab overview"
+  },
+  {
+    "year": 2020,
+    "title": "LifeCLEF 2020 Teaser: Biodiversity Identification and Prediction Challenges",
+    "url": "https://doi.org/10.1007/978-3-030-45442-5_70",
+    "authors": "Alexis Joly, Hervé Goëau, Stefan Kahl, Christophe Botella, Rafael Ruiz De Castaneda, Hervé Glotin, Elijah Cole, Julien Champ, Benjamin Deneu, Maximillien Servajean, Titouan Lorieul, Willem-Pier Vellinga, Fabian-Robert Stöter, Andrew Durso, Pierre Bonnet, Henning Müller",
+    "task": null,
+    "kind": "ECIR preview"
+  },
+  {
+    "year": 2019,
+    "title": "Overview of LifeCLEF 2019: Identification of Amazonian Plants, South & North American Birds, and Niche Prediction",
+    "url": "https://doi.org/10.1007/978-3-030-28577-7_29",
+    "authors": "Alexis Joly, Hervé Goëau, Christophe Botella, Stefan Kahl, Maximillien Servajean, Hervé Glotin, Pierre Bonnet, Robert Planqué, Fabian Robert-Stöter, Willem-Pier Vellinga, Henning Müller",
+    "task": null,
+    "kind": "Lab overview"
+  },
+  {
+    "year": 2019,
+    "title": "LifeCLEF 2019: Biodiversity Identification and Prediction Challenges",
+    "url": "https://doi.org/10.1007/978-3-030-15719-7_37",
+    "authors": "Alexis Joly, Hervé Goëau, Christophe Botella, Stefan Kahl, Marion Poupard, Maximillien Servajean, Hervé Glotin, Pierre Bonnet, Willem-Pier Vellinga, Robert Planqué, Jan Schlüter, Fabian-Robert Stöter, Henning Müller",
+    "task": null,
+    "kind": "ECIR preview"
+  },
+  {
+    "year": 2018,
+    "title": "Overview of LifeCLEF 2018: A Large-Scale Evaluation of Species Identification and Recommendation Algorithms in the Era of AI",
+    "url": "https://doi.org/10.1007/978-3-319-98932-7_24",
+    "authors": "Alexis Joly, Hervé Goëau, Christophe Botella, Hervé Glotin, Pierre Bonnet, Willem-Pier Vellinga, Robert Planqué, Henning Müller",
+    "task": null,
+    "kind": "Lab overview"
+  },
+  {
+    "year": 2017,
+    "title": "LifeCLEF 2017 Lab Overview: Multimedia Species Identification Challenges",
+    "url": "https://doi.org/10.1007/978-3-319-65813-1_24",
+    "authors": "Alexis Joly, Hervé Goëau, Hervé Glotin, Concetto Spampinato, Pierre Bonnet, Willem-Pier Vellinga, Jean-Christophe Lombardo, Robert Planqué, Simone Palazzo, Henning Müller",
+    "task": null,
+    "kind": "Lab overview"
+  },
+  {
+    "year": 2016,
+    "title": "LifeCLEF 2016: Multimedia Life Species Identification Challenges",
+    "url": "https://doi.org/10.1007/978-3-319-44564-9_26",
+    "authors": "Alexis Joly, Hervé Goëau, Hervé Glotin, Concetto Spampinato, Pierre Bonnet, Willem-Pier Vellinga, Julien Champ, Robert Planqué, Simone Palazzo, Henning Müller",
+    "task": null,
+    "kind": "Lab overview"
+  },
+  {
+    "year": 2015,
+    "title": "LifeCLEF 2015: Multimedia Life Species Identification Challenges",
+    "url": "https://doi.org/10.1007/978-3-319-24027-5_46",
+    "authors": "Alexis Joly, Hervé Goëau, Hervé Glotin, Concetto Spampinato, Pierre Bonnet, Willem-Pier Vellinga, Robert Planqué, Andreas Rauber, Simone Palazzo, Bob Fisher, Henning Müller",
+    "task": null,
+    "kind": "Lab overview"
+  },
+  {
+    "year": 2014,
+    "title": "LifeCLEF 2014: Multimedia Life Species Identification Challenges",
+    "url": "https://doi.org/10.1007/978-3-319-11382-1_20",
+    "authors": "Alexis Joly, Hervé Goëau, Hervé Glotin, Concetto Spampinato, Pierre Bonnet, Willem-Pier Vellinga, Robert Planque, Andreas Rauber, Robert Fisher, Henning Müller",
+    "task": null,
+    "kind": "Lab overview"
+  }
+]

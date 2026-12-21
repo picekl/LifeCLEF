@@ -1,0 +1,52 @@
+{
+  "source": "https://www.imageclef.org/AnimalCLEF2026",
+  "name": "AnimalCLEF",
+  "sections": [
+    [
+      "section-1",
+      "Discovery and Re-Identification of Individual Animals"
+    ],
+    [
+      "section-2",
+      "Tentative Schedule"
+    ],
+    [
+      "section-3",
+      "Motivation"
+    ],
+    [
+      "section-4",
+      "Task Description"
+    ],
+    [
+      "section-5",
+      "Data Collection"
+    ],
+    [
+      "section-6",
+      "Evaluation process"
+    ],
+    [
+      "section-7",
+      "Rules"
+    ],
+    [
+      "section-8",
+      "Participation requirements"
+    ],
+    [
+      "section-9",
+      "Publication Track"
+    ],
+    [
+      "section-10",
+      "Organizers"
+    ],
+    [
+      "section-11",
+      "Credits"
+    ]
+  ],
+  "uploads": [],
+  "html": "<p></p><img alt=\"AnimalCLEF\" loading=\"lazy\" src=\"../files/525e21d2f0-banner-animalclef2026.png\"/>\n<h3 id=\"section-1\">Discovery and Re-Identification of Individual Animals</h3>\n<h3 id=\"section-2\">Tentative Schedule</h3>\n<ul>\n<li><strong>17 November 2025</strong>: Registration opens for all LifeCLEF challenges <a href=\"https://clef-labs-registration.dipintra.it/registrationForm.php\">(registration is free of charge)</a></li>\n<li><strong>1 February 2026</strong>: Competition Start </li>\n<li><strong>23 April 2026</strong>: Registration closes for all LifeCLEF challenges</li>\n<li><strong>7 May 2026</strong>: Competition Deadline</li>\n<li><strong>21 May 2026</strong>: Deadline for submission of working note papers by participants [CEUR-WS proceedings]</li>\n<li><strong>30 June 2026</strong>: Notification of acceptance of working note papers [CEUR-WS proceedings]</li>\n<li><strong>6 July 2026</strong>: Camera-ready deadline for working note papers.</li>\n<li><strong>21-24 Sept 2026</strong>: CLEF 2026 Jena - Germany</li>\n</ul>\n<p><i>All deadlines are at 11:59 PM CET on a corresponding day unless otherwise noted. The competition organizers reserve the right to update the contest timeline if they deem it necessary.</i></p>\n<h3 id=\"section-3\">Motivation</h3>\n<p>Animal re-identification supports core wildlife objectives, e.g., estimating population sizes, monitoring movements, and analysing behaviour, by linking images to unique individuals. Automation scales these efforts by reducing manual matching and lowering annotation costs across species and sites, which is especially important when data volumes grow faster than expert capacity. Most existing benchmarks emphasise verification against a known catalogue (closed-set or open-set matching), which answers whether an image corresponds to a known individual but does not assign identities to previously unseen animals. In practice, building or updating a catalogue requires <i>discovery</i>: grouping images of unknown individuals so that each cluster corresponds to a single animal and can be incorporated into long-term monitoring workflows. This setting is challenging due to appearance variation (pose, illumination, ageing, injuries), background clutter, domain shifts across sensors and habitats, and class imbalance. By targeting the discovery step directly through unsupervised clustering of test images under realistic, multi-species, and variable conditions, the competition aims to advance methods that are immediately useful for creating and maintaining field-ready identity databases with minimal intervention.</p>\n<h3 id=\"section-4\">Task Description</h3>\n<p>This challenge is all about the discovery of the following two species: (i) loggerhead sea turtles (Zakynthos, Greece), and (ii) Texas horned lizards (Texas, USA). Your goal will be to create clusters of images. Each cluster should correspond to one individual animal.</p>\n<p>Participants may decide to work with the relatively small provided dataset or to boost the model performance by employing the <a href=\"https://www.kaggle.com/datasets/wildlifedatasets/wildlifereid-10k\">WildlifeReID-10k dataset</a>: a collection of 36 existing wildlife re-identification datasets, with additional processing and diverse species such as marine turtles, primates, birds, African herbivores, marine mammals, and domestic animals. WildlifeReID-10k contains approximately 140,000 images of over 10,000 individuals.</p>\n<h3 id=\"section-5\">Data Collection</h3>\n<p>The objective of this competition is to develop a model capable of discovering individual animals from images. For feature extraction, we provide a pre-trained model <a href=\"https://huggingface.co/BVRA/MegaDescriptor-L-384\">MegaDescriptor</a>, and for pre-training, we provide a large-scale dataset <a href=\"https://www.kaggle.com/datasets/wildlifedatasets/wildlifereid-10k\">WildlifeReID-10k</a> with 10k identities and around 140k images. Participants may use any re-identification dataset from the <a href=\"https://github.com/WildlifeDatasets/wildlife-datasets\">WildlifeDatasets</a> package.</p>\n<p>For testing, we have curated a dataset consisting of data of two species: (i) loggerhead sea turtles (Zakynthos, Greece), and (ii) Texas horned lizards (Texas, USA). The identities in the datasets were determined by field experts and validated by AI models.</p>\n<p><a href=\"https://www.kaggle.com/competitions/animal-clef-2026\"><b>More info on a Kaggle competition platform.<b></b></b></a></p>\n<h3 id=\"section-6\">Evaluation process</h3>\n<p>Performance will be evaluated using the <a href=\"https://scikit-learn.org/stable/modules/generated/sklearn.metrics.adjusted_rand_score.html\">Adjusted Rand Index</a> (ARI), which measures pairwise consistency between the predicted and true clusters. This metric penalizes both over-clustering (splitting one individual into multiple) and under-clustering (merging different individuals into a single one). The provided dataset is small, with a size of less than 1 GB. Optionally, participants may choose to use the WildlifeReID-10k dataset, which is approximately 25 GB in size, to enhance their training or evaluation protocol.</p>\n<h3 id=\"section-7\">Rules</h3>\n<p>Using additional data or metadata is permitted on condition that for each run with external data, you submit an equivalent run with only the data supplied, to enable more accurate comparisons. </p>\n<p>Self-supervised, semi-supervised or unsupervised approaches are strongly encouraged. Pre-trained models are provided.</p>\n<h3 id=\"section-8\">Participation requirements</h3>\n<ul>\n<li> 1. Subscribe to CLEF (AnimalCLEF task) by filling this <a href=\"https://clef-labs-registration.dipintra.it/registrationForm.php\"> form</a>. </li>\n<li> 2. Go to the <a href=\"https://www.kaggle.com/competitions/animal-clef-2026\">Kaggle's AnimalCLEF 2026 challenge page</a> and compete.\n</li>\n</ul>\n<h3 id=\"section-9\"> Publication Track</h3>\n<p>All registered participants are encouraged to submit a working-note paper to peer-reviewed LifeCLEF proceedings (CEUR-WS) after the competition ends.<br/>\nThis paper must provide sufficient information to reproduce the final submitted runs.</p>\n<p><b>Only participants who submitted a working-note paper will be part of the officially published ranking used for scientific communication.</b></p>\n<p>The results of the campaign appear in the working notes proceedings published by CEUR Workshop Proceedings (<a href=\"https://www.CEUR-WS.org\">CEUR-WS.org</a>).<br/>\nSelected contributions among the participants will be invited for publication in the Springer Lecture Notes in Computer Science (LNCS) the following year.</p>\n<h3 id=\"section-10\"> Organizers </h3>\n<ul>\n<li><a href=\"https://www.sites.google.com/view/lukasadam\">Lukáš Adam</a>, Research and Innovation Centre for Electrical Engineering, FEE, University of West Bohemia, Czechia, <a href=\"mailto:lukas.adam.cr@gmail.com\">lukas.adam.cr@gmail.com</a></li>\n<li><a href=\"https://www.sites.google.com/view/picekl\">Lukas Picek</a>, INRIA--Montpellier, France &amp; Dept. of Cybernetics, FAV, University of West Bohemia, Czechia, <a href=\"mailto:lukaspicek@gmail.com\">lukaspicek@gmail.com</a></li>\n<li><a href=\"http://kostaspapafitsoros.weebly.com/\"> Kostas Papafitsoros</a>, School of Mathematical Sciences, Queen Mary University of London, UK, <a href=\"mailto:k.papafitsoros@qmul.ac.uk\">k.papafitsoros@qmul.ac.uk</a></li>\n<li><a href=\"https://www.tcu.edu/directory/profile/dean-williams.php\">Dean Williams</a>, Texas Christian University, Texas, USA, <a href=\"mailto:dean.williams@tcu.edu\">dean.williams@tcu.edu</a></li>\n<li><a href=\"https://www.linkedin.com/in/daniellabiffiphd\">Daniella Biffi</a>, Texas Christian University, Texas, USA, <a href=\"mailto:d.biffi@tcu.edu\">d.biffi@tcu.edu</a></li>\n</ul>\n<h3 id=\"section-11\">Credits</h3>\n<p></p><a href=\"https://www.fel.zcu.cz/en/index.html\"> <img alt=\"University of West Bohemia\" loading=\"lazy\" src=\"../files/3c87401544-fel-en-logo.png\"/></a>      <a href=\"https://www.fav.zcu.cz/en/index.html\">ZCU-FAV</a>      <a href=\"https://www.qmul.ac.uk/\"> <img alt=\"Queen Mary University of London\" loading=\"lazy\" src=\"../files/efd777bba4-Queen_Mary_University_of_London_logo.png\"/>     </a><a href=\"https://www.inria.fr/en/\"> <img alt=\"Inria\" loading=\"lazy\" src=\"../files/b380563d44-INRIA_LOGO.jpg\"/> </a>"
+}

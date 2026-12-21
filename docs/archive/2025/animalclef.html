@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AnimalCLEF 2025 · LifeCLEF</title>
+<meta name="description" content="Decide whether each photograph shows an animal already in a reference database. For known animals, return the individual’s identity.">
+<link rel="icon" href="../../assets/mark.svg"><link rel="stylesheet" href="../../style.css">
+<script defer src="../../site.js"></script></head>
+<body class="inner">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/mark.svg" width="38" height="38" alt="">LifeCLEF</a>
+<nav id="nav" aria-label="Main"><a href="../../index.html#challenges">Challenges</a><a href="../../index.html#schedule">Schedule</a><a href="../../index.html#archive">Archive</a><a href="../../index.html#about">About</a></nav>
+<a class="conference" href="https://clef2027.clef-initiative.eu/">CLEF 2027 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<button id="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 7h20M2 17h20"/></svg></button>
+</div></header>
+<main id="main" tabindex="-1">
+<div class="past-head">
+<div class="wrap">
+<div class="trail" role="navigation" aria-label="Breadcrumb"><a href="../../index.html#archive">← Past editions</a>
+<span aria-hidden="true">/</span><a href="index.html">LifeCLEF 2025</a>
+</div>
+<h1>AnimalCLEF <span>2025</span></h1>
+<p>Decide whether each photograph shows an animal already in a reference database. For known animals, return the individual’s identity.</p>
+<div class="siblings" role="navigation" aria-label="LifeCLEF 2025 challenges"><a href="index.html"  >Overview</a><a href="animalclef.html" class="selected" aria-current="page">AnimalCLEF</a><a href="birdclef.html"  >BirdCLEF+</a><a href="fungiclef.html"  >FungiCLEF</a><a href="geolifeclef.html"  >GeoLifeCLEF</a><a href="plantclef.html"  >PlantCLEF</a></div>
+</div></div>
+<div class="wrap reading">
+<div class="index-box" role="navigation" aria-labelledby="contents">
+<h2 id="contents">On this page</h2>
+<a href="#facts">Challenge summary</a>
+<a href="#resources">Key resources</a>
+<a href="#papers-section">Publications</a>
+<a href="#record">Original description</a>
+<a href="#section-1">Schedule</a><a href="#section-2">Motivation</a><a href="#section-3">Task Description</a><a href="#section-4">Participation requirements</a><a href="#section-5">Publication Track</a><a href="#section-6">Data</a><a href="#section-7">Evaluation process</a><a href="#section-8">Organizers</a><a href="#section-9">Credits</a>
+
+<a class="origin" href="https://www.imageclef.org/AnimalCLEF2025">View on ImageCLEF <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+</div>
+<article aria-label="AnimalCLEF 2025">
+
+<dl id="facts" aria-label="Challenge summary"><div><dt>Dataset</dt><dd>Loggerhead sea turtles from Zakynthos, Greece, and salamanders and Eurasian lynxes from Czechia. WildlifeReID-10k offered about 140,000 images for pretraining.</dd></div><div><dt>Evaluation</dt><dd>Geometric mean of balanced accuracy for known individuals (BAKS) and unknown individuals (BAUS).</dd></div><div><dt>Results</dt><dd>DataBoom placed first and webmaking second. The organizers found that DataBoom performed more consistently across the three species.</dd></div></dl>
+<h2 id="resources">Key resources</h2><div class="resource-links"><a href="https://ceur-ws.org/Vol-4038/paper_231.pdf">Results and task overview (PDF) <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://www.kaggle.com/c/animal-clef-2025/">Kaggle competition <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://www.kaggle.com/datasets/wildlifedatasets/wildlifereid-10k">WildlifeReID-10k dataset <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://www.kaggle.com/code/wildlifedatasets/balanced-accuracy">Scoring code <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+<h2 id="papers-section">Publications</h2>
+  <ul class="related" role="list"><li class="paper"><small>2025 · AnimalCLEF</small>
+  <a href="https://ceur-ws.org/Vol-4038/paper_231.pdf">Overview of AnimalCLEF 2025: Recognizing Individual Animals in Images <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Lukáš Adam, Kostas Papafitsoros, Roman Kovář, Vojtěch Čermák, Lukáš Picek</p></li><li class="paper"><small>2025 · AnimalCLEF</small>
+  <a href="https://ceur-ws.org/Vol-4038/paper_240.pdf">Gradient Boosting Similarity in Entity Matching <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Sergei Fedorchenko, Sergei Arefiev</p></li><li class="paper"><small>2025 · AnimalCLEF</small>
+  <a href="https://ceur-ws.org/Vol-4038/paper_245.pdf">Fusion of Global and Local Descriptors with Feature Calibration for Multi-Species Animal Re-Identification: AnimalCLEF 2025 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Dongyeon Kim, Bohee Park, Hanjun Bae, Sua Lee, Chaeyeon Lee</p></li><li class="paper"><small>2025 · AnimalCLEF</small>
+  <a href="https://ceur-ws.org/Vol-4038/paper_250.pdf">DS@GT AnimalCLEF: Triplet Learning over ViT Manifolds with Nearest Neighbor Classification for Animal Re-identification <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Anthony Miyaguchi, Chandrasekaran Maruthaiyannan, Charles R. Clark</p></li><li class="paper"><small>2025 · AnimalCLEF</small>
+  <a href="https://ceur-ws.org/Vol-4038/paper_251.pdf">Individual Wildlife Recognition via Hybrid Global-Local Matching and Segmentation-Aware Filtering <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Roman Pakhomov, Grigory Demidov, Kristian Bogdan, Svyatoslav Lanskikh, Danis Dinmuhametov, Andrey Khlopotnykh</p></li><li class="paper"><small>2025 · AnimalCLEF</small>
+  <a href="https://ceur-ws.org/Vol-4038/paper_253.pdf">Meta‑Algorithm for Open‑Set Animal Re-ID: WildFusion, XGBoost, and Dual‑Backbone ArcFace <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Nelly Semenova</p></li><li class="paper"><small>2025 · AnimalCLEF</small>
+  <a href="https://ceur-ws.org/Vol-4038/paper_258.pdf">Open-set Animal Re-identification via Multilevel Feature Fusion <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Jingyin Tan, Aiguo Wang</p></li></ul>
+  <a class="all-papers" href="../../publications.html#year-2025">All 2025 papers <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
+<h2 id="record">Original description</h2>
+<p class="notice">Archived from 2025. Dates, registration instructions and external links reflect that edition.</p>
+<div class="legacy"><p></p><img alt="AnimalCLEF" loading="lazy" src="../files/f77fb57135-banner-animal-clef-2025.png"/>
+<h3 id="section-1">Schedule</h3>
+<ul>
+<li><strong>December 2024</strong>: Registration opens for all LifeCLEF challenges <a href="https://clef2025-labs-registration.dei.unipd.it/registrationForm.php">Registration is free of charge</a></li>
+<li><strong>28 February 2025</strong>: Competition Start </li>
+<li><strong>19 May 2025</strong>: Competition Deadline</li>
+<li><strong>7 June 2025</strong>: Deadline for submission of working note papers by participants [CEUR-WS proceedings]</li>
+<li><strong>23 June 2025</strong>: Notification of acceptance of working note papers [CEUR-WS proceedings]</li>
+<li><strong>30 June 2025</strong>: Camera-ready deadline for working note papers.</li>
+<li><strong>9-12 Sept 2025</strong>: CLEF 2025 Madrid - Spain</li>
+</ul>
+<p><i>All deadlines are at 11:59 PM CET on a corresponding day unless otherwise noted. The competition organizers reserve the right to update the contest timeline if they deem it necessary.</i></p>
+<h3 id="section-2">Motivation</h3>
+<p>Animal re-identification is crucial for studying various aspects of wildlife, including tracking populations, monitoring movements, examining behaviors, and managing species. Despite variations in how animal re-identification is defined and approached across studies, its objective remains consistent. The primary aim is to accurately and efficiently identify individual animals within a species by recognizing unique traits, such as markings, patterns, or other distinctive features. Automating this process allows for collecting detailed, large-scale data on population dynamics, migration routes, habitat use, and behaviors. This data empowers researchers to track movements, assess population sizes, and observe demographic changes, providing invaluable insights into species dynamics. Such information is essential for identifying biodiversity threats and crafting evidence-based conservation strategies. Despite great progress in machine learning, many models for animal re-identification still struggle with overfitting. They often focus too much on background details -- like lighting or landscape -- rather than the animal's unique features. As a result, these models perform well in familiar environments but fail in new or varied conditions. This limitation makes it harder to accurately identify animals in diverse habitats, reducing the models' usefulness in real-world conservation efforts. Improving their ability to generalize is essential for more reliable animal identification.</p>
+<h3 id="section-3">Task Description</h3>
+<p>This challenge is all about individual animal identification of the following three species: (i) loggerhead sea turtles (Zakynthos, Greece), (ii) salamanders (Czech Republic), and (iii) Eurasian lynxes (Czech Republic). Your goal will be to design a model that, for each image, determines whether the depicted animal is new (not present in the training dataset) or known (in which case, its identity must be provided).</p>
+<p>Participants may decide to work with the relatively small provided dataset or to boost the model performance by employing the WildlifeReID-10k: dataset: a collection of 36 existing wildlife re-identification datasets, with additional processing and diverse species such as marine turtles, primates, birds, African herbivores, marine mammals, and domestic animals. WildlifeReID-10k contains approximately 140,000 images of over 10,000 individuals.</p>
+<h3 id="section-4">Participation requirements</h3>
+<ul>
+<li> 1. Subscribe to CLEF (AnimalCLEF task) by filling this <a href="https://clef2025-labs-registration.dei.unipd.it/registrationForm.php"> form</a> </li>
+<li> 2. Submit your solution before the competition deadline. <a href="https://www.kaggle.com/c/animal-clef-2025/"><b>More info on a Kaggle competition platform.</b></a><br/>
+</li>
+</ul>
+<h3 id="section-5"> Publication Track</h3>
+<p>All registered participants are encouraged to submit a working-note paper to peer-reviewed LifeCLEF proceedings (CEUR-WS) after the competition ends.<br/>
+This paper must provide sufficient information to reproduce the final submitted runs.</p>
+<p><b>Only participants who submitted a working-note paper will be part of the officially published ranking used for scientific communication.</b></p>
+<p>The results of the campaign appear in the working notes proceedings published by CEUR Workshop Proceedings (<a href="https://www.CEUR-WS.org">CEUR-WS.org</a>).<br/>
+Selected contributions among the participants will be invited for publication in the Springer Lecture Notes in Computer Science (LNCS) the following year.</p>
+<h3 id="section-6">Data</h3>
+<p>The objective of this competition is to develop a model capable of identifying individual animals from images. For pre-training, we provide a new large-scale dataset <a href="https://www.kaggle.com/datasets/wildlifedatasets/wildlifereid-10k">WildlifeReID-10k</a> with 10k identities and around 140k images.</p>
+<p>For testing, we have curated a dataset consisting of never-seen data of three species: (i) loggerhead sea turtles (Zakynthos, Greece), (ii)  salamanders (Czech Republic), and (iii) Eurasian lynxes (Czech Republic). The test dataset is split into two main subsets: </p>
+<ul>
+<li> Database – Contains labeled data about the individuals.</li>
+<li> Query – Consists of images for identification, where the task is to determine whether the individual is known (present in the database) or new (not present in the database).</li>
+</ul>
+<p><a href="https://www.kaggle.com/c/animal-clef-2025/"><b>More info on a Kaggle competition platform.</b></a></p>
+<h3 id="section-7">Evaluation process</h3>
+<p>There are two metrics computed:</p>
+<ul>
+<li><strong>BAKS</strong> (balanced accuracy on known samples) - computes the accuracy for individuals which are known (in the database). It is balanced over classes (individuals).</li>
+<li><strong>BAUS</strong> (balanced accuracy on unknown samples) - computes the accuracy for individuals which are unknown (not in the database). It is balanced over classes (individuals).</li>
+</ul>
+<p>The final accuracy is the <em>geometric</em> mean of the two accuracies. We decided to use the geometric mean <code> </code> instead of the arithmetic mean <code> </code> because the submission predicting all images as new individuals achieves 0% BAKS but 100% BAUS and its arithmetic mean would be 50% even though the model is useless. We provide a <a href="https://www.kaggle.com/code/wildlifedatasets/balanced-accuracy">full implementation of the evaluation metric</a>.</p>
+<p><a href="https://www.kaggle.com/c/animal-clef-2025/"><b>More info on a Kaggle competition platform.</b></a></p>
+<h3 id="section-8"> Organizers </h3>
+<ul>
+<li><a href="https://www.sites.google.com/view/lukasadam">Lukáš Adam</a>, Research and Innovation Centre for Electrical Engineering, FEE, University of West Bohemia, Czechia, <a href="mailto:lukas.adam.cr@gmail.com">lukas.adam.cr@gmail.com</a></li>
+<li><a href="https://www.sites.google.com/view/picekl">Lukas Picek</a>, INRIA--Montpellier, France &amp; Dept. of Cybernetics, FAV, University of West Bohemia, Czechia, <a href="mailto:lukaspicek@gmail.com">lukaspicek@gmail.com</a></li>
+<li><a href="https://www.linkedin.com/in/vojtech-cermak-24a173114">Vojtěch Čermák</a>, Dept. of Cybernetics, FEE, Czech Technical University, Czechia, <a href="mailto:cermavo3@fel.cvut.cz">cermavo3@fel.cvut.cz</a> </li>
+<li><a href="http://kostaspapafitsoros.weebly.com/"> Kostas Papafitsoros</a>, School of Mathematical Sciences, Queen Mary University of London, UK, <a href="mailto:k.papafitsoros@qmul.ac.uk">k.papafitsoros@qmul.ac.uk</a></li>
+</ul>
+<h3 id="section-9">Credits</h3>
+<p></p><a href="https://www.fel.zcu.cz/en/index.html"> <img alt="University of West Bohemia" loading="lazy" src="../files/3c87401544-fel-en-logo.png"/></a>      <a href="https://www.fav.zcu.cz/en/index.html">ZCU-FAV</a>      <a href="https://www.fel.cvut.cz"> <img alt="CTU in Prague" loading="lazy" src="../files/82f91b1ac3-electrical_engeneering.png"/></a>      <a href="https://www.qmul.ac.uk/"> <img alt="Queen Mary University of London" loading="lazy" src="../files/efd777bba4-Queen_Mary_University_of_London_logo.png"/>     </a><a href="https://www.inria.fr/en/"> <img alt="Inria" loading="lazy" src="../files/b380563d44-INRIA_LOGO.jpg"/> </a></div>
+
+</article>
+</div>
+<div class="wrap adjacent" role="navigation" aria-label="Adjacent editions">
+<a href="../2024/index.html">← LifeCLEF 2024</a>
+<a href="../2026/index.html">LifeCLEF 2026 →</a>
+</div></main>
+<footer><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/mark.svg" width="38" height="38" alt="">LifeCLEF</a> <a href="../../publications.html">Publications</a> <a href="https://www.imageclef.org/LifeCLEF2027">Original LifeCLEF site <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="#main">Back to top ↑</a></div></footer>
+</body></html>

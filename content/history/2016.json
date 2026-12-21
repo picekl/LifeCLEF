@@ -1,0 +1,77 @@
+{
+  "year": 2016,
+  "source": "https://www.imageclef.org/LifeCLEF2016",
+  "summary": "PlantCLEF tested unfamiliar objects in mobile photographs, while BirdCLEF introduced recordings of entire soundscapes. SeaCLEF paired fish recognition with matching photographs of individual whales.",
+  "tasks": [
+    {
+      "name": "PlantCLEF",
+      "source": "https://www.imageclef.org/lifeclef/2016/plant",
+      "summary": "Detect known plants, including invasive species, in unfiltered Pl@ntNet queries. Systems had to cope with unfamiliar plants and photographs of unrelated objects.",
+      "dataset": "The test set contained 8,000 images. Of these, 4,633 belonged to the 1,000 known species and 3,367 came from unknown classes.",
+      "metric": "Mean average precision across species, ranking predictions for each species by confidence.",
+      "results": "Bluefield Run 4 scored 0.742 mAP overall and 0.717 on the potentially invasive species list. Eight groups submitted 29 runs.",
+      "resources": [
+        {
+          "label": "Task overview paper",
+          "url": "http://ceur-ws.org/Vol-1609/16090428.pdf"
+        },
+        {
+          "label": "Test data",
+          "url": "https://lab.plantnet.org/LifeCLEF/PlantCLEF2016/PlantCLEF2016Test.tar.gz"
+        },
+        {
+          "label": "Runs, evaluation tool and results",
+          "url": "https://lab.plantnet.org/LifeCLEF/PlantCLEF2016/RunFilesToolAndResults.zip"
+        },
+        {
+          "label": "Official scores",
+          "url": "https://www.imageclef.org/system/files/PlantCLEF2016TAB.png"
+        }
+      ]
+    },
+    {
+      "name": "BirdCLEF",
+      "source": "https://www.imageclef.org/lifeclef/2016/bird",
+      "summary": "Identify every audible bird in recordings focused on a single species and in soundscapes recorded without a target species.",
+      "dataset": "Xeno-canto supplied 24,607 training recordings of 999 species. New soundscapes supplemented 8,596 test recordings from 2015.",
+      "metric": "Mean average precision across recordings, including species in the background.",
+      "results": "Cube Run 4 led with 0.555 mAP overall. It scored 0.072 on the new soundscapes.",
+      "resources": [
+        {
+          "label": "Task overview paper",
+          "url": "http://ceur-ws.org/Vol-1609/16090440.pdf"
+        },
+        {
+          "label": "Best-performing system paper",
+          "url": "http://ceur-ws.org/Vol-1609/16090547.pdf"
+        },
+        {
+          "label": "Official scores",
+          "url": "http://www.imageclef.org/system/files/BirdCLEF2016ResultsTab.png"
+        }
+      ]
+    },
+    {
+      "name": "SeaCLEF",
+      "source": "https://www.imageclef.org/lifeclef/2016/sea",
+      "summary": "Count fish by species in coral reef videos and match photographs of the same whale using patterns on the tail flukes.",
+      "dataset": "The fish task used 20 training and 73 test videos for 15 target species. Cetamada supplied 2,005 tail photographs taken near Madagascar from 2009 to 2014.",
+      "metric": "Normalized counting score for fish and average precision for ranked whale image pairs.",
+      "results": "Two teams entered the fish task. ZenithINRIA_SiftGeo scored 0.49 average precision, the highest of six whale runs.",
+      "resources": [
+        {
+          "label": "Fish results spreadsheet",
+          "url": "http://www.imageclef.org/system/files/SeaCLEF2016-detailed_values.xls"
+        },
+        {
+          "label": "Fish scores",
+          "url": "http://www.imageclef.org/system/files/sea_clef_results_correct_2016.png"
+        },
+        {
+          "label": "Whale scores",
+          "url": "http://www.imageclef.org/system/files/results-2-june.png"
+        }
+      ]
+    }
+  ]
+}

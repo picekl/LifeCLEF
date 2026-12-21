@@ -1,0 +1,37 @@
+{
+  "source": "https://www.imageclef.org/node/316",
+  "name": "BirdCLEF",
+  "sections": [
+    [
+      "section-1",
+      "Tentative Timeline"
+    ],
+    [
+      "section-2",
+      "Motivation"
+    ],
+    [
+      "section-3",
+      "Task Description"
+    ],
+    [
+      "section-4",
+      "Kaggle competition"
+    ],
+    [
+      "section-5",
+      "Publication Track"
+    ],
+    [
+      "section-6",
+      "Acknowledgements"
+    ]
+  ],
+  "uploads": [
+    {
+      "label": "new-banner-bird-clef.png",
+      "href": "../files/0a40bfd71b-new-banner-bird-clef.png"
+    }
+  ],
+  "html": "<p></p><img alt=\"BirdCLEF\" loading=\"lazy\" src=\"../files/0a40bfd71b-new-banner-bird-clef.png\"/>\n<h3 id=\"section-1\">Tentative Timeline</h3>\n<ul>\n<li><strong>3 April 2024</strong>: Competition Start at <a href=\"https://www.kaggle.com/competitions/birdclef-2024\">Kaggle</a></li>\n<li><strong>10 June 2024</strong>: Competition Deadline</li>\n<li><strong>17 June 2024</strong>: Deadline for submission of working note papers by participants [CEUR-WS proceedings]</li>\n<li><strong>26 June 2024</strong>: Notification of acceptance of working note papers [CEUR-WS proceedings]</li>\n<li><strong>8 July 2024</strong>: Camera-ready deadline for working note papers.</li>\n<li><strong>9-12 Sept 2024</strong>: CLEF 2024 Grenoble - France</li>\n</ul>\n<h3 id=\"section-2\">Motivation</h3>\n<p>Birds are excellent indicators of biodiversity change since they are highly mobile and have diverse habitat requirements. Changes in species assemblage and the number of birds can thus indicate the success or failure of a restoration project. However, frequently conducting traditional observer-based bird biodiversity surveys over large areas is expensive and logistically challenging. In comparison, passive acoustic monitoring (PAM) combined with new analytical tools based on machine learning allows conservationists to sample much greater spatial scales with higher temporal resolution and explore the relationship between restoration interventions and biodiversity in depth.</p>\n<h3 id=\"section-3\">Task Description</h3>\n<p>For this competition, you'll use your machine-learning skills to identify under-studied Indian bird species by sound. Specifically, you'll develop computational solutions to process continuous audio data and recognize the species by their calls. The best entries will be able to train reliable classifiers with limited training data. If successful, you'll help advance ongoing efforts to protect avian biodiversity in the Western Ghats, India, including those led by V. V. Robin's Lab at IISER Tirupati.</p>\n<p>The broader goals for this Kaggle competition include:<br/>\n(1) Identify endemic bird species of the sky-islands of the Western Ghats in soundscape data.<br/>\n(2) Detect/classify endangered bird species (species of conservation concern) featuring limited training data.<br/>\n(3) Detect/classify nocturnal bird species which are poorly understood.</p>\n<p>Thanks to your innovations, it will be easier for researchers and conservation practitioners to survey avian population trends accurately. As a result, they'll be able to evaluate threats and adjust their conservation actions regularly and more effectively.</p>\n<h3 id=\"section-4\">Kaggle competition</h3>\n<p>As in previous years, BirdCLEF 2024 will be held at Kaggle as a so-called \"code competition\". <b>We will award $50,000 in prize money to the best scoring submissions</b>. More information on the competition and on how to participate can be found here: BirdCLEF competition website.</p>\n<h3 id=\"section-5\">Publication Track</h3>\n<p>All registered participants are encouraged to submit a working-note paper to peer-reviewed LifeCLEF proceedings (CEUR-WS) after the competition ends.<br/>\nThis paper must provide sufficient information to reproduce the final submitted runs.</p>\n<p><b>We will award the two best working notes with a prize of $2,500</b></p>\n<p>The results of the campaign appear in the working notes proceedings published by CEUR Workshop Proceedings (<a href=\"https://www.CEUR-WS.org\">CEUR-WS.org</a>).<br/>\nSelected contributions among the participants will be invited for publication in the Springer Lecture Notes in Computer Science (LNCS) the following year.</p>\n<p>For detailed instructions, please refer to <a href=\"https://drive.google.com/file/d/1EK4PHw3OpEPwRG488RQDrKqiONlUNhWH/view?usp=sharing\">SUBMISSION INSTRUCTIONS</a>. </p>\n<p>A summary of the most important points:</p>\n<ul>\n<li>All participating teams with at least one graded submission, regardless of the score, should submit a CEUR working notes paper. </li>\n<li>Submission of reports is done through <a href=\"https://easychair.org/conferences/?conf=clef2024\">EasyChair</a> – please <b>make absolutely sure</b> that the <b>author (names and order), title, and affiliation</b> information you provide in EasyChair match the submitted PDF exactly\n</li><li>Deadline for the submission of initial CEUR-WS Working Notes Papers (for the peer-review process): <b>31 May 2024</b></li>\n<li>Deadline for the submission of Camera Ready CEUR-WS Working Notes Papers:: <b>8 July 2024</b></li>\n<li>Templates are available <a href=\"https://drive.google.com/file/d/1KPW1f5DBqZ7kX3CnMXgEQ9gSSSAul1KG/view?usp=sharing\">here</a></li>\n<li>Working Notes Papers should cite both the LifeCLEF 2024 overview paper as well as the PlantCLEF task overview paper, citation information will be added in the <b>Citations</b> section below as soon as the titles have been finalized.</li>\n</ul>\n<h3 id=\"section-6\">Acknowledgements</h3>\n<p>Compiling these extensive datasets was a major undertaking, and we are very thankful to the many domain experts who helped to collect and manually annotate the data for this competition. Specifically, we would like to thank (institutions and individual contributors in alphabetic order):</p>\n<p><b>Chemnitz University of Technology</b><br/>\nMaximilian Eibl and Stefan Kahl</p>\n<p><b>Columbia University</b><br/>\nVijay Ramesh</p>\n<p><b>Google Research</b><br/>\nTom Denton</p>\n<p><b>Indian Institute of Science Education and Research (IISER), Tirupati</b><br/>\nChiti Arvind, Harikrishnan C.P., Viral Joshi, V.V. Robin, and Suyash Sawant</p>\n<p><b>K. Lisa Yang Center for Conservation Bioacoustics</b><br/>\nStefan Kahl, Holger Klinck, and Vijya Ramesh</p>\n<p><b>LifeCLEF</b><br/>\nAlexis Joly and Henning Müller</p>\n<p><b>Nature Conservation Foundation</b><br/>\nDivya Mudappa and T.R. Shankar Raman</p>\n<p><b>Parry Agro Industries Ltd.</b><br/>\nProject Dhvani<br/>\nMeghana Srivathsa</p>\n<p><b>Tamil Nadu Forest Department</b><br/>\n<b>Tata Coffee Ltd.</b><br/>\n<b>Tea Estates India Ltd.</b><br/>\n<b>The Rufford Foundation</b><br/>\n<b>The University of Florida<br/>\nAkshay V. Anand</b></p>\n<p><b>Xeno-canto</b><br/>\nWillem-Pier Vellinga</p>"
+}

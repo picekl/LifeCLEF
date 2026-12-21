@@ -1,0 +1,288 @@
+[
+  {
+    "year": 2026,
+    "url": "https://www.imageclef.org/LifeCLEF2026",
+    "tasks": [
+      {
+        "name": "AnimalCLEF",
+        "url": "https://www.imageclef.org/AnimalCLEF2026"
+      },
+      {
+        "name": "BirdCLEF+",
+        "url": "https://www.imageclef.org/BirdCLEF2026"
+      },
+      {
+        "name": "FathomNetCLEF",
+        "url": "https://www.imageclef.org/FathomNetCLEF2026"
+      },
+      {
+        "name": "PestCLEF",
+        "url": "https://www.imageclef.org/PestCLEF2026"
+      },
+      {
+        "name": "PlantCLEF",
+        "url": "https://www.imageclef.org/PlantCLEF2026"
+      }
+    ]
+  },
+  {
+    "year": 2025,
+    "url": "https://www.imageclef.org/LifeCLEF2025",
+    "tasks": [
+      {
+        "name": "AnimalCLEF",
+        "url": "https://www.imageclef.org/AnimalCLEF2025"
+      },
+      {
+        "name": "BirdCLEF+",
+        "url": "https://www.imageclef.org/BirdCLEF2025"
+      },
+      {
+        "name": "FungiCLEF",
+        "url": "https://www.imageclef.org/FungiCLEF2025"
+      },
+      {
+        "name": "GeoLifeCLEF",
+        "url": "https://www.imageclef.org/GeoLifeCLEF2025"
+      },
+      {
+        "name": "PlantCLEF",
+        "url": "https://www.imageclef.org/PlantCLEF2025"
+      }
+    ]
+  },
+  {
+    "year": 2024,
+    "url": "https://www.imageclef.org/LifeCLEF2024",
+    "tasks": [
+      {
+        "name": "BirdCLEF",
+        "url": "https://www.imageclef.org/node/316"
+      },
+      {
+        "name": "FungiCLEF",
+        "url": "https://www.imageclef.org/node/318"
+      },
+      {
+        "name": "GeoLifeCLEF",
+        "url": "https://www.imageclef.org/node/317"
+      },
+      {
+        "name": "PlantCLEF",
+        "url": "https://www.imageclef.org/PlantCLEF2024"
+      },
+      {
+        "name": "SnakeCLEF",
+        "url": "https://www.imageclef.org/node/319"
+      }
+    ]
+  },
+  {
+    "year": 2023,
+    "url": "https://www.imageclef.org/LifeCLEF2023",
+    "tasks": [
+      {
+        "name": "BirdCLEF",
+        "url": "https://www.imageclef.org/node/304"
+      },
+      {
+        "name": "FungiCLEF",
+        "url": "https://www.imageclef.org/FungiCLEF2023"
+      },
+      {
+        "name": "GeoLifeCLEF",
+        "url": "https://www.imageclef.org/GeoLifeCLEF2023"
+      },
+      {
+        "name": "PlantCLEF",
+        "url": "https://www.imageclef.org/PlantCLEF2023"
+      },
+      {
+        "name": "SnakeCLEF",
+        "url": "https://www.imageclef.org/SnakeCLEF2023"
+      }
+    ]
+  },
+  {
+    "year": 2022,
+    "url": "https://www.imageclef.org/LifeCLEF2022",
+    "tasks": [
+      {
+        "name": "BirdCLEF",
+        "url": "https://www.imageclef.org/BirdCLEF2022"
+      },
+      {
+        "name": "GeoLifeCLEF",
+        "url": "https://www.imageclef.org/GeoLifeCLEF2022"
+      },
+      {
+        "name": "FungiCLEF",
+        "url": "https://www.imageclef.org/FungiCLEF2022"
+      },
+      {
+        "name": "PlantCLEF",
+        "url": "https://www.imageclef.org/PlantCLEF2022"
+      },
+      {
+        "name": "SnakeCLEF",
+        "url": "https://www.imageclef.org/SnakeCLEF2022"
+      }
+    ]
+  },
+  {
+    "year": 2021,
+    "url": "https://www.imageclef.org/LifeCLEF2021",
+    "tasks": [
+      {
+        "name": "BirdCLEF",
+        "url": "https://www.imageclef.org/BirdCLEF2021"
+      },
+      {
+        "name": "GeoLifeCLEF",
+        "url": "https://www.imageclef.org/GeoLifeCLEF2021"
+      },
+      {
+        "name": "PlantCLEF",
+        "url": "https://www.imageclef.org/PlantCLEF2021"
+      },
+      {
+        "name": "SnakeCLEF",
+        "url": "https://www.imageclef.org/SnakeCLEF2021"
+      }
+    ]
+  },
+  {
+    "year": 2020,
+    "url": "https://www.imageclef.org/LifeCLEF2020",
+    "tasks": [
+      {
+        "name": "BirdCLEF",
+        "url": "https://www.imageclef.org/BirdCLEF2020"
+      },
+      {
+        "name": "GeoLifeCLEF",
+        "url": "https://www.imageclef.org/GeoLifeCLEF2020"
+      },
+      {
+        "name": "PlantCLEF",
+        "url": "https://www.imageclef.org/PlantCLEF2020"
+      },
+      {
+        "name": "SnakeCLEF",
+        "url": "https://www.imageclef.org/SnakeCLEF2020"
+      }
+    ]
+  },
+  {
+    "year": 2019,
+    "url": "https://www.imageclef.org/LifeCLEF2019",
+    "tasks": [
+      {
+        "name": "GeoLifeCLEF",
+        "url": "https://www.imageclef.org/GeoLifeCLEF2019"
+      },
+      {
+        "name": "PlantCLEF",
+        "url": "https://www.imageclef.org/PlantCLEF2019"
+      },
+      {
+        "name": "BirdCLEF",
+        "url": "https://www.imageclef.org/BirdCLEF2019"
+      }
+    ]
+  },
+  {
+    "year": 2018,
+    "url": "https://www.imageclef.org/LifeCLEF2018",
+    "tasks": [
+      {
+        "name": "GeoLifeCLEF",
+        "url": "https://www.imageclef.org/node/229"
+      },
+      {
+        "name": "BirdCLEF",
+        "url": "https://www.imageclef.org/node/230"
+      },
+      {
+        "name": "ExperLifeCLEF",
+        "url": "https://www.imageclef.org/node/231"
+      }
+    ]
+  },
+  {
+    "year": 2017,
+    "url": "https://www.imageclef.org/LifeCLEF2017",
+    "tasks": [
+      {
+        "name": "PlantCLEF",
+        "url": "https://www.imageclef.org/lifeclef/2017/plant"
+      },
+      {
+        "name": "BirdCLEF",
+        "url": "https://www.imageclef.org/lifeclef/2017/bird"
+      },
+      {
+        "name": "SeaCLEF",
+        "url": "https://www.imageclef.org/lifeclef/2017/sea"
+      },
+      {
+        "name": "GeoLifeCLEF (pilot)",
+        "url": "https://www.imageclef.org/lifeclef/2017/GeoLifeCLEF"
+      }
+    ]
+  },
+  {
+    "year": 2016,
+    "url": "https://www.imageclef.org/LifeCLEF2016",
+    "tasks": [
+      {
+        "name": "PlantCLEF",
+        "url": "https://www.imageclef.org/lifeclef/2016/plant"
+      },
+      {
+        "name": "BirdCLEF",
+        "url": "https://www.imageclef.org/lifeclef/2016/bird"
+      },
+      {
+        "name": "SeaCLEF",
+        "url": "https://www.imageclef.org/lifeclef/2016/sea"
+      }
+    ]
+  },
+  {
+    "year": 2015,
+    "url": "https://www.imageclef.org/LifeCLEF2015",
+    "tasks": [
+      {
+        "name": "PlantCLEF",
+        "url": "https://www.imageclef.org/lifeclef/2015/plant"
+      },
+      {
+        "name": "BirdCLEF",
+        "url": "https://www.imageclef.org/lifeclef/2015/bird"
+      },
+      {
+        "name": "FishCLEF",
+        "url": "https://www.imageclef.org/lifeclef/2015/fish"
+      }
+    ]
+  },
+  {
+    "year": 2014,
+    "url": "https://www.imageclef.org/LifeCLEF2014",
+    "tasks": [
+      {
+        "name": "PlantCLEF",
+        "url": "https://www.imageclef.org/2014/lifeclef/plant"
+      },
+      {
+        "name": "BirdCLEF",
+        "url": "https://www.imageclef.org/2014/lifeclef/bird"
+      },
+      {
+        "name": "FishCLEF",
+        "url": "https://www.imageclef.org/2014/lifeclef/fish"
+      }
+    ]
+  }
+]

@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!-- "run" tag: a submitted run.
+     Occurrences: 1
+     Attributes:
+     - id: run id; teams can submit up to 3 runs per task, each in a separate XML file
+     - team_name: must be consistent in all submitted run files
+-->
+<run id="1" team_name="TeamName">
+	<!-- "video" tag: results on a video
+	     Occurrences: as many as test videos
+	     Attributes:
+	     - id: video id, i.e. its filename without extension, as in the training XML files
+	-->
+	<video id="video_1_filename_without_extension">
+		<!-- "frame" tag: presence or absence of salmon in a frame.
+		     A missing frame tag for a given frame number implies absence.
+		     Occurrences: at most, as many as frames in a video
+		     Attributes:
+		     - id: frame number, starting from 0
+		     - hasSalmon: 1 if at least one salmon is present in a frame, 0 (default) otherwise
+		-->
+		<frame id='10' hasSalmon='1' />
+		<frame id='50' hasSalmon='1' />
+		<frame id='100' hasSalmon='1' />
+	</video>
+	<video id="video_2_filename_without_extension">
+		<frame id='30' hasSalmon='1' />
+		<frame id='80' hasSalmon='1' />
+		<frame id='200' hasSalmon='1' />
+	</video>
+</run>

@@ -1,0 +1,36 @@
+{
+  "source": "https://www.imageclef.org/BirdCLEF2019",
+  "name": "BirdCLEF",
+  "sections": [
+    [
+      "section-1",
+      "Registration and data access"
+    ],
+    [
+      "section-2",
+      "Overview"
+    ],
+    [
+      "section-3",
+      "Dataset"
+    ],
+    [
+      "section-4",
+      "Goal"
+    ],
+    [
+      "section-5",
+      "Metric"
+    ],
+    [
+      "section-6",
+      "Results"
+    ],
+    [
+      "section-7",
+      "Cancelled subtask 2: Bird Counting"
+    ]
+  ],
+  "uploads": [],
+  "html": "<p><img alt=\"banniere\" loading=\"lazy\" src=\"../files/571000db68-BirdBrazilMini.jpg\"/></p>\n<h3 id=\"section-1\">Registration and data access</h3>\n<ul><li>Each participant has to register on (<a href=\"https://www.crowdai.org\">https://www.crowdai.org</a>) with username, email and password. A representative team name should be used<br/>\nas username.\n</li><li>\nIn order to be compliant with the CLEF requirements, participants also have to fill in the following additional fields on their profile:\n<ul>\n<li>First name</li>\n<li>Last name</li>\n<li>Affiliation</li>\n<li>Address</li>\n<li>City</li>\n<li>Country</li>\n</ul>\n</li><li>Participants will then have access to the CrowdAI BirdCLEF challenge's page: <a href=\"https://www.crowdai.org/challenges/lifeclef-2019-bird-detection\"> Soundscape detection challenge </a> </li></ul>\n\n\n<p><br/></p>\n<h3 id=\"section-2\">Overview</h3>\n<p>The 2019 edition of the BirdCLEF challenge will mainly focus on the soundscape scenario that remains very challenging whereas the mono-directional identification task is now better solved. </p>\n<h3 id=\"section-3\">Dataset</h3>\n<p>About 350 hours of manually annotated soundscapes recorded using 30 field recorders between January and June of 2017 in Ithaca, NY, USA. This dataset will be split in a training/validation set and a test set. For training, we will also provide a very large dataset of <a href=\"http://www.xeno-canto.org/\"> Xeno-Canto</a> recordings containing thousands of species (including but not limited to the ones to be identified in the soundscapes). </p>\n<h3 id=\"section-4\">Goal</h3>\n<p>The goal of the task is to localize and identify all audible birds within the provided soundscape recordings. Each soundscape will have to be divided into segments of 5 seconds, and a list of species associated to probability scores will have to be returned for each segment. Each prediction item (i.e. each line of the file) has to respect the following format:<br/>\n&lt; MediaId;TC1-TC2;ClassId;Probability&gt;<br/>\nwhere probability is a real value in [0;1] decreasing with the confidence in the prediction, and where TC1-TC2 is a timecode interval with the format of hh:mm:ss with a length of 5 seconds (e.g.: 00:00:00-00:00:05, then 00:00:05-00:00:10).</p>\n<p>Each participating group is allowed to submit up to 4 runs built from different methods. Semi-supervised, interactive or crowdsourced approaches are allowed but will be compared independently from fully automatic methods. Any human assistance in the processing of the test queries has therefore to be signaled in the submitted runs.</p>\n<p>Participants are allowed to use any of the provided metadata complementary to the audio content (.wav 44.1, 48 kHz or 96 kHz sampling rate), and will also be allowed to use any external training data but at the condition that (i) the experiment is entirely re-producible, i.e. that the used external resource is clearly referenced and accessible to any other research group in the world, (ii) participants submit at least one run without external training data so that we can study the contribution of such resources, (iii) the additional resource does not contain any of the test observations. It is in particular strictly forbidden to crawl training data from: <a href=\"http://www.xeno-canto.org\">www.xeno-canto.org</a></p>\n<h3 id=\"section-5\">Metric</h3>\n<p>The used metric will be the classification mean Average Precision (c-mAP), considering each class c of the ground truth as a query. This means that for each class c, we will extract from the run file all predictions with ClassId=c, rank them by decreasing probability and compute the average precision for that class. We will then take the mean across all classes. More formally:<br/>\n<img alt=\"equation1\" loading=\"lazy\" src=\"../files/f6db893d69-cmap.gif\"/><br/>\nwhere C is the number of species in the ground truth and AveP(c) is the average precision for a given species c computed as:<br/>\n<img alt=\"equation1\" loading=\"lazy\" src=\"../files/aef1a43fca-aveP.gif\"/><br/>\nwhere k is the rank of an item in the list of the predicted segments containing c, n is the total number of predicted segments containing c, P(k) is the precision at cut-off k in the list, rel(k) is an indicator function equaling 1 if the segment at rank k is a relevant one (i.e. is labeled as containing c in the ground truth) and nrel is the total number of relevant segments for c. </p>\n<h3 id=\"section-6\">Results</h3>\n<p>Detailed results can be found in this <a href=\"http://ceur-ws.org/Vol-2380/paper_256.pdf\">technical report</a>.</p>\n<h3 id=\"section-7\">Cancelled subtask 2: Bird Counting</h3>\n<div class=\"scroll-table\" tabindex=\"0\"><table>\n<tr>\n<th><img alt=\"Location-Based Species Recommendation\" loading=\"lazy\" src=\"../files/13d9f11ebc-Panneau-attention.jpg\"/></th>\n<th>We apologize for having to cancel the counting subtask initially planned in addition to the detection task. Due to directivity effects in the collection of multi-microphone bird recordings we processed to assess the number of singing birds in various soundscapes, we are very sorry to conclude that we cannot at this stage provide a ground truth with enough quality for a challenge. We are recording with better device a new data set, that shall allow to run this challenge next year. We are the first sorry, but we hope you'll still be interested to join this task hopefully next year.</th>\n</tr>\n</table></div>"
+}

@@ -1,0 +1,106 @@
+{
+  "Overall coordination": [
+    {
+      "name": "Alexis Joly",
+      "affiliation": "Inria / University of Montpellier, France"
+    },
+    {
+      "name": "Lukáš Picek",
+      "affiliation": "Inria (France) & University of West Bohemia (Czechia)"
+    },
+    {
+      "name": "Stefan Kahl",
+      "affiliation": "Chemnitz University of Technology (Germany) & Cornell Lab of Ornithology (USA)"
+    },
+    {
+      "name": "Hervé Goëau",
+      "affiliation": "CIRAD, France"
+    }
+  ],
+  "AnimalCLEF": [
+    {
+      "name": "Lukáš Adam",
+      "affiliation": "University of West Bohemia, Czechia"
+    },
+    {
+      "name": "Lukáš Picek",
+      "affiliation": "Inria (France) & University of West Bohemia (Czechia)"
+    },
+    {
+      "name": "Kostas Papafitsoros",
+      "affiliation": "Queen Mary University of London, UK"
+    }
+  ],
+  "BirdCLEF+": [
+    {
+      "name": "Stefan Kahl",
+      "affiliation": "Chemnitz University of Technology (Germany) & Cornell Lab of Ornithology (USA)"
+    },
+    {
+      "name": "Holger Klinck",
+      "affiliation": "Cornell Lab of Ornithology, USA"
+    },
+    {
+      "name": "Willem-Pier Vellinga",
+      "affiliation": "Xeno-Canto Foundation, The Netherlands"
+    },
+    {
+      "name": "Robert Planqué",
+      "affiliation": "Xeno-Canto Foundation, The Netherlands"
+    },
+    {
+      "name": "Tom Denton",
+      "affiliation": "Google LLC, USA"
+    }
+  ],
+  "FathomNetCLEF (MarineCLEF)": [
+    {
+      "name": "Laura Chrobak",
+      "affiliation": "Monterey Bay Aquarium Research Institute (MBARI), USA"
+    },
+    {
+      "name": "Kevin Barnard",
+      "affiliation": "Monterey Bay Aquarium Research Institute (MBARI), USA"
+    }
+  ],
+  "PestCLEF": [
+    {
+      "name": "Robert Bossy",
+      "affiliation": "INRAE, France"
+    },
+    {
+      "name": "Claire Nédellec",
+      "affiliation": "INRAE / Paris-Saclay University, France"
+    },
+    {
+      "name": "Louise Deléger",
+      "affiliation": "INRAE / Paris-Saclay University, France"
+    },
+    {
+      "name": "Marine Courtin",
+      "affiliation": "INRAE / Paris-Saclay University, France"
+    }
+  ],
+  "PlantCLEF": [
+    {
+      "name": "Hervé Goëau",
+      "affiliation": "CIRAD, France"
+    },
+    {
+      "name": "Giulio Martellucci",
+      "affiliation": "INRAE, France"
+    },
+    {
+      "name": "llyass Moummad",
+      "affiliation": "Inria, France"
+    },
+    {
+      "name": "Pierre Bonnet",
+      "affiliation": "CIRAD, France"
+    },
+    {
+      "name": "Fabrice Vinatier",
+      "affiliation": "INRAE, France"
+    }
+  ]
+}

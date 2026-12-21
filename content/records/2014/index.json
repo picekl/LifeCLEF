@@ -1,0 +1,72 @@
+{
+  "source": "https://www.imageclef.org/LifeCLEF2014",
+  "name": "LifeCLEF",
+  "sections": [
+    [
+      "section-1",
+      "The New Lab of CLEF Dedicated To Life Media"
+    ],
+    [
+      "section-2",
+      "Results Publication"
+    ],
+    [
+      "section-3",
+      "LifeCLEF 2014 Workshop Agenda"
+    ],
+    [
+      "section-4",
+      "Monday 15/09/2014"
+    ],
+    [
+      "section-5",
+      "Wednesday 17/09/2014"
+    ],
+    [
+      "section-6",
+      "13:30 → 15:30 LifeCLEF session 1 (Chair: Alexis Joly)"
+    ],
+    [
+      "section-7",
+      "16:00 → 18:00 LifeCLEF participants session (Chair: Concetto Spampinatto)"
+    ],
+    [
+      "section-8",
+      "Thursday 18/09/2014"
+    ],
+    [
+      "section-9",
+      "10:30 → 12:00 - LifeCLEF session 2 (Chair: Hervé Glotin)"
+    ],
+    [
+      "section-10",
+      "Registration"
+    ],
+    [
+      "section-11",
+      "Motivation"
+    ],
+    [
+      "section-12",
+      "Overall coordination"
+    ],
+    [
+      "section-13",
+      "BirdCLEF"
+    ],
+    [
+      "section-14",
+      "PlantCLEF"
+    ],
+    [
+      "section-15",
+      "FishCLEF"
+    ],
+    [
+      "section-16",
+      "Technical support"
+    ]
+  ],
+  "uploads": [],
+  "html": "<a href=\"https://twitter.com/LifeCLEF\">Tweets by @LifeCLEF</a>\n\n<p><img alt=\"logolifeclef\" loading=\"lazy\" src=\"../files/4010503b52-LogoLifeCLEFdark.png\"/></p>\n<h3 id=\"section-1\">The New Lab of CLEF Dedicated To Life Media</h3>\n<br/>\n<br/>\n<h3 id=\"section-2\">Results Publication</h3>\n<p>The overview paper (Springer) summarizing the results of all LifeCLEF 2014 tasks is available here:<br/>\n<a href=\"http://link.springer.com/chapter/10.1007%2F978-3-319-11382-1_20\">LNCS</a><br/>\nor <a href=\"http://www-sop.inria.fr/members/Alexis.Joly/Lifeclef2014.pdf\">here (PDF)</a></p>\n<p>Individual working notes of tasks organizers and participants can be found within <a href=\"http://ceur-ws.org/Vol-1180/\">CLEF 2015 CEUR-WS</a> proceedings.  </p>\n<h3 id=\"section-3\">LifeCLEF 2014 Workshop Agenda</h3>\n<h3 id=\"section-4\">Monday 15/09/2014</h3>\n<p>15:30 - 18:00 CLEF labs overview session with one slot for LifeCLEF<br/>\n18:30 - 19:30 poster session for all CLEF labs and welcome reception</p>\n<h3 id=\"section-5\">Wednesday 17/09/2014</h3>\n<p>10:00 - 10:30 Posters session (main conference break)</p>\n<h4 id=\"section-6\">13:30 → 15:30 LifeCLEF session 1 (Chair: Alexis Joly)</h4>\n<p>13:30 - 14:00 Opening / Keynote - Interactive Plant identification and Collaborative Information System - Daniel Barthelemy<br/>\n14:00 - 14:30 Bird Task Overview - Hervé Glotin<br/>\n14:30 - 15:00 Plant Task Overview - Pierre Bonnet<br/>\n15:00 - 15:30 Fish Task Overview - Concetto Spampinatto</p>\n<p>15:30 - 16:00 Posters session (main conference break)</p>\n<h4 id=\"section-7\">16:00 → 18:00 LifeCLEF participants session (Chair: Concetto Spampinatto)</h4>\n<p>16:00 - 16:20 Bird Task Participant 1 - QMUL (Dan Stowell)<br/>\n16:20 - 16:40 Plant Task Participant 1 - IBM AU (Qiang Shen)<br/>\n17:00 - 17:20 Fish &amp; Plant participant - I3S (Katy Blanc)<br/>\n16:40 - 17:00 Bird Participant 2 - MNB TSA (Mario Lasseck, to be confirmed)<br/>\n17:20 - 17:40 Plant &amp; Bird participant - INRIA (Alexis Joly)</p>\n<h3 id=\"section-8\">Thursday 18/09/2014</h3>\n<h4 id=\"section-9\">10:30 → 12:00 - LifeCLEF session 2 (Chair: Hervé Glotin)</h4>\n<p>10:00 - 10:25 Xeno-canto presentation (Sander Pieterse)<br/>\n10:25 - 11:25 LifeCLEF 2014 participants feedbacks (animated by Alexis Joly)<br/>\n- problems / suggestions on the overall organisation<br/>\n- problems / suggestions task by task<br/>\n- suggestions for next years (new tasks, etc.)<br/>\n11:25 - 12:00 - Towards participatory sensing ecological surveillance (introduced and animated by Pierre Bonnet)</p>\n<h3 id=\"section-10\">Registration</h3>\n<p>Registration for LifeCLEF 2014 is open. To do so, please register to the following system that you will be used to access the evaluation data and to collect the runs:</p>\n<ul>\n<li>For people already registered to ImageCLEF (this year or in the past), you can transfer your registration details to CLEF 2014 <a href=\"http://medgift.hevs.ch:8080/ImageClefEvents/\">here</a>.</li>\n<li>If you have not registered in the past or you do not want to transfer your details, you can register for CLEF 2014 <a href=\"http://medgift.hevs.ch:8080/CLEF2014\">here</a>.</li>\n</ul>\n<div class=\"scroll-table\" tabindex=\"0\"><table>\n<tbody>\n<tr>\n<td> Overall tentative schedule </td>\n</tr>\n</tbody>\n</table></div>\n<p>01.12.2013: registration opens<br/>\n15.11.2013: data samples and task objectives available<br/>\n15.01.2014: training data and task details release (depends on the task)<br/>\n15.03.2014: test data release (depends on the task)<br/>\n01.05.2014: deadline for submission of runs (depends on the task)<br/>\n15.05.2014: release of results (depends on the task)<br/>\n07.06.2014: deadline for submission of working notes<br/>\n15-19.09.2014: CLEF 2014 Conference (UK, Sheffield)</p>\n<h3 id=\"section-11\">Motivation</h3>\n<p>Building accurate knowledge of the identity, the geographic distribution and the evolution of living species is essential for a sustainable development of humanity as well as for biodiversity conservation. Unfortunately, such basic information is often only partially available for professional stakeholders, teachers, scientists and citizens, and often incomplete for ecosystems that possess the highest diversity. A noticeable cause and consequence of this sparse knowledge is that identifying living plants or animals is usually impossible for the general public, and often a difficult task for professionals, such as farmers, fish farmer or foresters and even also for the naturalists and specialists themselves. This taxonomic gap was actually identified as one of the main ecological challenges to be solved during the Rio’s United Nations Conference in 1992. </p>\n<p>In this context, using multimedia identification tools is considered as one of the most promising solution to help bridging the taxonomic gap and also being language independent. With the recent advances in digital devices/equipment, network bandwidth and information storage capacities, the production of multimedia data has indeed become an easy task. In parallel, the emergence of citizen sciences and social networking tools has fostered the creation of large and structured communities of nature observers (e.g. e-bird, xeno-canto, Tela Botanica, etc.) who started to produce outstanding collections of multimedia records. Unfortunately, the performance of the state-of-the-art multimedia analysis techniques on such data is still not well understood and are is far from reaching the real world’s requirements in terms of identification tools. Most existing studies or available tools typically identify a few hundreds of species with moderate accuracy whereas they should be scaled-up to take one or two orders of magnitude more, in terms of number of species (the total number of living species on earth is estimated to be around 10K for birds, 32K for fishes, 300K for plants and more than 1.5M for insects). </p>\n<div class=\"scroll-table\" tabindex=\"0\"><table>\n<tbody>\n<tr>\n<td> Tasks </td>\n</tr>\n</tbody>\n</table></div>\n<p>The LifeCLEF lab proposes to evaluate these challenges in the continuity of the image-based plant identification task that was run within ImageCLEF lab during the last three years with an increasing number of participants. It will however radically enlarge the evaluated challenge towards multimodal data by (i) considering birds and fish in addition to plants (ii) considering audio and video contents in addition to images (iii) scaling-up the evaluation data to hundreds of thousands of life media records and thousands of living species. </p>\n<p>More concretely, the lab is organized around three tasks: </p>\n<ul>\n<li><a href=\"../2014/birdclef.html\"><img alt=\"logobird\" loading=\"lazy\" src=\"../files/cad8d1f9b4-LogoBirdCLEF.png\"/> BirdCLEF: an audio record-based bird identification task</a></li>\n<li><a href=\"../2014/plantclef.html\"><img alt=\"logoplant\" loading=\"lazy\" src=\"../files/1fec56ae17-LogoPlantCLEF.png\"/> PlantCLEF: an image-based plant identification task</a>\n</li><li><a href=\"../2014/fishclef.html\"><img alt=\"logofish\" loading=\"lazy\" src=\"../files/47161ab830-LogoFishCLEF.png\"/> FishCLEF: a video-based fish identification task</a></li>\n</ul>\n<p>As described in more details above, each task will be based on large and real-world data and the measured challenges will be defined in collaboration with biologists and environmental stakeholders so as to reflect realistic usage scenarios. </p>\n<p>Taxonomic names are the primary key to organize life species and to access all available information about them either on the web, or in herbariums, in scientific literature, books or magazines, etc. Identifying the taxon observed in a given multimedia record and aligning its name with a taxonomic reference is therefore a key step before any other indexing or information retrieval tasks. The year following the launch of the lab could involve more complex information search challenges in the data (for instance species duplicate discovery or ambiguous species detection).</p>\n<p>The content-based approach to life species identification is intrinsically language independent and might solve many of the multi-lingual issues related to the use of classical text-based morphological keys that are strongly language dependent and that are understandable only by few experts in the world.</p>\n<p>Each task of the the lab is inherently cross-modal through the presence of contextual and social data associated to the multimedia content, including geo-tags or location names, time information, author names, collaborative ratings or comments, vernacular names, organ or picture type tags, individual specimen identifier, etc.</p>\n<p>Thanks to the multimodality of the three tasks of the lab, we hope bridging the barriers between the different information retrieval communities (text, image, music, etc.) and foster the emergence of a new trans-disciplinary community focused on life media retrieval.</p>\n<div class=\"scroll-table\" tabindex=\"0\"><table>\n<tbody>\n<tr>\n<td> Contact </td>\n</tr>\n</tbody>\n</table></div>\n<p><a href=\"mailto:lifeclef@inria.fr\">lifeclef@inria.fr</a></p>\n<div class=\"scroll-table\" tabindex=\"0\"><table>\n<tbody>\n<tr>\n<td> Coordination </td>\n</tr>\n</tbody>\n</table></div>\n<h3 id=\"section-12\">Overall coordination </h3>\n<ul>\n<li> <a href=\"http://www-sop.inria.fr/members/Alexis.Joly/\">Alexis Joly</a>, INRIA Sophia-Antipolis - ZENITH team, Montpellier, France, alexis.joly(replace-by-an-arrobe)inria.fr</li>\n<li><a href=\"http://medgift.hevs.ch/silverstripe/index.php/team/henning-mueller/\">Henning Müller</a>, University of Applied Sciences Western Switzerland in Sierre, Switzerland, henning.mueller(replace-by-an-arrobe)hevs.ch</li>\n</ul>\n<h3 id=\"section-13\">BirdCLEF</h3>\n<ul>\n<li><a href=\"http://glotin.univ-tln.fr/\">Hervé Glotin</a>, University of Toulon, France, glotin(replace-by-an-arrobe)univ-tln.fr</li>\n<li><a href=\"http://herve.goeau.free.fr/publications.htm\">Hervé Goëau</a>, Inria, France, herve.goeau(replace-by-an-arrobe)inria.fr</li>\n<li><a href=\"http://www.ifs.tuwien.ac.at/~andi/\">Andreas Rauber</a>, TU Wien, Austria, rauber(replace-by-an-arrobe)ifs.tuwien.ac.at</li>\n<li>Willem-Pier Vellinga, Xeno-Canto foundation for nature sounds, The Netherlands, wp(replace-by-an-arrobe)xeno-canto.org</li>\n</ul>\n<h3 id=\"section-14\">PlantCLEF</h3>\n<ul>\n<li><a href=\"http://herve.goeau.free.fr/publications.htm\">Hervé Goëau</a>, Inria, France, herve.goeau(replace-by-an-arrobe)inria.fr</li>\n<li><a href=\"http://www-rocq.inria.fr/~ajoly/index.php\">Alexis Joly</a>, Inria ZENITH Team, Paris, France: alexis.joly(replace-by-an-arrobe)inria.fr</li>\n<li> Pierre Bonnet, Cirad – AMAP, Montpellier, France, pierre.bonnet(replace-by-an-arrobe)cirad.fr</li>\n</ul>\n<h3 id=\"section-15\">FishCLEF</h3>\n<ul>\n<li>Concetto Spampinato,  University of Catania, Italy, cspampin(replace-by-an-arrobe)dieei.unict.it</li>\n<li>Robert Fisher,  University of Edinburgh, UK, rbf(replace-by-an-arrobe)inf.ed.ac.uk</li>\n<li>Bastian Boom,  University of Edinburgh, UK, bboom(replace-by-an-arrobe)inf.ed.ac.uk</li>\n</ul>\n<h3 id=\"section-16\">Technical support </h3>\n<ul>\n<li><a href=\"http://medgift.hevs.ch/silverstripe/index.php/team/ivan-eggel/\">Ivan Eggel</a>, University of Applied Sciences Western Switzerland, Sierre, Switzerland, ivan.eggel(replace-by-an-arrobe)hevs.ch</li>\n</ul>\n<div class=\"scroll-table\" tabindex=\"0\"><table>\n<tbody>\n<tr>\n<td>  Acknowledgements  </td>\n</tr>\n</tbody>\n</table></div>\n<p><a href=\"http://www.plantnet-project.org/\"> <img alt=\"PlantNet\" loading=\"lazy\" src=\"../files/46a446184c-plantnet_logo.png\"/></a>       <a href=\"http://www.xeno-canto.org/\"><img alt=\"Xeno-Canto\" loading=\"lazy\" src=\"../files/863856d9a9-LogoXenoCanto.png\"/></a>      <a href=\"http://groups.inf.ed.ac.uk/f4k/\">Fish4Knowledge</a>      <a href=\"http://www.agropolis-fondation.fr/fr/accueil.html/\"> Agropolis      </a><a href=\"http://avmediasearch.eu/\"> <img alt=\"Chorus\" loading=\"lazy\" src=\"../files/099df70794-chorusplus.jpeg\"/> </a></p>"
+}

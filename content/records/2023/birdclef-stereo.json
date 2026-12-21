@@ -1,0 +1,40 @@
+{
+  "source": "https://www.imageclef.org/BirdCocktailParty2023",
+  "name": "BirdCLEF · Stereo task",
+  "sections": [
+    [
+      "section-1",
+      "Motivation"
+    ],
+    [
+      "section-2",
+      "Test set"
+    ],
+    [
+      "section-3",
+      "Training set"
+    ],
+    [
+      "section-4",
+      "Task description"
+    ],
+    [
+      "section-5",
+      "How to participate ?"
+    ],
+    [
+      "section-6",
+      "Schedule"
+    ],
+    [
+      "section-7",
+      "Credits"
+    ],
+    [
+      "section-8",
+      "Contact"
+    ]
+  ],
+  "uploads": [],
+  "html": "<p><img alt=\"banniere\" loading=\"lazy\" src=\"../files/5fd791a1ed-stereoBirdCLEF2021.png\"/></p>\n<h3 id=\"section-1\">Motivation</h3>\n<p>The goal of this innovative task is to evaluate to what extent the use of stereophony can improve the recognition performance of bird songs in soundscapes. </p>\n<h3 id=\"section-2\">Test set</h3>\n<p>The test set (<a href=\"http://sabiod.org/SBCP\">SBCP-TEST</a>) is composed of 527 * 20 sec chorus files (~ 30 min), in STEREO 192 kHz SR 16 bits. It has been recorded during the lockdown spring 2020 into Domaine du Rayol, Côte d'Azur, France, by H. Glotin using super canon microphones and the Scarlet sound card.  Microphone aperture is 17 cm, 120°.</p>\n<h3 id=\"section-3\">Training set</h3>\n<p>The training set is at your choice (except a hand labelled version of SBCP-TEST dataset). You can use the training set of <a href=\"../2021/birdclef.html\">BirdCLEF 2021 main task</a> as well as any other training set from previous LifeCLEF editions. You are also allowed to process self-supervised training, source separation or BSS on the SBCP-TEST dataset itself.</p>\n<p>We suggest the challengers to use the ICML2103 ML4B training data set (H. Glotin et J. Sueur 2013, available <a href=\"http://sabiod.org/SBCP\">here</a>): 30 sec of samples for each of these 35 species, total duration 18min, monophone 16bits, 44.1kHz SR, extracted from F. Deroussen naturophonia.fr (Deroussen, 2001. Oiseaux des jardins de France. Nashvert Prod. ; Deroussen et Jiguet, 2006. La sonotheque du Museum: Oiseaux de France, les passereaux. Nashvert prod.). This training data includes the phylogenetic tree (Thuillier et al., Nature, 2011) of these 35 species to maybe regulate the Chorus analysis. </p>\n<p>Another interesting training set could be the NIPS4Bplus training data set (Morfi, V., Bas, Y., Pamuła, H., Glotin, H., &amp; Stowell, D. (2019). NIPS4Bplus: a richly annotated birdsong audio dataset. PeerJ Computer Science, 5, e223). NIPS4Bplus is the richly annotated birdsong audio dataset, that is comprised of recordings containing bird vocalisations along with their active species tags plus the temporal annotations acquired for them. This training set (687 + 1000 files, nearly 3 hours) has been designed for task such as training models for bird population monitoring, species classification, birdsong vocalisation detection and classification. It was collected in seven regions in France and Spain.</p>\n<h3 id=\"section-4\">Task description</h3>\n<p>You have to predict in each 5 second chunk of each test file, the presence or absence of each of the 35 species listed below. All the run must have been fully automatic, and submitted with depicted script to be rerun for validation of the best run.</p>\n<p>List of the 35 species to predict (in alphabetic order) for each chunck of 5 sec. is :<br/>\n1 aegithalos_caudatus<br/>\n2 alauda_arvensis<br/>\n3 anthus_trivialis<br/>\n4 branta_canadensis<br/>\n5 carduelis_chloris<br/>\n6 certhia_brachydactyla<br/>\n7 columba_palumbus<br/>\n8 corvus_corone<br/>\n9 cuculus_canorus<br/>\n10 dendrocopos_major<br/>\n11 emberiza_citrinella<br/>\n12 erithacus_rubecula<br/>\n13 fringilla_coelebs<br/>\n14 garrulus_glandarius<br/>\n15 luscinia_megarhynchos<br/>\n16 motacilla_alba<br/>\n17 oriolus_oriolus<br/>\n18 parus_caeruleus<br/>\n19 parus_major<br/>\n20 parus_palustris<br/>\n21 pavo_cristatus<br/>\n22 phasianus_colchicus<br/>\n23 phoenicurus_phoenicurus<br/>\n24 phylloscopus_collybita<br/>\n25 picus_viridis<br/>\n26 prunella_modularis<br/>\n27 sitta_europaea<br/>\n28 streptopelia_decaocto<br/>\n29 strix_aluco<br/>\n30 sturnus_vulgaris<br/>\n31 sylvia_atricapilla<br/>\n32 troglodytes_troglodytes<br/>\n33 turdus_merula<br/>\n34 turdus_philomelos<br/>\n35 turdus_viscivorus</p>\n<h3 id=\"section-5\">How to participate ?</h3>\n<p>1. Subscribe to LifeClef, Task 2 - BirdCLEF, by filling this <a href=\"http://clef2023-labs-registration.dei.unipd.it/registrationForm.php\"> form</a><br/>\n2. Download <a href=\"http://sabiod.org/SBCP\">SBCP-TEST</a> dataset<br/>\n3. Email your runs to <a href=\"mailto:glotin@univ-tln.fr\">glotin@univ-tln.fr</a> in .csv format.<br/>\nEach raw per file. One species per column x per chunck 0-5, 5-10, 10-15, 15-20<br/>\nEach cell = probability that the species is present into the chunk.<br/>\nYou will also submit a decision file with the thresholded probability, same format, but 0 for absence, 1 for presence.</p>\n<p>Exampe of a probability run :<br/>\nHDBirdCocktailParty-001.wav, p(S1|C1),p(S1|C2),..., p(S1|C4), p(S2|C1),..., p(S35|C4)<br/>\n...<br/>\nHDBirdCocktailParty-527.wav, p(S1|C1),p(S1|C2),..., p(S1|C4), p(S2|C1),..., p(S35|C4)</p>\n<h3 id=\"section-6\">Schedule</h3>\n<p>You can submit up to 5 runs by the 24th of may 2023 to <a href=\"mailto:glotin@univ-tln.fr\">glotin@univ-tln.fr</a></p>\n<h3 id=\"section-7\">Credits</h3>\n<p>Challenge created by H. Glotin with Coraline Mounier &amp; Noreen Blaukat, CNRS LIS DYNI Toulon.</p>\n<h3 id=\"section-8\">Contact</h3>\n<p><a href=\"mailto:glotin@univ-tln.fr\">glotin@univ-tln.fr</a></p>"
+}

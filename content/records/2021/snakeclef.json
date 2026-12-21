@@ -1,0 +1,61 @@
+{
+  "source": "https://www.imageclef.org/SnakeCLEF2021",
+  "name": "SnakeCLEF",
+  "sections": [
+    [
+      "section-1",
+      "Motivation"
+    ],
+    [
+      "section-2",
+      "Data collection"
+    ],
+    [
+      "section-3",
+      "Task description"
+    ],
+    [
+      "section-4",
+      "How to participate ?"
+    ],
+    [
+      "section-5",
+      "Testing"
+    ],
+    [
+      "section-6",
+      "Reward"
+    ],
+    [
+      "section-7",
+      "Leaderboard"
+    ],
+    [
+      "section-8",
+      "Organizers"
+    ]
+  ],
+  "uploads": [
+    {
+      "label": "TestMetadata+SampleSubmissionFile.zip",
+      "href": "../files/289a661ebc-TestMetadata-SampleSubmissionFile_1.zip"
+    },
+    {
+      "label": "SnakeCLEF2021-Scores-F1-Country.pdf",
+      "href": "../files/c19dca0298-SnakeCLEF2021-Scores-F1-Country.pdf"
+    },
+    {
+      "label": "SnakeCLEF2021-Scores-Top1ACC.pdf",
+      "href": "../files/1a4c3c3071-SnakeCLEF2021-Scores-Top1ACC_0.pdf"
+    },
+    {
+      "label": "SnakeCLEF2021-Scores-F1M.pdf",
+      "href": "../files/e80523738e-SnakeCLEF2021-Scores-F1M_0.pdf"
+    },
+    {
+      "label": "results.xls",
+      "href": "../files/53a5096cb4-results_1.xls"
+    }
+  ],
+  "html": "<p><img alt=\"SnakeCLEF\" loading=\"lazy\" src=\"../files/1d08eacdba-w2LzVat.jpg\"/></p>\n<h3 id=\"section-1\">Motivation</h3>\n<p>Developing a robust system for identifying species of snakes from photographs is an important goal in biodiversity and global health. With over half a million victims of death and disability from venomous snakebite annually, understanding the global distribution of the &gt;3700 species of snakes and differentiating species from images (particularly images of low quality) will significantly improve epidemiology data and treatment outcomes. The goals and usage of image-based snake identification are complementary with those of other challenges: classifying snake species in images, predicting the list of species that are the most likely to be observed at a given location, and eventually developing automated tools that can facilitate the integration of changing taxonomies and new discoveries.</p>\n<h3 id=\"section-2\">Data collection</h3>\n<p>We prepared a large dataset with 414,424 photographs belonging to 772 snake species and taken in 188 countries. The majority of the data were gathered from online biodiversity platforms (i.e.,iNaturalist, HerpMapper) and were further extended by data scraped from Flickr. Furthermore, we have assembled a total of 28,418 images from private collections and museums. The final dataset has a heavy long-tailed class distribution, where the most frequent species (Thamnophis sirtalis) is represented by 22,163 images and the least frequent by just 10 (Achalinus formosanus). Such a distribution with small inter-class variance, high intra-class variance, and a high number of species (classes) creates a challenging task even for current state-of-the-art classification approaches.</p>\n<h3 id=\"section-3\">Task description</h3>\n<p>Given the set of images and corresponding geographic locality information, the goal of the task will be to return for each image a ranked list of species sorted according to the likelihood that they are in the image and might have been observed at that location.</p>\n<h3 id=\"section-4\">How to participate ?</h3>\n<p>A direct link to the related challenge on AIcrowd platform will be provided soon. In the meantime:</p>\n<ol>\n<li>Each participant has to register on AICrowd (<a href=\"https://www.aicrowd.com/\">https://www.aicrowd.com/</a>) with username, email and password. A representative team name should be used<br/>\nas a username.\n</li>\n<li>\nIn order to be compliant with the CLEF requirements, participants also have to fill in the following additional fields on their profile:\n<ul>\n<li>First name</li>\n<li>Last name</li>\n<li>Affiliation</li>\n<li>Address</li>\n<li>City</li>\n<li>Country</li>\n</ul>\n</li>\n<li>\nThis information will not be publicly visible and will be exclusively used to contact you and to send the registration data to CLEF, which is the main organizer of all CLEF labs. Once set up, participants will have access to the dataset tab on the challenge's page. A LifeCLEF participant will be considered as registered for a task as soon as he/she has downloaded a file of the task's dataset via the dataset tab of the challenge.\n</li>\n</ol>\n<h3 id=\"section-5\">Testing</h3>\n<p>Participants are allowed to submit up to 10 submissions. Please send up to 10 CSV files to the organizer's emails.<br/>\nTesting will be done via CSV file evaluation. The simple format is expected 1. column with image UUID and 2. column with a prediction as class_id (provided in the training metadata).<br/>\nTest data are available at <a href=\"http://ptak.felk.cvut.cz/personal/picekluk/SnakeCLEF2021/SnakeCLEF2021-testset.tar.gz\">TEST IMAGES</a> program.<br/>\nTest metadata are available below.</p>\n<h3 id=\"section-6\">Reward</h3>\n<p>The winner of each of the four LifeCLEF 2021 challenges will be offered a cloud credit grant of 5k USD as part of Microsoft's <a href=\"https://www.microsoft.com/en-us/ai/ai-for-earth\">AI for earth</a> program.<br/>\n<a href=\"https://www.microsoft.com/en-us/ai/ai-for-earth\"> <img alt=\"Pl@ntNet\" loading=\"lazy\" src=\"../files/09556e4d36-microsoft.png\"/> </a></p>\n<h3 id=\"section-7\">Leaderboard</h3>\n<p>1. BME-TMIT\t\t0.903<br/>\n2. Gokul\t\t\t0.877<br/>\n3. CMP\t\t\t0.860<br/>\n4. FHDO-VCSG\t        0.829<br/>\n5. UAIC AI\t\t        0.785<br/>\n6. SSN\t\t\t0.724<br/>\n7. SSN-MLRG\t\t0.269</p>\n<h3 id=\"section-8\">Organizers</h3>\n<ul>\n<li><a href=\"https://www.sites.google.com/view/picekl\">Lukas Picek</a>, Dept. of Cybernetics, FAV, University of West Bohemia, Czechia, lukaspicek(replace-by-an-arrobe)gmail.com</li>\n<li><a href=\"https://www.unige.ch/medecine/isg/en/staff/andrew-durso/\">Andrew Durso</a>, Department of Biological Sciences, Florida Gulf Coast University, Fort Myers, USA</li>\n<li><a href=\"https://www.unige.ch/medecine/isg/en/staff/rafael-ruiz-de-castaneda/\">Rafael Ruiz De Castaneda</a>, University of Geneva, Switzerland, Rafael.RuizDeCastaneda(replace-by-an-arrobe)unige.ch</li>\n</ul>"
+}

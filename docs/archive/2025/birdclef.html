@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BirdCLEF+ 2025 · LifeCLEF</title>
+<meta name="description" content="Detect species from several taxonomic groups in Colombian soundscapes. The challenge explored whether unlabeled audio could help models recognize rare species with few labeled examples.">
+<link rel="icon" href="../../assets/mark.svg"><link rel="stylesheet" href="../../style.css">
+<script defer src="../../site.js"></script></head>
+<body class="inner">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/mark.svg" width="38" height="38" alt="">LifeCLEF</a>
+<nav id="nav" aria-label="Main"><a href="../../index.html#challenges">Challenges</a><a href="../../index.html#schedule">Schedule</a><a href="../../index.html#archive">Archive</a><a href="../../index.html#about">About</a></nav>
+<a class="conference" href="https://clef2027.clef-initiative.eu/">CLEF 2027 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<button id="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 7h20M2 17h20"/></svg></button>
+</div></header>
+<main id="main" tabindex="-1">
+<div class="past-head">
+<div class="wrap">
+<div class="trail" role="navigation" aria-label="Breadcrumb"><a href="../../index.html#archive">← Past editions</a>
+<span aria-hidden="true">/</span><a href="index.html">LifeCLEF 2025</a>
+</div>
+<h1>BirdCLEF+ <span>2025</span></h1>
+<p>Detect species from several taxonomic groups in Colombian soundscapes. The challenge explored whether unlabeled audio could help models recognize rare species with few labeled examples.</p>
+<div class="siblings" role="navigation" aria-label="LifeCLEF 2025 challenges"><a href="index.html"  >Overview</a><a href="animalclef.html"  >AnimalCLEF</a><a href="birdclef.html" class="selected" aria-current="page">BirdCLEF+</a><a href="fungiclef.html"  >FungiCLEF</a><a href="geolifeclef.html"  >GeoLifeCLEF</a><a href="plantclef.html"  >PlantCLEF</a></div>
+</div></div>
+<div class="wrap reading">
+<div class="index-box" role="navigation" aria-labelledby="contents">
+<h2 id="contents">On this page</h2>
+<a href="#facts">Challenge summary</a>
+<a href="#resources">Key resources</a>
+<a href="#papers-section">Publications</a>
+<a href="#record">Original description</a>
+<a href="#section-1">Tentative Timeline</a><a href="#section-2">Motivation</a><a href="#section-3">Task Description</a><a href="#section-4">Kaggle competition</a><a href="#section-5">Publication Track</a><a href="#section-6">Acknowledgements</a>
+
+<a class="origin" href="https://www.imageclef.org/BirdCLEF2025">View on ImageCLEF <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+</div>
+<article aria-label="BirdCLEF+ 2025">
+
+<dl id="facts" aria-label="Challenge summary"><div><dt>Dataset</dt><dd>Continuous audio from the Middle Magdalena Valley in Colombia, including El Silencio Natural Reserve.</dd></div><div><dt>Evaluation</dt><dd>A variant of macro-averaged ROC-AUC.</dd></div><div><dt>Results</dt><dd>The winning submission reached 0.930 ROC-AUC on the private leaderboard. All 25 leading teams scored above 0.905.</dd></div></dl>
+<h2 id="resources">Key resources</h2><div class="resource-links"><a href="https://ceur-ws.org/Vol-4038/paper_232.pdf">Results and task overview (PDF) <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://www.kaggle.com/competitions/birdclef-2025">Kaggle competition <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+<h2 id="papers-section">Publications</h2>
+  <ul class="related" role="list"><li class="paper"><small>2025 · BirdCLEF+</small>
+  <a href="https://ceur-ws.org/Vol-4038/paper_232.pdf">Overview of BirdCLEF+ 2025: Multi-Taxonomic Sound Identification in the Middle Magdalena, Colombia <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Juan Sebastián Cañas, Stefan Kahl, Tom Denton, Maria Paula Toro-Gómez, Susana Rodriguez-Buritica, Jose Luis Benavides-Lopez, Juan Sebastián Ulloa, Paula Caycedo-Rosales, Holger Klinck, Hervé Goëau, Willem-Pier Vellinga, Robert Planqué, Alexis Joly</p></li><li class="paper"><small>2025 · BirdCLEF+</small>
+  <a href="https://ceur-ws.org/Vol-4038/paper_249.pdf">Distilling Spectrograms into Tokens: Fast and Lightweight Bioacoustic Classification for BirdCLEF+ 2025 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Anthony Miyaguchi, Murilo Gustineli, Adrian Cheung</p></li><li class="paper"><small>2025 · BirdCLEF+</small>
+  <a href="https://ceur-ws.org/Vol-4038/paper_254.pdf">One Detector per Bird: A Scalable Binary Classification Approach for BirdCLEF 2025 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Shreejith Suthraye Gokulnath, Chandrima Das, Arya Gaikwad, Keerthana Senthilnathan, Shruti Sawant</p></li><li class="paper"><small>2025 · BirdCLEF+</small>
+  <a href="https://ceur-ws.org/Vol-4038/paper_256.pdf">Tackling Domain Shift in Bird Audio Classification via Transfer Learning and Semi-Supervised Distillation: A Case Study on BirdCLEF+ 2025 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Volodymyr Sydorskyi, Fernando Gonçalves</p></li><li class="paper"><small>2025 · BirdCLEF+</small>
+  <a href="https://ceur-ws.org/Vol-4038/paper_259.pdf">Dual-branch Network for Species Identification via Passive Acoustic Monitoring <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Jingyin Tan, Aiguo Wang</p></li></ul>
+  <a class="all-papers" href="../../publications.html#year-2025">All 2025 papers <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
+<h2 id="record">Original description</h2>
+<p class="notice">Archived from 2025. Dates, registration instructions and external links reflect that edition.</p>
+<div class="legacy"><p></p><img alt="BirdCLEF" loading="lazy" src="../files/0a40bfd71b-new-banner-bird-clef.png"/>
+<h3 id="section-1">Tentative Timeline</h3>
+<ul>
+<li><strong>10 March 2025</strong>: Competition Start at <a href="https://www.kaggle.com/competitions/birdclef-2025">Kaggle</a></li>
+<li><strong>5 June 2025</strong>: Competition Deadline</li>
+<li><strong>18 June 2025</strong>: Deadline for submission of working note papers by participants [CEUR-WS proceedings]</li>
+<li><strong>27 June 2025</strong>: Notification of acceptance of working note papers [CEUR-WS proceedings]</li>
+<li><strong>7 July 2025</strong>: Camera-ready deadline for working note papers.</li>
+<li><strong>9-12 Sept 2025</strong>: CLEF 2025 Madrid - Spain</li>
+</ul>
+<h3 id="section-2">Motivation</h3>
+<p>Mobile and habitat-diverse species serve as valuable indicators of biodiversity change, as shifts in their assemblages and population dynamics can signal the success or failure of ecological restoration efforts. However, conducting traditional observer-based biodiversity surveys across large areas is both costly and logistically demanding. In contrast, passive acoustic monitoring (PAM), combined with modern machine learning techniques, enables conservationists to sample across broader spatial scales with greater temporal resolution, providing deeper insights into the relationship between restoration interventions and biodiversity.</p>
+<h3 id="section-3">Task Description</h3>
+<p>For this competition, you'll apply your machine-learning expertise to identify under-studied species based on their acoustic signatures. Specifically, you'll develop computational methods to process continuous audio data and recognize species from different taxonomic groups by their sounds. The most effective solutions will demonstrate the ability to train reliable classifiers with limited labeled data. If successful, your work will contribute to ongoing efforts to enhance biodiversity monitoring, including research initiatives in the lowlands of the Magdalena Valley of Colombia.</p>
+<p>The broader goals for this Kaggle competition include:<br/>
+(1) Identify species of different taxonomic groups in the Middle Magdalena Valley of Colombia/El Silencio Natural Reserve in soundscape data.<br/>
+(2) Train machine learning models with very limited amounts of training samples for rare and endangered species.<br/>
+(3) Enhance machine learning models with unlabeled data for improving detection/classification.</p>
+<p>Thanks to your innovations, it will be easier for researchers and conservation practitioners to understand restoration activities' effect trends accurately. As a result, they'll be able to evaluate threats and adjust their conservation actions regularly and more effectively.</p>
+<h3 id="section-4">Kaggle competition</h3>
+<p>As in previous years, BirdCLEF+ 2025 will be held at Kaggle as a so-called "code competition". <b>We will award $50,000 in prize money to the best scoring submissions</b>. More information on the competition and on how to participate can be found here: BirdCLEF competition website.</p>
+<h3 id="section-5">Publication Track</h3>
+<p>All registered participants are encouraged to submit a working-note paper to peer-reviewed LifeCLEF proceedings (CEUR-WS) after the competition ends.<br/>
+This paper must provide sufficient information to reproduce the final submitted runs.</p>
+<p><b>We will award the two best working notes with a prize of $2,500</b></p>
+<p>The results of the campaign appear in the working notes proceedings published by CEUR Workshop Proceedings (<a href="https://www.CEUR-WS.org">CEUR-WS.org</a>).<br/>
+Selected contributions among the participants will be invited for publication in the Springer Lecture Notes in Computer Science (LNCS) the following year.</p>
+<p>For detailed instructions, please refer to <a href="https://drive.google.com/file/d/1EK4PHw3OpEPwRG488RQDrKqiONlUNhWH/view?usp=sharing">SUBMISSION INSTRUCTIONS</a>. </p>
+<p>A summary of the most important points:</p>
+<ul>
+<li>All participating teams with at least one graded submission, regardless of the score, should submit a CEUR working notes paper. </li>
+<li>Submission of reports is done through <a href="https://easychair.org/conferences/?conf=clef2025">EasyChair</a> – please <b>make absolutely sure</b> that the <b>author (names and order), title, and affiliation</b> information you provide in EasyChair match the submitted PDF exactly
+</li><li>Deadline for the submission of initial CEUR-WS Working Notes Papers (for the peer-review process): <b>18 June 2025</b></li>
+<li>Deadline for the submission of Camera Ready CEUR-WS Working Notes Papers:: <b>7 July 2025</b></li>
+<li>Templates are available <a href="https://drive.google.com/file/d/1KPW1f5DBqZ7kX3CnMXgEQ9gSSSAul1KG/view?usp=sharing">here</a></li>
+<li>Working Notes Papers should cite both the LifeCLEF 2025 overview paper as well as the PlantCLEF task overview paper, citation information will be added in the <b>Citations</b> section below as soon as the titles have been finalized.</li>
+</ul>
+<h3 id="section-6">Acknowledgements</h3>
+<p>The building of the El Silencio Dataset was supported by Earth Species Project, Experiment.com and Footprint Coalition under a Science Engine grant “AI for Interspecies Communication". Compiling these extensive datasets was a major undertaking, and we are very thankful to the many domain experts who helped to collect and manually annotate the data for this competition. Specifically, we would like to thank (institutions and individual contributors in alphabetic order):</p>
+<p><b>Chemnitz University of Technology</b><br/>
+Stefan Kahl, Mario Lasseck, and Maximilian Eibl</p>
+<p><b>Colección de Sonidos Ambientales Mauricio Álvarez Rebolledo (IAvH-CSA)</b><br/>
+Maria Paula Toro-Gómez</p>
+<p><b>Fundación Biodiversa Colombia</b><br/>
+Paula Caycedo, Pedro Jose Cardona, Noel Torres, Hugo Torres, Ramiro Torres, Felipe Aragón, Luis Osorio, and Santiago Rosado</p>
+<p><b>Google Research</b><br/>
+Tom Denton</p>
+<p><b>iNaturalist</b><br/>
+Grant van Horn</p>
+<p><b>Instituto Humboldt</b><br/>
+Juan Sebastián Ulloa and Susana Rodríguez Buriticá</p>
+<p><b>K. Lisa Yang Center for Conservation Bioacoustics</b><br/>
+Stefan Kahl and Holger Klinck</p>
+<p><b>LifeCLEF</b><br/>
+Alexis Joly and Henning Müller</p>
+<p><b>Universidad de los Andes</b><br/>
+Jose Luis Benavides-Lopez</p>
+<p><b>University College London</b><br/>
+Juan Sebastián Cañas and Kate Jones</p>
+<p><b>University of Edinburgh</b><br/>
+Oisin Mac Aodha</p>
+<p><b>Xeno-canto</b><br/>
+Willem-Pier Vellinga, Bob Planqué</p></div>
+
+</article>
+</div>
+<div class="wrap adjacent" role="navigation" aria-label="Adjacent editions">
+<a href="../2024/index.html">← LifeCLEF 2024</a>
+<a href="../2026/index.html">LifeCLEF 2026 →</a>
+</div></main>
+<footer><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/mark.svg" width="38" height="38" alt="">LifeCLEF</a> <a href="../../publications.html">Publications</a> <a href="https://www.imageclef.org/LifeCLEF2027">Original LifeCLEF site <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="#main">Back to top ↑</a></div></footer>
+</body></html>

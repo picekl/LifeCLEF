@@ -1,0 +1,111 @@
+{
+  "year": 2021,
+  "source": "https://www.imageclef.org/LifeCLEF2021",
+  "summary": "Four challenges explored how much context helps species identification. Teams combined plant traits with herbarium images, used location to identify snakes, predicted species from landscape imagery and detected birds in continuous audio.",
+  "tasks": [
+    {
+      "name": "BirdCLEF",
+      "source": "https://www.imageclef.org/BirdCLEF2021",
+      "summary": "The main task asked teams to identify audible birds in each five-second segment of a soundscape. A separate exploratory task tested whether stereo recordings could improve recognition of overlapping songs.",
+      "dataset": "Over 60,000 training recordings of 397 species and 80 ten-minute test soundscapes from the United States, Colombia and Costa Rica. The stereo task targeted 35 species in southern France.",
+      "metric": "Main task scores averaged micro F1 across five-second segments.",
+      "results": "The highest main-task F1 was 0.6932 on the hidden test set.",
+      "resources": [
+        {
+          "label": "Large-scale soundscape task",
+          "url": "https://www.imageclef.org/BirdCLEF2021MainTask"
+        },
+        {
+          "label": "Exploratory stereo task",
+          "url": "https://www.imageclef.org/BirdCocktailParty2021"
+        },
+        {
+          "label": "Kaggle competition",
+          "url": "https://www.kaggle.com/c/birdclef-2021/overview"
+        },
+        {
+          "label": "LifeCLEF overview and results",
+          "url": "https://hal.inria.fr/hal-03415990/document"
+        }
+      ]
+    },
+    {
+      "name": "GeoLifeCLEF",
+      "source": "https://www.imageclef.org/GeoLifeCLEF2021",
+      "summary": "Teams predicted a set of 30 species for each observation site from aerial images, topography, climate and land cover.",
+      "dataset": "Over 1.9 million observations of 31,435 plant and animal species in the United States and France. Each observation included high-resolution maps of a 256-metre square.",
+      "metric": "Top-30 error rate, the fraction of occurrences for which the observed species was missing from the predictions.",
+      "results": "Seven teams submitted 26 runs. The University of Melbourne improved its RGB image model by adding elevation data.",
+      "resources": [
+        {
+          "label": "Kaggle competition",
+          "url": "https://www.kaggle.com/c/geolifeclef-2021/"
+        },
+        {
+          "label": "LifeCLEF overview and results",
+          "url": "https://hal.inria.fr/hal-03415990/document"
+        }
+      ]
+    },
+    {
+      "name": "PlantCLEF",
+      "source": "https://www.imageclef.org/PlantCLEF2021",
+      "summary": "Teams used herbarium sheets to identify plants in field photographs. The 2021 challenge added five expert-verified traits, including habitat and growth form, to help connect the two image types.",
+      "dataset": "The 2020 visual dataset included more than 60,000 herbarium sheets from French Guiana. New trait data covered all 1,000 species.",
+      "metric": "Classification accuracy and mean reciprocal rank (MRR).",
+      "results": "Neuon AI Run 7 reached 0.181 MRR overall and 0.158 for species with few field photographs. Four groups submitted 29 runs.",
+      "resources": [
+        {
+          "label": "PlantCLEF overview",
+          "url": "https://ceur-ws.org/Vol-2936/paper-122.pdf"
+        },
+        {
+          "label": "Five plant traits",
+          "url": "https://www.imageclef.org/system/files/PlantCLEF2021_all_ClassId_Species_to_five_traits.txt"
+        },
+        {
+          "label": "Training data description",
+          "url": "https://www.imageclef.org/system/files/PlantCLEF2021%20training%20dataset.pdf"
+        },
+        {
+          "label": "Training data on Zenodo",
+          "url": "https://zenodo.org/records/3658343#.Xj2k1eEo-V4"
+        },
+        {
+          "label": "Training and test data",
+          "url": "https://lab.plantnet.org/LifeCLEF/PlantCLEF2020/"
+        }
+      ]
+    },
+    {
+      "name": "SnakeCLEF",
+      "source": "https://www.imageclef.org/SnakeCLEF2021",
+      "summary": "Teams predicted snake species from photographs and locality information. Training examples ranged from just 10 images for the rarest species to over 22,000 for the most common.",
+      "dataset": "772 species from 188 countries. The published evaluation describes 386,006 development images and a separate test set of 23,673 images.",
+      "metric": "Country-level macro F1, averaged across countries.",
+      "results": "BME-TMIT led the published leaderboard with a score of 0.903.",
+      "resources": [
+        {
+          "label": "LifeCLEF overview and results",
+          "url": "https://hal.inria.fr/hal-03415990/document"
+        },
+        {
+          "label": "Test images",
+          "url": "http://ptak.felk.cvut.cz/personal/picekluk/SnakeCLEF2021/SnakeCLEF2021-testset.tar.gz"
+        },
+        {
+          "label": "Test metadata and sample submission",
+          "url": "https://www.imageclef.org/system/files/TestMetadata%2BSampleSubmissionFile_1.zip"
+        },
+        {
+          "label": "Country-level F1 scores",
+          "url": "https://www.imageclef.org/system/files/SnakeCLEF2021-Scores-F1-Country.pdf"
+        },
+        {
+          "label": "Results spreadsheet",
+          "url": "https://www.imageclef.org/system/files/results_1.xls"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BirdCLEF 2018 · LifeCLEF</title>
+<meta name="description" content="The first task asked teams to identify the most audible bird in each recording. The second asked them to detect every species singing in each five-second interval of a longer soundscape.">
+<link rel="icon" href="../../assets/mark.svg"><link rel="stylesheet" href="../../style.css">
+<script defer src="../../site.js"></script></head>
+<body class="inner">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/mark.svg" width="38" height="38" alt="">LifeCLEF</a>
+<nav id="nav" aria-label="Main"><a href="../../index.html#challenges">Challenges</a><a href="../../index.html#schedule">Schedule</a><a href="../../index.html#archive">Archive</a><a href="../../index.html#about">About</a></nav>
+<a class="conference" href="https://clef2027.clef-initiative.eu/">CLEF 2027 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<button id="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 7h20M2 17h20"/></svg></button>
+</div></header>
+<main id="main" tabindex="-1">
+<div class="past-head">
+<div class="wrap">
+<div class="trail" role="navigation" aria-label="Breadcrumb"><a href="../../index.html#archive">← Past editions</a>
+<span aria-hidden="true">/</span><a href="index.html">LifeCLEF 2018</a>
+</div>
+<h1>BirdCLEF <span>2018</span></h1>
+<p>The first task asked teams to identify the most audible bird in each recording. The second asked them to detect every species singing in each five-second interval of a longer soundscape.</p>
+<div class="siblings" role="navigation" aria-label="LifeCLEF 2018 challenges"><a href="index.html"  >Overview</a><a href="geolifeclef.html"  >GeoLifeCLEF</a><a href="birdclef.html" class="selected" aria-current="page">BirdCLEF</a><a href="experlifeclef.html"  >ExperLifeCLEF</a></div>
+</div></div>
+<div class="wrap reading">
+<div class="index-box" role="navigation" aria-labelledby="contents">
+<h2 id="contents">On this page</h2>
+<a href="#facts">Challenge summary</a>
+<a href="#resources">Key resources</a>
+<a href="#papers-section">Publications</a>
+<a href="#record">Original description</a>
+<a href="#section-1">Usage scenario</a><a href="#section-2">Subtask1: monophone recordings</a><a href="#section-3">Task overview</a><a href="#section-4">Dataset</a><a href="#section-5">Metric</a><a href="#section-6">Subtask2: soundscape recordings</a><a href="#section-7">Task overview</a><a href="#section-8">Dataset</a><a href="#section-9">Metric</a><a href="#section-10">Results</a>
+<a href="#uploads">Attachments (4)</a>
+<a class="origin" href="https://www.imageclef.org/node/230">View on ImageCLEF <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+</div>
+<article aria-label="BirdCLEF 2018">
+
+<dl id="facts" aria-label="Challenge summary"><div><dt>Dataset</dt><dd>36,496 Xeno-canto training recordings covering 1,500 Central and South American species. Testing used 12,347 focal recordings and 4,382 soundscape segments.</dd></div><div><dt>Evaluation</dt><dd>MRR for the focal species, with mean average precision including background birds. Soundscapes used class-wise mean average precision (c-mAP).</dd></div><div><dt>Results</dt><dd>MfN Run 4 led both tasks with 0.8266 MRR on focal recordings and 0.1931 c-mAP on soundscapes.</dd></div></dl>
+<h2 id="resources">Key resources</h2><div class="resource-links"><a href="../files/c8dcc46875-birdclef2018timecodedsoundscapes_allruns_cmap.png">Soundscape results <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/da1907ae33-BirdCLEF2018SoundscapesDetailedByCountry.png">Results by country <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/3885be022b-birdclef2018monophones_mrr_4.png">Focal recording results <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="http://ceur-ws.org/Vol-1866/invited_paper_8.pdf">2017 training collection overview <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+<h2 id="papers-section">Publications</h2>
+  <ul class="related" role="list"><li class="paper"><small>2018 · BirdCLEF</small>
+  <a href="https://ceur-ws.org/Vol-2125/invited_paper_9.pdf">Overview of BirdCLEF 2018: Monospecies vs. Soundscape Bird Identification <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Hervé Goëau, Stefan Kahl, Hervé Glotin, Bob Planque, Willem-Pier Vellinga, Alexis Joly</p></li><li class="paper"><small>2018 · BirdCLEF</small>
+  <a href="https://ceur-ws.org/Vol-2125/paper_85.pdf">A Baseline for Large-Scale Bird Species Identification in Field Recordings <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Stefan Kahl, Thomas Wilhelm-Stein, Holger Klinck, Danny Kowerko, Maximilian Eibl</p></li><li class="paper"><small>2018 · BirdCLEF</small>
+  <a href="https://ceur-ws.org/Vol-2125/paper_140.pdf">Audio-based Bird Species Identification with Deep Convolutional Neural Networks <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Mario Lasseck</p></li><li class="paper"><small>2018 · BirdCLEF</small>
+  <a href="https://ceur-ws.org/Vol-2125/paper_134.pdf">Bird Sound Classification using a Bidirectional LSTM <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Lukas Müller, Mario Marti</p></li><li class="paper"><small>2018 · BirdCLEF</small>
+  <a href="https://ceur-ws.org/Vol-2125/paper_181.pdf">Bird Identification from Timestamped, Geotagged Audio Recordings <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Jan Schlüter</p></li><li class="paper"><small>2018 · BirdCLEF</small>
+  <a href="https://ceur-ws.org/Vol-2125/paper_77.pdf">Construction and Improvements of Bird Songs' Classification System <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Haiwei Wu, Ming Li</p></li></ul>
+  <a class="all-papers" href="../../publications.html#year-2018">All 2018 papers <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
+<h2 id="record">Original description</h2>
+<p class="notice">Archived from 2018. Dates, registration instructions and external links reflect that edition.</p>
+<div class="legacy"><p><img alt="banniere" loading="lazy" src="../files/571000db68-BirdBrazilMini.jpg"/></p>
+<h3 id="section-1">Usage scenario</h3>
+<p>As in 2017, two scenarios will be evaluated, (i) the identification of a particular bird specimen in a recording of it, and (ii), the recognition of all specimens singing in a long sequence (up to one hour) of raw soundscapes that can contain tens of birds singing simultaneously. The first scenario is aimed at developing new interactive identification tools, to help user and expert who is today equipped with a directional microphone and spend too much time observing and listening the birds to assess their population on the field. The soundscapes, on the other side, correspond to a passive monitoring scenario in which any multi-directional audio recording device could be used without or with very light user’s involvement, and thus efficient biodiversity assessment.</p>
+<h3 id="section-2">Subtask1: monophone recordings</h3>
+<h3 id="section-3">Task overview</h3>
+<p>The goal of the task is to identify the species of the most audible bird (i.e. the one that was intended to be recorded) in each of the provided test recordings. Therefore, the evaluated systems have to return a ranked list of possible species for each of the 12,347 test recordings. Each prediction item (i.e. each line of the file to be submitted) has to respect the following format:<br/>
+&lt; MediaId;ClassId;Probability;Rank&gt;</p>
+<p>Each participating group is allowed to submit up to 4 runs built from different methods. Semi-supervised, interactive or crowdsourced approaches are allowed but will be compared independently from fully automatic methods. Any human assistance in the processing of the test queries has therefore to be signaled in the submitted runs.</p>
+<p>Participants are allowed to use any of the provided metadata complementary to the audio content (.wav 44.1, 48 kHz or 96 kHz sampling rate), and will also be allowed to use any external training data but at the condition that (i) the experiment is entirely re-producible, i.e. that the used external resource is clearly referenced and accessible to any other research group in the world, (ii) participants submit at least one run without external training data so that we can study the contribution of such resources, (iii) the additional resource does not contain any of the test observations. It is in particular strictly forbidden to crawl training data from: <a href="http://www.xeno-canto.org">www.xeno-canto.org</a></p>
+<h3 id="section-4">Dataset</h3>
+<p>The data collection will be the same as the one used in BirdCLEF 2017, mostly based on the contributions of the <a href="http://www.xeno-canto.org/"> Xeno-Canto</a> network. The training set contains 36,496 recordings covering 1500  species of central and south America (the largest bioacoustic dataset in the literature). It has a massive class imbalance with a minimum of four recordings for Laniocera rufescens and a maximum of 160 recordings for Henicorhina leucophrys. Recordings are associated to various metadata such as the type of sound (call, song, alarm, flight, etc.), the date, the location, textual comments of the authors, multilingual common names and collaborative quality ratings.  The test set contains 12,347 recordings of the same type (mono-phone recordings). More details about that data can be found in the <a href="http://ceur-ws.org/Vol-1866/invited_paper_8.pdf">overview working note of BirdCLEF 2017</a>.</p>
+<h3 id="section-5">Metric</h3>
+<p>The used metric will be the Mean Reciprocal Rank (MRR). The MRR is a statistic measure for evaluating any process that produces a list of possible responses to a sample of queries ordered by probability of correctness. The reciprocal rank of a query response is the multiplicative inverse of the rank of the first correct answer. The MRR is the average of the reciprocal ranks for the whole test set:<br/><br/>
+<a href="https://wikimedia.org/api/rest_v1/media/math/render/svg/d16e3616105fd3cbad78fa61e2f60c6abb458e26">MRR formula</a><br/>
+<br/>where |Q| is the total number of query occurrences in the test set.</p>
+<p>Mean Average Precision will be used as a secondary metric to take into account the background species, considering each audio file of the test set as a query and computed as:<br/>
+<img alt="equation1" loading="lazy" src="../files/929a51ddec-Capture-d-e-cran-2016-04-19-a-10.19.25.png"/><br/>
+where Q is the number of test audio files and AveP(q) for a given test file q is computed as:<br/>
+<img alt="equation1" loading="lazy" src="../files/2527660c67-Capture-d-e-cran-2016-04-19-a-10.19.35.png"/><br/>
+where k is the rank in the sequence of returned species, n is the total number of returned species, P(k) is the precision at cut-off k in the list and rel(k) is an indicator function equaling 1 if the item at rank k is a relevant species (i.e. one of the species in the ground truth). </p>
+<h3 id="section-6">Subtask2: soundscape recordings</h3>
+<h3 id="section-7">Task overview</h3>
+<p>The goal of the task is to localize and identify all audible birds within the provided soundscape recordings. Each soundscape will have to be divided into segments of 5 seconds, and a list of species associated to probability scores will have to be returned for each segment. Each prediction item (i.e. each line of the file) has to respect the following format:<br/>
+&lt; MediaId;TC1-TC2;ClassId;Probability&gt;<br/>
+where probability is a real value in [0;1] decreasing with the confidence in the prediction, and where TC1-TC2 is a timecode interval with the format of hh:mm:ss with a length of 5 seconds (e.g.: 00:00:00-00:00:05, then 00:00:05-00:00:10).</p>
+<p>Each participating group is allowed to submit up to 4 runs built from different methods. Semi-supervised, interactive or crowdsourced approaches are allowed but will be compared independently from fully automatic methods. Any human assistance in the processing of the test queries has therefore to be signaled in the submitted runs.</p>
+<p>Participants are allowed to use any of the provided metadata complementary to the audio content (.wav 44.1, 48 kHz or 96 kHz sampling rate), and will also be allowed to use any external training data but at the condition that (i) the experiment is entirely re-producible, i.e. that the used external resource is clearly referenced and accessible to any other research group in the world, (ii) participants submit at least one run without external training data so that we can study the contribution of such resources, (iii) the additional resource does not contain any of the test observations. It is in particular strictly forbidden to crawl training data from: <a href="http://www.xeno-canto.org">www.xeno-canto.org</a></p>
+<h3 id="section-8">Dataset</h3>
+<p>The training set contains 36,496 monophone recordings of the Xeno-Canto network covering 1500 species of central and south America (the largest bioacoustic dataset in the literature). It has a massive class imbalance with a minimum of four recordings for Laniocera rufescens and a maximum of 160 recordings for Henicorhina leucophrys. Recordings are associated to various metadata such as the type of sound (call, song, alarm, flight, etc.), the date, the location, textual comments of the authors, multilingual common names and collaborative quality ratings.<br/>
+Complementary to that data, a validation set of soundscapes with time-coded labels will be provided as training data. It contains about 20 minutes of soundscapes representing 240 segments of 5 seconds and with a total of 385 bird species annotations.<br/>
+The test set itself will contain about 6 hours of soundscapes split in 4382 segments of 5 seconds (to be processed as separate queries). Some of them will be Stereophonic, offering possible sources separation to enhance the recognition. </p>
+<h3 id="section-9">Metric</h3>
+<p>The used metric will be the classification mean Average Precision (c-mAP), considering each class c of the ground truth as a query. This means that for each class c, we will extract from the run file all predictions with ClassId=c, rank them by decreasing probability and compute the average precision for that class. We will then take the mean across all classes. More formally:<br/>
+<img alt="equation1" loading="lazy" src="../files/f6db893d69-cmap.gif"/><br/>
+where C is the number of species in the ground truth and AveP(c) is the average precision for a given species c computed as:<br/>
+<img alt="equation1" loading="lazy" src="../files/aef1a43fca-aveP.gif"/><br/>
+where k is the rank of an item in the list of the predicted segments containing c, n is the total number of predicted segments containing c, P(k) is the precision at cut-off k in the list, rel(k) is an indicator function equaling 1 if the segment at rank k is a relevant one (i.e. is labeled as containing c in the ground truth) and nrel is the total number of relevant segments for c. </p>
+<h3 id="section-10">Results</h3>
+<p>A total of 6 participating groups submitted a total of 45 runs (23 runs for the "Subtask1: monophone recordings" and 22 runs for the "Subtask2: soundscape recordings"). Thanks to all of you for your efforts and your constructive feedbacks regarding the organization!</p>
+<p>The following figure and table and give the results for the Subtask1 (monophone recordings):<br/>
+<img alt="birdclef2018monophonemrr" loading="lazy" src="../files/3885be022b-birdclef2018monophones_mrr_4.png"/></p>
+<div class="scroll-table" tabindex="0"><table>
+<tr>
+<th>Team run</th>
+<th>filename</th>
+<th>MRR (only main species)</th>
+<th>mAP (with backgound species)</th>
+</tr><tr>
+</tr><tr>
+<td>MfN Run 4</td>
+<td>a0d4abd6-729c-4374-9d1b-a698c741e0b3_LifeClef2018BirdMonophoneMfN04.csv</td>
+<td>0,8266</td>
+<td>0,7404
+<tr>
+</tr><tr>
+<td>MfN Run 3</td>
+<td>805a062b-c9b3-46a0-bcf5-788dc5acfe1b_LifeClef2018BirdMonophoneMfN03.csv</td>
+<td>0,8235</td>
+<td>0,7374
+<tr>
+</tr><tr>
+<td>MfN Run 2</td>
+<td>b576ab51-4f10-4591-a262-4ecada75ee9f_LifeClef2018BirdMonophoneMfN02.csv</td>
+<td>0,8147</td>
+<td>0,7280
+<tr>
+</tr><tr>
+<td>OFAI Run 3</td>
+<td>47f78f5c-3986-4bac-b1ad-fe8b09a8ab81_run3.csv</td>
+<td>0,7849</td>
+<td>0,7049
+<tr>
+</tr><tr>
+<td>MfN Run 1</td>
+<td>a769a8ba-f4ee-4260-887f-88bf36e82805_MfN01.csv</td>
+<td>0,7803</td>
+<td>0,6956
+<tr>
+</tr><tr>
+<td>OFAI Run 2</td>
+<td>2972ae1d-9f68-4402-a28b-4ad9768d89ac_run2.csv</td>
+<td>0,7516</td>
+<td>0,6921
+<tr>
+</tr><tr>
+<td>Romain_ISEN Run 2</td>
+<td>a9e60035-c6fb-4379-8246-7b70d45c7b53_rads_run1.txt</td>
+<td>0,7251</td>
+<td>0,6450
+<tr>
+</tr><tr>
+<td>OFAI Run 1</td>
+<td>e7112055-1285-4568-8002-b857888ceb8d_run1.csv</td>
+<td>0,7240</td>
+<td>0,6545
+<tr>
+</tr><tr>
+<td>Romain_ISEN Run 1</td>
+<td>dc6d12a0-fc40-49c9-90b3-1ad260f482b4_rads_run2.txt</td>
+<td>0,7209</td>
+<td>0,6478
+<tr>
+</tr><tr>
+<td>OFAI Run 4</td>
+<td>62c02318-7ed0-427d-a0d7-f718160108ed_run4.csv</td>
+<td>0,6929</td>
+<td>0,6363
+<tr>
+</tr><tr>
+<td>DKU_SMIIP Run 5</td>
+<td>4f88a4c8-703c-4e99-9dbf-843aced6a92b_mono_fused_dku.csv</td>
+<td>0,6548</td>
+<td>0,5882
+<tr>
+</tr><tr>
+<td>DKU_SMIIP Run 4</td>
+<td>74b92982-4152-42e1-8b84-8f49b419cdcf_run4_mono.csv</td>
+<td>0,6541</td>
+<td>0,5883
+<tr>
+</tr><tr>
+<td>DKU_SMIIP Run 3</td>
+<td>19ef59c9-0906-4a57-b543-5d3168cfbe3f_final_fuse.csv</td>
+<td>0,6476</td>
+<td>0,5814
+<tr>
+</tr><tr>
+<td>TUC_CLO Run 5</td>
+<td>f14fe167-ede5-4fcc-86c9-b3b72b45ed05_BirdCLEF_TUC_CLO_ResNet_LARGE_ENSEMBLE_MONOPHONE_SUBMISSION_5.txt</td>
+<td>0,6435</td>
+<td>0,5879
+<tr>
+</tr><tr>
+<td>DKU_SMIIP Run 2</td>
+<td>27870af1-e39a-4189-9d40-3ff59b7c88a3_mono_aug.txt</td>
+<td>0,5896</td>
+<td>0,5278
+<tr>
+</tr><tr>
+<td>TUC_CLO Run 3</td>
+<td>99678ac2-acb4-4a43-8f7f-f2cf7ccea64c_BirdCLEF_TUC_CLO_ResNet_ENSEMBLE_MONOPHONE_SUBMISSION_3.txt</td>
+<td>0,5602</td>
+<td>0,5114
+<tr>
+</tr><tr>
+<td>TUC_CLO Run 1</td>
+<td>235603b5-aa20-4115-ae95-08459b678a41_BirdCLEF_TUC_CLO_Baseline_SINGLE BEST_MONOPHONE_SUBMISSION_1.txt</td>
+<td>0,4872</td>
+<td>0,4475
+<tr>
+</tr><tr>
+<td>TUC_CLO Run 2</td>
+<td>a63c35d2-8a56-4ff2-b602-11cd4a2ee8fd_BirdCLEF_TUC_CLO_ResNet_SINGLE_BEST_MONOPHONE_SUBMISSION_2.txt</td>
+<td>0,4347</td>
+<td>0,3996
+<tr>
+</tr><tr>
+<td>TUC_CLO Run 4</td>
+<td>5da39e73-28b4-41a3-82b9-9d86174fa47c_BirdCLEF_TUC_CLO_PiNet_SINGLE_BEST_MONOPHONE_SUBMISSION_4.txt</td>
+<td>0,4248</td>
+<td>0,3846
+<tr>
+</tr><tr>
+<td>ZHAW_Datalab Run 4</td>
+<td>133a7215-7a15-433d-94be-a8f95f295590_zhaw_run4_mono.csv</td>
+<td>0,2642</td>
+<td>0,2466
+<tr>
+</tr><tr>
+<td>ZHAW_Datalab Run 3</td>
+<td>d19c6d20-5f1a-446b-b921-c0c24a80d76f_zhaw_run3_mono.csv</td>
+<td>0,2441</td>
+<td>0,2295
+<tr>
+</tr><tr>
+<td>ZHAW_Datalab Run 2</td>
+<td>d38c9aef-588c-48e8-9fae-794f93a9cbb7_zhaw_run2_mono.csv</td>
+<td>0,2439</td>
+<td>0,2285
+<tr>
+</tr><tr>
+<td>ZHAW_Datalab Run 1</td>
+<td>741d903d-1700-495c-9d1f-8468a26b0577_zhaw_run1_mono.csv</td>
+<td>0,2014</td>
+<td>0,1909
+<tr>
+</tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></table></div>
+<p><br/><br/>
+The following figure and table and give the results for the Subtask2 (soundscape recordings). A third figure gives detailed results by country.</p>
+<p><img alt="birdclef2018soundscapes" loading="lazy" src="../files/c8dcc46875-birdclef2018timecodedsoundscapes_allruns_cmap.png"/></p>
+<div class="scroll-table" tabindex="0"><table>
+<tr>
+<th>Team run</th>
+<th>filename</th>
+<th>c-mAP</th>
+<th>c-mAP Peru</th>
+<th>c-mAP Colombia</th>
+</tr><tr>
+</tr><tr>
+<td>MfN Run 4</td>
+<td>dc26c029-4bfc-40c0-ac0f-43f31d8c57ca_LifeClef2018BirdSoundscapeMfN04.csv</td>
+<td>0,1931</td>
+<td>0,1299</td>
+<td>0,2220
+<tr>
+</tr><tr>
+<td>MfN Run 3</td>
+<td>57b6450c-9bd5-4bf2-9313-edcaf5c8a198_LifeClef2018BirdMonophoneMfN03.csv</td>
+<td>0,1866</td>
+<td>0,1244</td>
+<td>0,2164
+<tr>
+</tr><tr>
+<td>MfN Run 2</td>
+<td>ac2b34bb-2615-439f-8c76-dba07ed906ba_LifeClef2018BirdSoundscapeMfN02.csv</td>
+<td>0,1809</td>
+<td>0,1303</td>
+<td>0,2069
+<tr>
+</tr><tr>
+<td>Romain_ISEN Run 2</td>
+<td>65c99c01-7c35-4173-b8ec-2e2979faa2e5_rads_run2.txt</td>
+<td>0,1695</td>
+<td>0,0967</td>
+<td>0,2048
+<tr>
+</tr><tr>
+<td>Romain_ISEN Run 1</td>
+<td>a830205e-ee42-4d16-9fb1-b90ccbc7e4d1_rads_run1.txt</td>
+<td>0,1652</td>
+<td>0,0973</td>
+<td>0,1994
+<tr>
+</tr><tr>
+<td>OFAI Run 2</td>
+<td>d3f75ddf-84d1-456a-a2ac-c71dded050cd_run2.csv</td>
+<td>0,1461</td>
+<td>0,1655</td>
+<td>0,1536
+<tr>
+</tr><tr>
+<td>MfN Run 1</td>
+<td>8c2f97ca-f4d3-4416-9642-dbf2142af255_LifeClef2018BirdSoundscapeMfN01.csv</td>
+<td>0,1432</td>
+<td>0,1055</td>
+<td>0,1710
+<tr>
+</tr><tr>
+<td>DKU_SMIIP Run 4</td>
+<td>ed540efe-21ee-430c-b5fc-28c76899d3f6_soundscape_fused_4.csv</td>
+<td>0,1196</td>
+<td>0,0163</td>
+<td>0,1578
+<tr>
+</tr><tr>
+<td>DKU_SMIIP Run 2</td>
+<td>69c725b6-c9a3-4ae1-a6c7-d4bb06bff743_soundscape_fuse_3.csv</td>
+<td>0,1161</td>
+<td>0,0055</td>
+<td>0,1415
+<tr>
+</tr><tr>
+<td>DKU_SMIIP Run 3</td>
+<td>2c8119fa-d915-48a0-af5f-2bd4b6949078_soundscape_run4.csv</td>
+<td>0,1147</td>
+<td>0,0053</td>
+<td>0,1424
+<tr>
+</tr><tr>
+<td>OFAI Run 1</td>
+<td>14af5cff-04b2-45c5-b4aa-1384ad59417f_run1.csv</td>
+<td>0,1130</td>
+<td>0,1687</td>
+<td>0,1210
+<tr>
+</tr><tr>
+<td>DKU_SMIIP Run 1</td>
+<td>39b5c0c3-633c-489b-9f70-a41b6bd520f1_soundscape_aug_re_his_nometa.txt</td>
+<td>0,1071</td>
+<td>0,0024</td>
+<td>0,1403
+<tr>
+</tr><tr>
+<td>TUC_CLO Run 1</td>
+<td>8570dff8-1dc8-4194-b119-86027fa666fc_BirdCLEF_TUC_CLO_ResNet_ENSEMBLE_SOUNDSCAPE_SUBMISSION_1.txt</td>
+<td>0,0995</td>
+<td>0,0864</td>
+<td>0,1167
+<tr>
+</tr><tr>
+<td>OFAI Run 3</td>
+<td>a03f83c9-d324-4829-b5c2-e539e3fbf862_run4.csv</td>
+<td>0,0966</td>
+<td>0,0911</td>
+<td>0,1116
+<tr>
+</tr><tr>
+<td>TUC_CLO Run 4</td>
+<td>49a8b281-0860-43db-a2c7-4b91b86dde35_BirdCLEF_TUC_CLO_PiNet_SINGLE_BEST_SOUNDSCAPE_SUBMISSION_4.txt</td>
+<td>0,0758</td>
+<td>0,0772</td>
+<td>0,0830
+<tr>
+</tr><tr>
+<td>TUC_CLO Run 3</td>
+<td>4119c89d-4d0b-4fe0-bae5-aaa9b1e24813_BirdCLEF_TUC_CLO_ResNet_COLOMBIA_SOUNDSCAPE_SUBMISSION_3.txt</td>
+<td>0,0406</td>
+<td>0,0296</td>
+<td>0,0522
+<tr>
+</tr><tr>
+<td>ZHAW_Datalab Run 2</td>
+<td>efbd59f4-70ce-47bd-8160-ecea964d15b1_zhaw_run2_soundscape.csv</td>
+<td>0,0319</td>
+<td>0,0123</td>
+<td>0,0370
+<tr>
+</tr><tr>
+<td>ZHAW_Datalab Run 4</td>
+<td>baed19f2-47c1-41b0-a21a-0e8ff6d74670_zhaw_run4_soundscapes.csv</td>
+<td>0,0291</td>
+<td>0,0090</td>
+<td>0,0370
+<tr>
+</tr><tr>
+<td>ZHAW_Datalab Run 3</td>
+<td>1df5d381-4f09-47cb-80b5-1bdab32c3360_zhaw_run3_soundscapes.csv</td>
+<td>0,0281</td>
+<td>0,0126</td>
+<td>0,0339
+<tr>
+</tr><tr>
+<td>TUC_CLO Run 5</td>
+<td>d414ad30-7b24-4253-a739-e7511d3ae867_BirdCLEF_TUC_CLO_ResNet_LARGE_ENSEMBLE_SOUNDSCAPE_SUBMISSION_5.txt</td>
+<td>0,0277</td>
+<td>0,0330</td>
+<td>0,0346
+<tr>
+</tr><tr>
+<td>TUC_CLO Run 2</td>
+<td>ac953b8c-77f0-4322-8a82-5dc2321677cd_BirdCLEF_TUC_CLO_ResNet_PERU_SOUNDSCAPE_SUBMISSION_2.txt</td>
+<td>0,0258</td>
+<td>0,0809</td>
+<td>0,0272
+<tr>
+</tr><tr>
+<td>ZHAW_Datalab Run 1</td>
+<td>1010a3d6-dbab-4083-9f0a-38885c4f8feb_zhaw_run1_soundscape.csv</td>
+<td>0,0195</td>
+<td>0,0079</td>
+<td>0,0244
+<tr>
+</tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></table></div>
+<p><img alt="birdclef2018soundscapescountry" loading="lazy" src="../files/da1907ae33-BirdCLEF2018SoundscapesDetailedByCountry.png"/></p></div>
+<h2 id="uploads">Attachments</h2><div class="resource-links"><a href="../files/c8dcc46875-birdclef2018timecodedsoundscapes_allruns_cmap.png">birdclef2018timecodedsoundscapes_allruns_cmap.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/da1907ae33-BirdCLEF2018SoundscapesDetailedByCountry.png">BirdCLEF2018SoundscapesDetailedByCountry.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/b5ceb2e3fc-birdclef2018monophones_mrr_3.png">birdclef2018monophones_mrr_3.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/3885be022b-birdclef2018monophones_mrr_4.png">birdclef2018monophones_mrr_4.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></div>
+</article>
+</div>
+<div class="wrap adjacent" role="navigation" aria-label="Adjacent editions">
+<a href="../2017/index.html">← LifeCLEF 2017</a>
+<a href="../2019/index.html">LifeCLEF 2019 →</a>
+</div></main>
+<footer><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/mark.svg" width="38" height="38" alt="">LifeCLEF</a> <a href="../../publications.html">Publications</a> <a href="https://www.imageclef.org/LifeCLEF2027">Original LifeCLEF site <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="#main">Back to top ↑</a></div></footer>
+</body></html>

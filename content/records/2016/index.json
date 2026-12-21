@@ -1,0 +1,77 @@
+{
+  "source": "https://www.imageclef.org/LifeCLEF2016",
+  "name": "LifeCLEF",
+  "sections": [
+    [
+      "section-1",
+      "Results Publication"
+    ],
+    [
+      "section-2",
+      "LifeCLEF 2016 Workshop Program Tuesday, 6th Sept"
+    ],
+    [
+      "section-3",
+      "Registration"
+    ],
+    [
+      "section-4",
+      "Schedule"
+    ],
+    [
+      "section-5",
+      "Working notes"
+    ],
+    [
+      "section-6",
+      "Motivation"
+    ],
+    [
+      "section-7",
+      "Contact"
+    ],
+    [
+      "section-8",
+      "Coordination"
+    ],
+    [
+      "section-9",
+      "BirdCLEF"
+    ],
+    [
+      "section-10",
+      "PlantCLEF"
+    ],
+    [
+      "section-11",
+      "SeaCLEF"
+    ],
+    [
+      "section-12",
+      "Credits"
+    ]
+  ],
+  "uploads": [
+    {
+      "label": "SeaClef-2016-Presentation.pdf",
+      "href": "../files/0ac29ed90d-SeaClef-2016-Presentation.pdf"
+    },
+    {
+      "label": "UrbanNatureProject.pdf",
+      "href": "../files/431e5dcda4-UrbanNatureProject.pdf"
+    },
+    {
+      "label": "PlantCLEF2016.pdf",
+      "href": "../files/ed88188012-PlantCLEF2016.pdf"
+    },
+    {
+      "label": "PlantCLEF2016.pdf",
+      "href": "../files/72e719ea96-PlantCLEF2016_0.pdf"
+    },
+    {
+      "label": "Presentation-Evora-Elias-Sprengel.pdf",
+      "href": "../files/262fd6a6e4-Presentation-Evora-Elias-Sprengel.pdf"
+    }
+  ],
+  "html": "<p><img alt=\"logolifeclef\" loading=\"lazy\" src=\"../files/3fbd16e7eb-Lifeclef.logo_.jpg\"/></p>\n<h3 id=\"section-1\">Results Publication</h3>\n<p>The overview paper (Springer) summarizing the results of all LifeCLEF 2016 tasks is available here:<br/>\n<a href=\"http://link.springer.com/chapter/10.1007%2F978-3-319-44564-9_26\">LNCS</a><br/>\nor <a href=\"http://www-sop.inria.fr/members/Alexis.Joly/Lifeclef2016.pdf\">here (PDF)</a></p>\n<p>Individual working notes of tasks organizers and participants can be found within <a href=\"http://ceur-ws.org/Vol-1609/\">CLEF 2016 CEUR-WS</a> proceedings.  </p>\n<h3 id=\"section-2\">LifeCLEF 2016 Workshop Program Tuesday, 6th Sept</h3>\n<ul><li>Lab overview by Alexis Joly  - <a href=\"../files/4c85702d0b-LifeCLEFLabOverview2016.pdf\">download slides</a></li></ul>\n<p><b>13:30 → 15:30 LifeCLEF session 1 - chair: Chair: Alexis Joly</b></p>\n<ul><li>13:30 → 14:10 Keynote - Erick Mata (INBio/Eol) - Global Biodiversity Informatics Outlooks  - <a href=\"../files/72ce6acb89-Keynote-v1-Erick-Mata-Montero.pdf\">download slides</a></li><li>14:10 → 14:30 Bird task overview by Alexis Joly - <a href=\"../files/82b4143a61-BirdCLEF2016-Overview.pdf\">download slides</a></li><li>14:30 → 14:50 Elias Sprengel (ETHZ) - Participation to Bird task <a href=\"../files/262fd6a6e4-Presentation-Evora-Elias-Sprengel.pdf\">download slides</a></li><li>14:50 → 15:10  Plant task overview by Hervé Goëau <a href=\"../files/72e719ea96-PlantCLEF2016_0.pdf\">download slides</a></li><li>15:10 → 15:30 Hang Siang Thye (Bluefield) - Participation to Plant task - <a href=\"../files/c4d8d00004-hang_lifeclef2016.pdf\">download slides</a></li></ul>\n\n\n\n\n<p><b>15:30 → 16:00 Break &amp; Poster session (CLEF conference)</b></p>\n<p><b>16:00 → 18:00 LifeCLEF session 2 - chair: Henning Müller</b></p>\n<ul><li>16:00 → 16:25 Mario Lasseck (Berlin museum) - Urban nature project - <a href=\"../files/431e5dcda4-UrbanNatureProject.pdf\">download slides</a></li><li>16:25 → 16:45 Fish task overview by Concetto Spampinatto - <a href=\"../files/0ac29ed90d-SeaClef-2016-Presentation.pdf\">download slides</a></li><li>16:45 → 17:05 Erhan Abdullah (Sanbanci Univ.) - Participation to Plant task  - <a href=\"../files/dd60760cd4-CLEF2016-sabanci.pdf\">download slides</a></li><li>17:05 → 17:25 Milan Sulç (CMP) - Participation to Plant task - <a href=\"../files/1b47e18d18-LifeCLEF16_Sulc_final.pdf\">download slides</a></li><li>17:25 → 18:00 Feedbacks / Discussion towards the future of LifeCLEF - animated by Alexis Joly &amp; Henning Müller</li></ul>\n\n\n\n\n<h3 id=\"section-3\">Registration</h3>\n<ul>\n<li>If you have not registered in the past or <b>have changed affiliation</b> you can register for 2016 <a href=\"http://medgift.hevs.ch:8080/CLEF2016\">here</a>.</li>\n<li>For people already registered in the past, you can transfer your registration details to CLEF 2016 <a href=\"http://medgift.hevs.ch:8080/ImageClefEvents/\">here</a>.</li>\n</ul>\n<p>Once your registration is validated (this can take up to 2 days), data access details can be found at the <a href=\"http://medgift.hevs.ch:8080/CLEF2016/\">ImageCLEF/LifeCLEF registration system</a> -&gt; Collections .</p>\n<h3 id=\"section-4\">Schedule</h3>\n<ul>\n<li><b>15th Nov 2015</b>: registration opens for all LifeCLEF tasks (until 30.04.2016)</li>\n<li><b>Nov 2015 - Feb 2016</b>: training data release (depends on the task)</li>\n<li><b>1st March 2016</b>: test data release</li>\n<li><b>8th  May 2016</b>: deadline for submission of runs by the participants</li>\n<li><b>17th May 2016</b>: release of processed results by the task organizers</li>\n<li><b>25th May 2016</b>: deadline for submission of working notes papers by the participants</li>\n<li><b>17th June 2016</b>: notification of acceptance of the working notes papers</li>\n<li><b>1st July 2016</b>: camera ready working notes papers</li>\n<li><b>5th-8th Sept 2016</b>: <a href=\"http://clef2016.clef-initiative.eu\">CLEF 2016</a> Évora, Portugal</li>\n</ul>\n<h3 id=\"section-5\">Working notes</h3>\n<p>Submitting a working note with the full description of the methods used in each run is mandatory. Any run that could not be reproduced thanks to its description in the working notes might be removed from the official publication of the results. Working notes are published within CEUR-WS proceedings, resulting in an assignment of an individual DOI (URN) and an indexing by many bibliography systems including DBLP. According to the CEUR-WS policies, a light review of the working notes will be conducted by LifeCLEF organizing committee to ensure quality. As an illustration, LifeCLEF 2015 working notes (task overviews and participant working notes) can be found within <a href=\"http://ceur-ws.org/Vol-1391/\">CLEF 2015 CEUR-WS</a> proceedings. </p>\n<h3 id=\"section-6\">Motivation</h3>\n<p>Building accurate knowledge of the identity, the geographic distribution and the evolution of living species is essential for a sustainable development of humanity as well as for biodiversity conservation. Unfortunately, such basic information is often only partially available for professional stakeholders, teachers, scientists and citizens, and often incomplete for ecosystems that possess the highest diversity. A noticeable cause and consequence of this sparse knowledge is that identifying living plants or animals is usually impossible for the general public, and often a difficult task for professionals, such as farmers, fish farmer or foresters and even also for the naturalists and specialists themselves. This taxonomic gap was actually identified as one of the main ecological challenges to be solved during the Rio’s United Nations Conference in 1992. </p>\n<p></p><img alt=\"feedbackloop\" loading=\"lazy\" src=\"../files/c0ab1db8f5-feedback-loop-lifeclef2016.png\"/>\n<p>In this context, an ultimate ambition is to set up a world-scale collaborative workflow relying on the automated identification and understanding of living organisms as a mean to engage massive crowds of observers and boost the production of biodiversity and agro-biodiversity data. Whereas existing initiatives consider only a part of these objectives (e.g. building identification tools, or building biodiversity data sharing platforms, or building new crowdsourcing models), the ground-breaking concept underlying LifeCLEF is to initiate a long-term positive feedback loop as illustrated in in the above Figure. The release of innovative machine learning tools running on a variety of mobile and connected devices first allow engaging much more nature observers than current biodiversity-related participatory sensing initiatives or specialized social networks. This consequently boosts the production of  biodiversity data (in particular for the species in the long-tail) and finally increases the performances of the automatic recognition tools that are trained on the produced data.</p>\n<p>The LifeCLEF 2016 lab proposes three data-oriented challenges related to this vision, in the continuity of the two previous editions of the lab, but with several consistent novelties intended to push the boundaries of the state-of-the-art in several research directions at the frontier of information retrieval, machine learning and knowledge engineering including:</p>\n<p><b></b></p>\n<ul><li> Large Scale Classification</li><li> Weakly-supervised and open-set classification </li><li> Transfer learning &amp; fine-grained classification</li><li> Crowdsourcing models and algorithms </li><li> Interactive and mobile search </li><li> Scene understanding </li><li> Focused crawling and record linkage  </li></ul>\n\n\n\n\n\n\n<p></p>\n<p>More concretely, the lab is organized around three tasks: </p>\n<ul>\n<li><a href=\"../2016/birdclef.html\"><img alt=\"logobird\" loading=\"lazy\" src=\"../files/cad8d1f9b4-LogoBirdCLEF.png\"/> BirdCLEF: an audio record-based bird identification task</a></li>\n<li><a href=\"../2016/plantclef.html\"><img alt=\"logoplant\" loading=\"lazy\" src=\"../files/1fec56ae17-LogoPlantCLEF.png\"/> PlantCLEF: an image-based plant identification task</a></li>\n<li><a href=\"../2016/seaclef.html\"><img alt=\"logofish\" loading=\"lazy\" src=\"../files/47161ab830-LogoFishCLEF.png\"/> SeaCLEF: a visual-based sea-related organisms monitoring task</a></li>\n</ul>\n<p>The LifeCLEF lab has some intersections with the ImageCLEF lab but also has some consistent differences:</p>\n<ul><li> whereas the global objective of ImageCLEF is to benchmark automatic annotation and indexing technologies, the LifeCLEF lab is fully open to non automatic approaches including crowdsourcing and/or interactive-based annotation solutions. Even purely manual runs are welcome since they allow to compare machine-learning based approaches to human performance (e.g. depending on the expertise as in ). </li><li> LifeCLEF also deals with more various modalities including audio recordings, videos and a variety of meta-data such as types of sounds, plant organs annotations, geo-loc, observation date, observation id, authors, etc. </li><li> whereas ImageCLEF works in a pretty well controlled environment in terms of usable training data and targeted labels, LifeCLEF works in a more open world with (i) a focus on open-set classification problems within the plant task and (ii), the possibility in all tasks to use any external training data including non audio-visual contents such as species distribution maps, environmental variables, etc.</li></ul>\n\n\n<h3 id=\"section-7\">Contact</h3>\n<p><a href=\"mailto:lifeclef-org@inria.fr\">lifeclef-org@inria.fr</a></p>\n<h3 id=\"section-8\">Coordination</h3>\n<ul>\n<li> <a href=\"http://www-sop.inria.fr/members/Alexis.Joly/\">Alexis Joly</a>, INRIA Sophia-Antipolis - ZENITH team, LIRMM, University of Montpellier, France, alexis.joly(replace-by-an-arrobe)inria.fr</li>\n<li><a href=\"http://medgift.hevs.ch/silverstripe/index.php/team/henning-mueller/\">Henning Müller</a>, University of Applied Sciences Western Switzerland in Sierre, Switzerland, henning.mueller(replace-by-an-arrobe)hevs.ch</li>\n</ul>\n<h3 id=\"section-9\">BirdCLEF</h3>\n<ul>\n<li><a href=\"http://glotin.univ-tln.fr/\">Hervé Glotin</a>, University of Toulon, France, glotin(replace-by-an-arrobe)univ-tln.fr</li>\n<li><a href=\"http://herve.goeau.free.fr/publications.htm\">Hervé Goëau</a>, Inria, France.</li>\n<li>Willem-Pier Vellinga, Xeno-Canto foundation for nature sounds, The Netherlands, wp(replace-by-an-arrobe)xeno-canto.org</li>\n<li><a href=\"http://www-rocq.inria.fr/~ajoly/index.php\">Alexis Joly</a>, INRIA Sophia-Antipolis - ZENITH team, LIRMM, University of Montpellier, France, alexis.joly(replace-by-an-arrobe)inria.fr</li>\n</ul>\n<h3 id=\"section-10\">PlantCLEF</h3>\n<ul>\n<li><a href=\"http://herve.goeau.free.fr/publications.htm\">Hervé Goëau</a>, Inria, France.</li>\n<li><a href=\"http://www-rocq.inria.fr/~ajoly/index.php\">Alexis Joly</a>, INRIA Sophia-Antipolis - ZENITH team, LIRMM, University of Montpellier, France, alexis.joly(replace-by-an-arrobe)inria.fr</li>\n<li> Pierre Bonnet, Cirad – AMAP, Montpellier, France, pierre.bonnet(replace-by-an-arrobe)cirad.fr</li>\n</ul>\n<h3 id=\"section-11\">SeaCLEF</h3>\n<ul>\n<li>Concetto Spampinato,  University of Catania, Italy, cspampin(replace-by-an-arrobe)dieei.unict.it</li>\n<li>Simone Palazzo,  University of Catania, Italy, simone.palazzo(replace-by-an-arrobe)dieei.unict.it</li>\n<li>Julien Champ,  Inria, France,Julien.Champ(replace-by-an-arrobe)lirmm.fr&gt;</li>\n<li>Anjara Saloma,  Cetamada, Madagascar, anjara(replace-by-an-arrobe)cetamada.com</li>\n</ul>\n<h3 id=\"section-12\">Credits</h3>\n<ul>\n<li><a href=\"http://medgift.hevs.ch/silverstripe/index.php/team/ivan-eggel/\">Ivan Eggel</a>, University of Applied Sciences Western Switzerland, Sierre, Switzerland, ivan.eggel(replace-by-an-arrobe)hevs.ch</li>\n</ul>\n<div class=\"scroll-table\" tabindex=\"0\"><table>\n<tbody>\n<tr>\n<td>  Credits  </td>\n</tr>\n</tbody>\n</table></div>\n<p><a href=\"http://floristic.org/\"> Floris'tic</a>     <a href=\"http://www.inria.fr/en/teams/zenith\"> <img alt=\"Inria\" loading=\"lazy\" src=\"../files/b380563d44-INRIA_LOGO.jpg\"/></a>     <a href=\"https://www.cirad.fr/en/\"> <img alt=\"Cirad\" loading=\"lazy\" src=\"../files/6d5fa81f66-logo-cirad-1024x342-1.png\"/></a>     <a href=\"http://www.cnrs.fr/mi/\"> <img alt=\"CNRS\" loading=\"lazy\" src=\"../files/d4daf2fdde-CNRSfr.jpg\"/></a>       <a href=\"http://www.xeno-canto.org/\"><img alt=\"Xeno-Canto\" loading=\"lazy\" src=\"../files/863856d9a9-LogoXenoCanto.png\"/></a>           <a href=\"http://sabiod.univ-tln.fr/\"> <img alt=\"Sabiod\" loading=\"lazy\" src=\"../files/f89fd0b101-sabiod_logo_vf.png\"/> </a><a href=\"../2014/fishclef.html\">Source link</a><a href=\"https://www.cetamada.org/\"> <img alt=\"Cetamada\" loading=\"lazy\" src=\"../files/2ed2b99ee3-cetamada-baleines-orange.png\"/> </a><a href=\"../2014/fishclef.html\">Source link</a></p>"
+}

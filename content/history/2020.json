@@ -1,0 +1,99 @@
+{
+  "year": 2020,
+  "source": "https://www.imageclef.org/LifeCLEF2020",
+  "summary": "SnakeCLEF joined the lab with a worldwide image classification challenge. The other tracks tested recognition in complex bird soundscapes, species prediction across two countries and plant identification across herbarium and field images.",
+  "tasks": [
+    {
+      "name": "BirdCLEF",
+      "source": "https://www.imageclef.org/BirdCLEF2020",
+      "summary": "Teams trained classifiers on recordings of individual birds and applied them to five-second segments of natural soundscapes. The challenge also described an exploratory stereo task for separating overlapping calls.",
+      "dataset": "The published evaluation used over 70,000 Xeno-canto recordings of 960 species for training. Test soundscapes came from Peru, Germany and two sites in the United States.",
+      "metric": "Class-wise mean average precision (c-mAP) for soundscape detection.",
+      "results": "Aimarburg achieved the best overall c-mAP of 0.128.",
+      "resources": [
+        {
+          "label": "BirdCLEF overview and results",
+          "url": "http://ceur-ws.org/Vol-2696/paper_262.pdf"
+        },
+        {
+          "label": "Workshop slides",
+          "url": "https://www.imageclef.org/system/files/LifeCLEF_2020_BirdCLEF_Overview.pdf"
+        },
+        {
+          "label": "AIcrowd challenge",
+          "url": "https://www.aicrowd.com/challenges/lifeclef-2020-bird-monophone"
+        }
+      ]
+    },
+    {
+      "name": "GeoLifeCLEF",
+      "source": "https://www.imageclef.org/GeoLifeCLEF2020",
+      "summary": "For each observation site, teams predicted likely plant and animal species from aerial imagery and environmental data. They could vary the number of predictions according to the site.",
+      "dataset": "Over 1.9 million observations of 31,435 species in France and the United States, paired with environmental maps and high-resolution imagery.",
+      "metric": "Adaptive top-30 accuracy, allowing 30 predictions per observation on average. Fixed top-30 accuracy was the secondary metric.",
+      "results": "LIRMM Submission 3 achieved 23.3% adaptive top-30 accuracy using high-resolution imagery, land cover and elevation.",
+      "resources": [
+        {
+          "label": "GeoLifeCLEF overview and results",
+          "url": "http://ceur-ws.org/Vol-2696/paper_272.pdf"
+        },
+        {
+          "label": "AIcrowd challenge",
+          "url": "https://www.aicrowd.com/challenges/lifeclef-2020-geo"
+        }
+      ]
+    },
+    {
+      "name": "PlantCLEF",
+      "source": "https://www.imageclef.org/PlantCLEF2020",
+      "summary": "Teams learned to identify living plants in field photographs from images of dried herbarium specimens. For some species, both types of images were available for training.",
+      "dataset": "More than 60,000 herbarium sheets from French Guiana and field photographs from sources including Pl@ntNet and the Encyclopedia of Life.",
+      "metric": "Classification accuracy and mean reciprocal rank (MRR).",
+      "results": "ITCR PlantNet Run 10 led the overall ranking with 0.180 MRR. Seven teams submitted 49 runs.",
+      "resources": [
+        {
+          "label": "PlantCLEF overview",
+          "url": "https://ceur-ws.org/Vol-2696/paper_140.pdf"
+        },
+        {
+          "label": "Training data description",
+          "url": "https://www.imageclef.org/system/files/PlantCLEF2020%20training%20dataset.pdf"
+        },
+        {
+          "label": "Training data on Zenodo",
+          "url": "https://zenodo.org/records/3658343#.Xj2k1eEo-V4"
+        },
+        {
+          "label": "Training and test data",
+          "url": "https://lab.plantnet.org/LifeCLEF/PlantCLEF2020/"
+        },
+        {
+          "label": "Official results",
+          "url": "https://www.imageclef.org/system/files/PlantCLEF2020OfficialResultsChart.png"
+        }
+      ]
+    },
+    {
+      "name": "SnakeCLEF",
+      "source": "https://www.imageclef.org/SnakeCLEF2020",
+      "summary": "Teams ranked possible snake species for each photograph using visual evidence and information about where the snake was observed.",
+      "dataset": "245,185 training images across 783 snake species. The full collection contained 287,632 images from 145 countries.",
+      "metric": "Macro-averaged F1 across species. The organizers also reported logarithmic loss.",
+      "results": "Team gokuleloop ranked first with a macro F1 of 0.62536.",
+      "resources": [
+        {
+          "label": "SnakeCLEF overview and results",
+          "url": "http://ceur-ws.org/Vol-2696/paper_258.pdf"
+        },
+        {
+          "label": "Winning team presentation",
+          "url": "https://www.imageclef.org/system/files/snake_clef_2020_winner_gokul.pdf"
+        },
+        {
+          "label": "AIcrowd challenge",
+          "url": "https://www.aicrowd.com/challenges/snake-species-identification-challenge"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,652 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PlantCLEF 2019 · LifeCLEF</title>
+<meta name="description" content="Teams identified tropical plants from one or more photographs of the same individual and associated field metadata. Botanists also identified a subset for comparison.">
+<link rel="icon" href="../../assets/mark.svg"><link rel="stylesheet" href="../../style.css">
+<script defer src="../../site.js"></script></head>
+<body class="inner">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/mark.svg" width="38" height="38" alt="">LifeCLEF</a>
+<nav id="nav" aria-label="Main"><a href="../../index.html#challenges">Challenges</a><a href="../../index.html#schedule">Schedule</a><a href="../../index.html#archive">Archive</a><a href="../../index.html#about">About</a></nav>
+<a class="conference" href="https://clef2027.clef-initiative.eu/">CLEF 2027 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<button id="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 7h20M2 17h20"/></svg></button>
+</div></header>
+<main id="main" tabindex="-1">
+<div class="past-head">
+<div class="wrap">
+<div class="trail" role="navigation" aria-label="Breadcrumb"><a href="../../index.html#archive">← Past editions</a>
+<span aria-hidden="true">/</span><a href="index.html">LifeCLEF 2019</a>
+</div>
+<h1>PlantCLEF <span>2019</span></h1>
+<p>Teams identified tropical plants from one or more photographs of the same individual and associated field metadata. Botanists also identified a subset for comparison.</p>
+<div class="siblings" role="navigation" aria-label="LifeCLEF 2019 challenges"><a href="index.html"  >Overview</a><a href="geolifeclef.html"  >GeoLifeCLEF</a><a href="plantclef.html" class="selected" aria-current="page">PlantCLEF</a><a href="birdclef.html"  >BirdCLEF</a></div>
+</div></div>
+<div class="wrap reading">
+<div class="index-box" role="navigation" aria-labelledby="contents">
+<h2 id="contents">On this page</h2>
+<a href="#facts">Challenge summary</a>
+<a href="#resources">Key resources</a>
+<a href="#papers-section">Publications</a>
+<a href="#record">Original description</a>
+<a href="#section-1">Registration and data access</a><a href="#section-2">Usage scenario</a><a href="#section-3">Challenge description</a><a href="#section-4">Data Collection</a><a href="#section-5">Metric</a><a href="#section-6">Results</a><a href="#section-7">Complementary results</a><a href="#section-8">Late submission out of the official evaluation campaign</a>
+<a href="#uploads">Attachments (12)</a>
+<a class="origin" href="https://www.imageclef.org/PlantCLEF2019">View on ImageCLEF <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+</div>
+<article aria-label="PlantCLEF 2019">
+
+<dl id="facts" aria-label="Challenge summary"><div><dt>Dataset</dt><dd>About 10,000 species concentrated in the Guiana Shield and Amazon rainforest. Some species had only one training image.</dd></div><div><dt>Evaluation</dt><dd>Top-1 accuracy. The organizers also reported top-3 and top-5 accuracy and MRR.</dd></div><div><dt>Results</dt><dd>Holmes won the challenge. Its second run reached 24.7% top-1 accuracy overall and 31.6% on the expert subset.</dd></div></dl>
+<h2 id="resources">Key resources</h2><div class="resource-links"><a href="http://ceur-ws.org/Vol-2380/paper_247.pdf">PlantCLEF overview <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://lab.plantnet.org/LifeCLEF/PlantCLEF2019/">PlantCLEF data <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../files/169727806d-graph_top_1_all_vs_testset_identified_by_experts.png">Top-1 results <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></div>
+<h2 id="papers-section">Publications</h2>
+  <ul class="related" role="list"><li class="paper"><small>2019 · PlantCLEF</small>
+  <a href="https://ceur-ws.org/Vol-2380/paper_247.pdf">Overview of LifeCLEF Plant Identification Task 2019: diving into Data Deficient Tropical Countries <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Hervé Goëau, Pierre Bonnet, Alexis Joly</p></li><li class="paper"><small>2019 · PlantCLEF</small>
+  <a href="https://ceur-ws.org/Vol-2380/paper_168.pdf">Plant Identification on Amazonian and Guiana Shield Flora: NEUON submission to LifeCLEF 2019 Plant <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Sophia Chulif, Kiat Jing Heng, Teck Wei Chan, Mohammad Abdullah Al Monnaf, Yang Loong Chang</p></li><li class="paper"><small>2019 · PlantCLEF</small>
+  <a href="https://ceur-ws.org/Vol-2380/paper_114.pdf">Non-local DenseNet for Plant CLEF 2019 Contest <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Dat Nguyen Thanh, Georges Quénot, Lorraine Goeuriot</p></li><li class="paper"><small>2019 · PlantCLEF</small>
+  <a href="https://ceur-ws.org/Vol-2380/paper_108.pdf">Recognition of the Amazonian flora by Inception Networks with Test-time Class Prior Estimation <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Lukáš Picek, Milan Šulc, Jiří Matas</p></li></ul>
+  <a class="all-papers" href="../../publications.html#year-2019">All 2019 papers <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
+<h2 id="record">Original description</h2>
+<p class="notice">Archived from 2019. Dates, registration instructions and external links reflect that edition.</p>
+<div class="legacy"><p><img alt="banniere" loading="lazy" src="../files/065973b54e-amazonian.jpg20200109-16-uwwqq.jpg"/> </p>
+<p><br/></p>
+<div class="scroll-table" tabindex="0"><table>
+<tbody>
+<tr>
+<td> News </td>
+</tr>
+<tr>
+<td><em><strong>A direct link to the overview of the task</strong>:<br/>
+<a href="http://ceur-ws.org/Vol-2380/paper_247.pdf"> Overview of LifeCLEF Plant Identification Task 2019: diving into Data Deficient Tropical Countries, Hervé Goëau, Pierre Bonnet, Alexis Joly, LifeCLEF 2019 working notes, Lugano, Switzerland </a></em></td>
+</tr>
+<tr>
+<td><em><strong>Link to the data</strong><br/>
+<a href="https://lab.plantnet.org/LifeCLEF/PlantCLEF2019/">https://lab.plantnet.org/LifeCLEF/PlantCLEF2019/</a><br/>
+</em></td>
+</tr>
+<tr>
+<p>
+</p></tr>
+</tbody>
+</table></div>
+<h3 id="section-1">Registration and data access</h3>
+<ul><li>Each participant has to register on (<a href="https://www.aicrowd.com">https://www.crowdai.org</a>) with username, email and password. A representative team name should be used<br/>
+as username.
+</li><li>
+In order to be compliant with the CLEF requirements, participants also have to fill in the following additional fields on their profile:
+<ul>
+<li>First name</li>
+<li>Last name</li>
+<li>Affiliation</li>
+<li>Address</li>
+<li>City</li>
+<li>Country</li>
+</ul>
+</li><li>Once set up, participants will have access to the <a href="https://www.aicrowd.com/challenges/lifeclef-2019-plant"> CrowdAI PlantCLEF 2019 challenge's page </a></li></ul>
+
+
+<p><br/></p>
+<h3 id="section-2">Usage scenario</h3>
+<p>Automated identification of plants has improved considerably in the last few years. In the scope of LifeCLEF 2017 and 2018 in particular, we measured impressive identification performance over 10K species. However, these 10K species, mostly living in Europe and North America, only represent the tip of the iceberg. The vast majority of the species in the world (~369K species) actually lives in data deficient countries and the performance of state-of-the-art machine learning algorithms on these species is unknown and presumably much lower. Thus, the main novelty of the 2019 edition of PlantCLEF will be to extend the challenge to the flora of such data deficient countries. Thus, the main focus of the 2019 edition of PlantCLEF will be to evaluate automated identification on the flora of such data deficient regions.</p>
+<h3 id="section-3">Challenge description</h3>
+<p>The goal of the task is return the most likely species for each observation of the test set (an observation being a set of images of the same individual plant and the associated metadata such as date, gps, author). A small part of the observations in the test set will be re-annotated by several experts so as to allow comparing the performance of the evaluated systems with the one of highly skilled experts.</p>
+<h3 id="section-4">Data Collection</h3>
+<p>We provide a new dataset of 10K species mainly focused on the Guiana shield and the Amazon rainforest (known to be the largest collection of living plants and animal species in the world). The average number of images per species in that new dataset will be much lower than the dataset used in the previous editions of PlantCLEF (about 10 vs. 100). Many species will contain only a few images and some of them might even contain only 1 image. </p>
+<h3 id="section-5">Metric</h3>
+<p>The main evaluation metric will be the top-1 accuracy.</p>
+<h3 id="section-6">Results</h3>
+<p>A total of 6 participating groups submitted 26 runs. Thanks to all of you for your efforts!<br/>
+<br/><br/>
+<img alt="plantclef2019results" loading="lazy" src="../files/bc97c76c8a-graph_top_1_all_vs_testset_identified_by_experts_35_0.png"/></p>
+<p><br/> </p>
+<div class="scroll-table" tabindex="0"><table>
+<tr>
+<th>Team run</th>
+<th>Filename</th>
+<th>Top1 (test set identified by experts)</th>
+<th>Top1 (whole test set)</th>
+</tr><tr>
+</tr><tr>
+<td>Holmes Run 2</td>
+<td>a7624a2f-2273-46ed-afc5-4b59c133f3c6_run_multilabel_230646_inceptionv4_inceptionresv2</td>
+<td>0,316</td>
+<td>0,247
+<tr>
+</tr><tr>
+<td>Holmes Run 3</td>
+<td>6dc12138-727d-4601-adeb-559715711fc7_run_multilabel_230646_inceptionres_v2</td>
+<td>0,282</td>
+<td>0,225
+<tr>
+</tr><tr>
+<td>Holmes Run 1</td>
+<td>44a0573d-57a5-4330-bbc8-4e495fa5584d_run_multilabel_230646_4850_iter101500</td>
+<td>0,248</td>
+<td>0,222
+<tr>
+</tr><tr>
+<td>CMP Run 7</td>
+<td>506e467a-e71c-4fcb-970e-8473446075aa_1ensemble_10_sum_uniform_prior</td>
+<td>0,085</td>
+<td>0,078
+<tr>
+</tr><tr>
+<td>CMP Run 2</td>
+<td>c76bec52-f36a-4a1d-a81d-83d89e69ac79_ensemble_5_sum</td>
+<td>0,077</td>
+<td>0,061
+<tr>
+</tr><tr>
+<td>CMP Run 6</td>
+<td>60293483-f686-40b5-96bd-e74fa7cbfcb5_1ensemble_10_sum</td>
+<td>0,068</td>
+<td>0,057
+<tr>
+</tr><tr>
+<td>CMP Run 1</td>
+<td>8f3ca4e6-8ef0-4caa-89dd-17a52b5021bf_ensemble_4_sum</td>
+<td>0,068</td>
+<td>0,069
+<tr>
+</tr><tr>
+<td>CMP Run 3</td>
+<td>ca5dba75-d751-4a03-9d61-e39cc17286b4_ensemble_5_sum_uniform_prior</td>
+<td>0,068</td>
+<td>0,066
+<tr>
+</tr><tr>
+<td>CMP Run 4</td>
+<td>a4e2e0a4-3508-45cb-bc73-2ca56babe832_ensemble_5_sum_map_prior</td>
+<td>0,060</td>
+<td>0,053
+<tr>
+</tr><tr>
+<td>MRIM Run 1</td>
+<td>e72917e4-d038-4f43-9a4f-1ce6c5f63e7b_run_avg_max_1</td>
+<td>0,043</td>
+<td>0,042
+<tr>
+</tr><tr>
+<td>MRIM Run 8</td>
+<td>47f77d8d-c6cd-4277-aae9-876e5573420d_run_max_avg_05</td>
+<td>0,034</td>
+<td>0,046
+<tr>
+</tr><tr>
+<td>MRIM Run 7</td>
+<td>725e44e3-cd14-42fc-8aba-58178fcc75ba_run_avg_avg_05</td>
+<td>0,026</td>
+<td>0,042
+<tr>
+</tr><tr>
+<td>datvo06 Run 1</td>
+<td>7ae276a3-8f75-4fb5-b516-151dcad3dd3a_run</td>
+<td>0,026</td>
+<td>0,043
+<tr>
+</tr><tr>
+<td>CMP Run 5</td>
+<td>bfa3f20a-945a-4fb2-ae38-284ef0cf10bd_ensemble_5_sum_mle_prior</td>
+<td>0,026</td>
+<td>0,054
+<tr>
+</tr><tr>
+<td>MRIM Run 10</td>
+<td>f9de7751-3a4c-48e2-b272-823be8512745_run_final</td>
+<td>0,026</td>
+<td>0,034
+<tr>
+</tr><tr>
+<td>MRIM Run 5</td>
+<td>497f4958-a5e8-4e06-ad19-0bcf29516d28_run_avg_avg_025</td>
+<td>0,017</td>
+<td>0,036
+<tr>
+</tr><tr>
+<td>MRIM Run 3</td>
+<td>571ed543-96c0-4cae-9ba2-23108f3c358a_run_avg_max_05</td>
+<td>0,017</td>
+<td>0,030
+<tr>
+</tr><tr>
+<td>MRIM Run 2</td>
+<td>763e921f-e397-44cd-87d1-5415b834959d_run_avg_avg_025</td>
+<td>0,017</td>
+<td>0,036
+<tr>
+</tr><tr>
+<td>MRIM Run 6</td>
+<td>89025713-abdd-4960-a657-fbd3815c4551_run_max_max_025</td>
+<td>0,017</td>
+<td>0,028
+<tr>
+</tr><tr>
+<td>MRIM Run 9</td>
+<td>c723c2a2-0b22-4d0d-be0c-95fbf0f9b3d9_run_max_max_05</td>
+<td>0,017</td>
+<td>0,031
+<tr>
+</tr><tr>
+<td>MRIM Run 4</td>
+<td>d8d4f57d-cbb5-4441-be87-2a565b1133a9_run_avg_max_025</td>
+<td>0,009</td>
+<td>0,027
+<tr>
+</tr><tr>
+<td>MLRG_SSN Run 1</td>
+<td>0338a444-4279-4251-a7cc-680fc32b88a8_submission</td>
+<td>0,000</td>
+<td>0,000
+<tr>
+</tr><tr>
+<td>Leowin Run 1</td>
+<td>4149b55a-6b52-4346-a5ec-9d561f18c4f3_test_updated</td>
+<td>0,000</td>
+<td>0,000
+<tr>
+</tr><tr>
+<td>MLRG_SSN Run 2</td>
+<td>4ce98d47-4c98-466f-8b8c-42926841ec40_sub_resnet_50_try</td>
+<td>0,000</td>
+<td>0,000
+<tr>
+</tr><tr>
+<td>MLRG_SSN Run 3</td>
+<td>63f5d4cc-627b-4bdc-a94c-2b600b0918fd_sub_resnet_50_all</td>
+<td>0,000</td>
+<td>0,012
+<tr>
+</tr><tr>
+<td>Leowin Run 2</td>
+<td>9d2a0e45-1766-40ae-838f-0546bd58b219_test_updated</td>
+<td>0,000</td>
+<td>0,000
+<tr>
+</tr><tr>
+<td>Expert 1</td>
+<td>Expert_1.csv</td>
+<td>0,675</td>
+<td>-
+<tr>
+</tr><tr>
+<td>Expert 2</td>
+<td>Expert_2.csv</td>
+<td>0,598</td>
+<td>-
+<tr>
+</tr><tr>
+<td>Expert 3</td>
+<td>Expert_3.csv</td>
+<td>0,376</td>
+<td>-
+<tr>
+</tr><tr>
+<td>Expert 4</td>
+<td>Expert_4.csv</td>
+<td>0,325</td>
+<td>-
+<tr>
+</tr><tr>
+<td>Expert 5</td>
+<td>Expert_5.csv</td>
+<td>0,154</td>
+<td>-</td>
+<td>-
+<tr>
+</tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></table></div>
+<p>The following figure reports the comparison of the Top-1 accuracy between the "machines" and 5 human experts of the Amazonian and French Guina flora.<br/>
+<br/><br/>
+<img alt="plantclef2019resultsmanvsmachine" loading="lazy" src="../files/5fef63bb9f-graph_top_1_vs_expert_70.png"/></p>
+<p><br/> </p>
+<h3 id="section-7">Complementary results</h3>
+<p>Complementary to the main metric, the next table and figures report the results according to different metrics (Top-3, Top-5, Mean Reciprocal Rank) :<br/>
+ - the Top-3 accuracy allows a fair comparison between the machines and the experts. The humans could propose up to three species per plant while machines could propose up to one hundred. In spite of this the Top-5 accuracy is reported for both human experts and machine<br/>
+ - as a reminder the Mean Reciprocal Rank (MRR) is a statistic measure for evaluating any process that produces a list of possible responses to a sample of queries ordered by probability of correctness. The reciprocal rank of a query response is the multiplicative inverse of the rank of the first correct answer. The MRR is the average of the reciprocal ranks for the whole test set:<br/><br/>
+<a href="https://wikimedia.org/api/rest_v1/media/math/render/svg/d16e3616105fd3cbad78fa61e2f60c6abb458e26">MRR formula</a><br/>
+<br/>where |Q| is the total number of plant occurrences in the test set.</p>
+<div class="scroll-table" tabindex="0"><table>
+<tr>
+<th>Team run</th>
+<th>Top1 (test set identified by experts)</th>
+<th>Top1 (whole test set)</th>
+<th>Top3 (test set identified by experts)</th>
+<th>Top5 (test set identified by experts)</th>
+<th>Top5 (whole test set)</th>
+<th>MRR (test set identified by experts)</th>
+<th>MRR (whole test set)</th>
+</tr><tr>
+</tr><tr>
+<td>Holmes Run 2</td>
+<td>0,316</td>
+<td>0,247</td>
+<td>0,376</td>
+<td>0,419</td>
+<td>0,357</td>
+<td>0,362</td>
+<td>0,298
+<tr>
+</tr><tr>
+<td>Holmes Run 3</td>
+<td>0,282</td>
+<td>0,225</td>
+<td>0,359</td>
+<td>0,376</td>
+<td>0,321</td>
+<td>0,329</td>
+<td>0,274
+<tr>
+</tr><tr>
+<td>Holmes Run 1</td>
+<td>0,248</td>
+<td>0,222</td>
+<td>0,325</td>
+<td>0,368</td>
+<td>0,325</td>
+<td>0,302</td>
+<td>0,269
+<tr>
+</tr><tr>
+<td>CMP Run 7</td>
+<td>0,085</td>
+<td>0,078</td>
+<td>0,145</td>
+<td>0,197</td>
+<td>0,168</td>
+<td>0,124</td>
+<td>0,111
+<tr>
+</tr><tr>
+<td>CMP Run 2</td>
+<td>0,077</td>
+<td>0,061</td>
+<td>0,145</td>
+<td>0,188</td>
+<td>0,162</td>
+<td>0,117</td>
+<td>0,097
+<tr>
+</tr><tr>
+<td>CMP Run 6</td>
+<td>0,068</td>
+<td>0,057</td>
+<td>0,154</td>
+<td>0,188</td>
+<td>0,163</td>
+<td>0,112</td>
+<td>0,096
+<tr>
+</tr><tr>
+<td>CMP Run 1</td>
+<td>0,068</td>
+<td>0,069</td>
+<td>0,145</td>
+<td>0,171</td>
+<td>0,158</td>
+<td>0,107</td>
+<td>0,099
+<tr>
+</tr><tr>
+<td>CMP Run 3</td>
+<td>0,068</td>
+<td>0,066</td>
+<td>0,128</td>
+<td>0,188</td>
+<td>0,156</td>
+<td>0,110</td>
+<td>0,099
+<tr>
+</tr><tr>
+<td>CMP Run 4</td>
+<td>0,060</td>
+<td>0,053</td>
+<td>0,128</td>
+<td>0,162</td>
+<td>0,160</td>
+<td>0,097</td>
+<td>0,090
+<tr>
+</tr><tr>
+<td>MRIM Run 1</td>
+<td>0,043</td>
+<td>0,042</td>
+<td>0,051</td>
+<td>0,060</td>
+<td>0,088</td>
+<td>0,055</td>
+<td>0,063
+<tr>
+</tr><tr>
+<td>MRIM Run 8</td>
+<td>0,034</td>
+<td>0,046</td>
+<td>0,068</td>
+<td>0,103</td>
+<td>0,102</td>
+<td>0,057</td>
+<td>0,068
+<tr>
+</tr><tr>
+<td>MRIM Run 7</td>
+<td>0,026</td>
+<td>0,042</td>
+<td>0,085</td>
+<td>0,094</td>
+<td>0,096</td>
+<td>0,053</td>
+<td>0,065
+<tr>
+</tr><tr>
+<td>datvo06 Run 1</td>
+<td>0,026</td>
+<td>0,043</td>
+<td>0,051</td>
+<td>0,060</td>
+<td>0,086</td>
+<td>0,041</td>
+<td>0,061
+<tr>
+</tr><tr>
+<td>CMP Run 5</td>
+<td>0,026</td>
+<td>0,054</td>
+<td>0,085</td>
+<td>0,085</td>
+<td>0,119</td>
+<td>0,050</td>
+<td>0,078
+<tr>
+</tr><tr>
+<td>MRIM Run 10</td>
+<td>0,026</td>
+<td>0,034</td>
+<td>0,068</td>
+<td>0,068</td>
+<td>0,085</td>
+<td>0,047</td>
+<td>0,057
+<tr>
+</tr><tr>
+<td>MRIM Run 5</td>
+<td>0,017</td>
+<td>0,036</td>
+<td>0,043</td>
+<td>0,077</td>
+<td>0,082</td>
+<td>0,039</td>
+<td>0,058
+<tr>
+</tr><tr>
+<td>MRIM Run 3</td>
+<td>0,017</td>
+<td>0,030</td>
+<td>0,060</td>
+<td>0,077</td>
+<td>0,088</td>
+<td>0,043</td>
+<td>0,054
+<tr>
+</tr><tr>
+<td>MRIM Run 2</td>
+<td>0,017</td>
+<td>0,036</td>
+<td>0,043</td>
+<td>0,077</td>
+<td>0,082</td>
+<td>0,039</td>
+<td>0,058
+<tr>
+</tr><tr>
+<td>MRIM Run 6</td>
+<td>0,017</td>
+<td>0,028</td>
+<td>0,051</td>
+<td>0,077</td>
+<td>0,078</td>
+<td>0,037</td>
+<td>0,049
+<tr>
+</tr><tr>
+<td>MRIM Run 9</td>
+<td>0,017</td>
+<td>0,031</td>
+<td>0,043</td>
+<td>0,068</td>
+<td>0,088</td>
+<td>0,039</td>
+<td>0,055
+<tr>
+</tr><tr>
+<td>MRIM Run 4</td>
+<td>0,009</td>
+<td>0,027</td>
+<td>0,060</td>
+<td>0,077</td>
+<td>0,077</td>
+<td>0,038</td>
+<td>0,049
+<tr>
+</tr><tr>
+<td>MLRG_SSN Run 1</td>
+<td>0,000</td>
+<td>0,000</td>
+<td>0,000</td>
+<td>0,000</td>
+<td>0,000</td>
+<td>0,000</td>
+<td>0,000
+<tr>
+</tr><tr>
+<td>Leowin Run 1</td>
+<td>0,000</td>
+<td>0,000</td>
+<td>0,000</td>
+<td>0,000</td>
+<td>0,001</td>
+<td>0,000</td>
+<td>0,000
+<tr>
+</tr><tr>
+<td>MLRG_SSN Run 2</td>
+<td>0,000</td>
+<td>0,000</td>
+<td>0,000</td>
+<td>0,000</td>
+<td>0,000</td>
+<td>0,000</td>
+<td>0,000
+<tr>
+</tr><tr>
+<td>MLRG_SSN Run 3</td>
+<td>0,000</td>
+<td>0,012</td>
+<td>0,000</td>
+<td>0,009</td>
+<td>0,027</td>
+<td>0,004</td>
+<td>0,021</td>
+<td>-
+<tr>
+</tr><tr>
+<td>Leowin Run 2</td>
+<td>0,000</td>
+<td>0,000</td>
+<td>0,000</td>
+<td>0,000</td>
+<td>0,001</td>
+<td>0,000</td>
+<td>0,000</td>
+<td>-
+<tr>
+</tr><tr>
+<td>Expert 1</td>
+<td>0,675</td>
+<td>-</td>
+<td>684</td>
+<td>0,684</td>
+<td>-</td>
+<td>0,679</td>
+<td>-
+<tr>
+</tr><tr>
+<td>Expert 2</td>
+<td>0,598</td>
+<td>-</td>
+<td>0,607</td>
+<td>0,607</td>
+<td>-</td>
+<td>0,603</td>
+<td>-
+<tr>
+</tr><tr>
+<td>Expert 3</td>
+<td>0,376</td>
+<td>-</td>
+<td>0,402</td>
+<td>0,684</td>
+<td>-</td>
+<td>0,402</td>
+<td>-
+<tr>
+</tr><tr>
+<td>Expert 4</td>
+<td>0,325</td>
+<td>-</td>
+<td>0,530</td>
+<td>0,530</td>
+<td>-</td>
+<td>0,425</td>
+<td>-
+<tr>
+</tr><tr>
+<td>Expert 5</td>
+<td>0,154</td>
+<td>-</td>
+<td>0,154</td>
+<td>0,154</td>
+<td>-</td>
+<td>0,154</td>
+<td>-
+<tr>
+</tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></table></div>
+<p><br/><br/>
+The graphs below report the "machines" results only with the 3 different metrics :<br/>
+<a href="../files/169727806d-graph_top_1_all_vs_testset_identified_by_experts.png"><img alt="plantclef2019resultstop1" loading="lazy" src="../files/169727806d-graph_top_1_all_vs_testset_identified_by_experts.png"/></a><a href="../files/aa97426561-graph_top_5_all_vs_testset_identified_by_experts.png"><img alt="plantclef2019resultstop5" loading="lazy" src="../files/aa97426561-graph_top_5_all_vs_testset_identified_by_experts.png"/></a><a href="../files/d808a8b1a2-graph_mrr_all_vs_testset_identified_by_experts.png"><img alt="plantclef2019resultsmrr" loading="lazy" src="../files/d808a8b1a2-graph_mrr_all_vs_testset_identified_by_experts.png"/><br/>
+<br/> </a></p>
+<p><br/><br/>
+The graphs below report the results of "machines" vs the humain experts according to the Top-1, Top-3 and Top-5 accuracies:<br/>
+<a href="../files/7255e51136-graph_top_1_vs_expert.png"><img alt="plantclef2019resultsmanvsmachinetop1" loading="lazy" src="../files/7255e51136-graph_top_1_vs_expert.png"/></a><a href="../files/68fd39b05d-graph_top_3_vs_expert.png"><img alt="plantclef2019resultsmanvsmachinetop5" loading="lazy" src="../files/68fd39b05d-graph_top_3_vs_expert.png"/></a><a href="../files/f8f865c641-graph_top_5_vs_expert.png"><img alt="plantclef2019resultsmanvsmachinemrr" loading="lazy" src="../files/f8f865c641-graph_top_5_vs_expert.png"/></a></p>
+<p><br/> </p>
+<h3 id="section-8">Late submission out of the official evaluation campaign</h3>
+<p>The CMP team encountered a bug when creating the run files. Here are the results that the team could have obtained with their methods explained in their working note. Officially the Holmes team remains the winning team of the challenge.<br/>
+<a href="../files/a6fb91c115-graph_top_1_all_vs_testset_identified_by_experts_0.png"><img alt="erratum1" loading="lazy" src="../files/a6fb91c115-graph_top_1_all_vs_testset_identified_by_experts_0.png"/></a><a href="../files/277cc01b31-graph_top_1_vs_expert_70_0.png"><img alt="erratum2" loading="lazy" src="../files/277cc01b31-graph_top_1_vs_expert_70_0.png"/></a></p></div>
+<h2 id="uploads">Attachments</h2><div class="resource-links"><a href="../files/c9d8dc26e6-fakerun.txt">fakerun.txt <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/5fef63bb9f-graph_top_1_vs_expert_70.png">graph_top_1_vs_expert_70.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/7255e51136-graph_top_1_vs_expert.png">graph_top_1_vs_expert.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/bc97c76c8a-graph_top_1_all_vs_testset_identified_by_experts_35_0.png">graph_top_1_all_vs_testset_identified_by_experts_35.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/169727806d-graph_top_1_all_vs_testset_identified_by_experts.png">graph_top_1_all_vs_testset_identified_by_experts.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/aa97426561-graph_top_5_all_vs_testset_identified_by_experts.png">graph_top_5_all_vs_testset_identified_by_experts.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/d808a8b1a2-graph_mrr_all_vs_testset_identified_by_experts.png">graph_mrr_all_vs_testset_identified_by_experts.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/68fd39b05d-graph_top_3_vs_expert.png">graph_top_3_vs_expert.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/f8f865c641-graph_top_5_vs_expert.png">graph_top_5_vs_expert.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/277cc01b31-graph_top_1_vs_expert_70_0.png">graph_top_1_vs_expert_70.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/a6fb91c115-graph_top_1_all_vs_testset_identified_by_experts_0.png">graph_top_1_all_vs_testset_identified_by_experts.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/065973b54e-amazonian.jpg20200109-16-uwwqq.jpg">amazonian.jpg20200109-16-uwwqq.jpg <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></div>
+</article>
+</div>
+<div class="wrap adjacent" role="navigation" aria-label="Adjacent editions">
+<a href="../2018/index.html">← LifeCLEF 2018</a>
+<a href="../2020/index.html">LifeCLEF 2020 →</a>
+</div></main>
+<footer><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/mark.svg" width="38" height="38" alt="">LifeCLEF</a> <a href="../../publications.html">Publications</a> <a href="https://www.imageclef.org/LifeCLEF2027">Original LifeCLEF site <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="#main">Back to top ↑</a></div></footer>
+</body></html>

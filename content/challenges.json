@@ -1,0 +1,32 @@
+[
+  {
+    "id": "animal", "name": "AnimalCLEF", "type": "Images",
+    "summary": "Recognize individual animals across photographs.",
+    "question": "Can a model tell when two photographs show the same animal?",
+    "description": "Tracking individuals helps ecologists estimate population sizes and study movement. The discovery task groups photographs by individual, including animals that have never appeared in a reference catalogue. Changes in pose, lighting and age can make two images of the same animal look very different."
+  },
+  {
+    "id": "bird", "name": "BirdCLEF+", "type": "Audio",
+    "summary": "Identify species in natural soundscape recordings.",
+    "question": "Which species can you hear in a soundscape?",
+    "description": "Recorders can monitor a habitat for weeks, capturing far more sound than people can review by ear. Models must pick out calls from multiple species, even when they overlap or are partly masked by rain, wind and distant noise."
+  },
+  {
+    "id": "marine", "name": "FathomNetCLEF", "type": "Images",
+    "summary": "Detect marine life in partially labeled underwater images.",
+    "question": "How do you find marine organisms when only some have labels?",
+    "description": "Underwater photographs often contain more organisms than experts have annotated. A blank region might contain an animal or just open water. The positive–unlabeled detection task asks models to locate and classify marine life while accounting for these missing labels."
+  },
+  {
+    "id": "pest", "name": "PestCLEF", "type": "Text",
+    "summary": "Extract information about plant pests from news articles.",
+    "question": "Can news reports help track plant pests?",
+    "description": "Reports of crop damage can reveal where pests are spreading and which plants they affect. The task turns unstructured text into a knowledge graph by identifying entities such as pests, hosts and locations and extracting the relationships between them."
+  },
+  {
+    "id": "plant", "name": "PlantCLEF", "type": "Images",
+    "summary": "Identify plant species growing together in vegetation plots.",
+    "question": "How many species can you recognize in one vegetation plot?",
+    "description": "A photograph of a survey plot can show dozens of plants at once. Leaves overlap, flowers may be absent and some species occupy just a few pixels. The task is to predict the set of species present in each plot image."
+  }
+]

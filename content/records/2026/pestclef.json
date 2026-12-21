@@ -1,0 +1,44 @@
+{
+  "source": "https://www.imageclef.org/PestCLEF2026",
+  "name": "PestCLEF",
+  "sections": [
+    [
+      "section-1",
+      "Knowledge Graph Extraction on Plant Pests from Web Documents"
+    ],
+    [
+      "section-2",
+      "Schedule"
+    ],
+    [
+      "section-3",
+      "Motivation"
+    ],
+    [
+      "section-4",
+      "Task description"
+    ],
+    [
+      "section-5",
+      "Dataset description"
+    ],
+    [
+      "section-6",
+      "Participation requirements"
+    ],
+    [
+      "section-7",
+      "Publication track"
+    ],
+    [
+      "section-8",
+      "Organizers"
+    ],
+    [
+      "section-9",
+      "Acknowledgements"
+    ]
+  ],
+  "uploads": [],
+  "html": "<h3 id=\"section-1\">Knowledge Graph Extraction on Plant Pests from Web Documents</h3>\n<h3 id=\"section-2\">\n\tSchedule<br/>\n</h3>\n<ul>\n<li><strong>17 November 2025</strong>: Registration opens for all LifeCLEF challenges <a href=\"https://clef-labs-registration.dipintra.it/registrationForm.php\">(registration is free of charge)</a></li>\n<li><strong>1 February 2026:</strong> Competition Start</li>\n<li><strong>23 April 2026:</strong> Registration closes for all LifeCLEF challenges</li>\n<li><strong>7 May 2026:</strong> Competition Deadline</li>\n<li><strong>28 May 2026:</strong> Deadline for submission of working note papers by participants (CEUR-WS proceedings)</li>\n<li><strong>30 June 2026:</strong> Notification of acceptance of working note papers (CEUR-WS proceedings)</li>\n<li><strong>6 July 2026:</strong> Camera-ready deadline for working note papers</li>\n<li><strong>21–24 September 2026:</strong> CLEF 2026, Jena – Germany</li>\n</ul>\n<p><em>All deadlines are at 11:59 PM CET on a corresponding day unless otherwise noted. The competition organizers reserve the right to update the contest timeline if they deem it necessary.</em></p>\n<h3 id=\"section-3\">Motivation</h3>\n<p>Understanding and monitoring crop disease transmission is vital for food security, economic stability, and environmental sustainability. However, knowledge about plant diseases and their pest agents, occurrences and insect vectors is fragmented across diverse sources and expressed using varying vocabularies. This creates a need for standardization to enable large-scale data integration and analysis. PestCLEF aims to promote the development of accurate models to extract crop disease knowledge from documents, supporting cross-disciplinary research and improving epidemiological monitoring systems.</p>\n<h3 id=\"section-4\">Task description</h3>\n<p>The task is a knowledge graph extraction task and is framed as a document-level relation extraction problem. Relations reflect ecological interactions and events involving entities such as Host, Pest, Disease, Vector, and Location. The exact grounding of the entities on the text is not required.</p>\n<p>Submissions will be evaluated using standard Information Extraction metrics such as the F-Score.</p>\n<p><strong>More information is available on the <a href=\"https://www.kaggle.com/competitions/pest-clef-2026\">Kaggle competition platform</a></strong></p>\n<h3 id=\"section-5\">Dataset description</h3>\n<p>The task uses the EPOP dataset, which contains 247 web documents focusing on 20 monitored pests. The documents are annotated with named entities, normalizations, binary relations, and n-ary relations. The annotation was carried out by a team of 30 plant disease and NLP experts following the state-of-the-art annotation methodology. The annotation guidelines and the datasets are already <a href=\"https://doi.org/10.57745/ZDNOGF\">publicly available</a>, the test set annotation remains undisclosed.</p>\n<p><strong>More information about the dataset is available on the <a href=\"https://www.kaggle.com/competitions/pest-clef-2026\">Kaggle competition platform</a></strong></p>\n<h3 id=\"section-6\">Participation requirements</h3>\n<ul>\n<li> 1. Subscribe to CLEF (PestCLEF task of the LifeCLEF lab) by filling this <a href=\"https://clef-labs-registration.dipintra.it/registrationForm.php\"> form</a> </li>\n<li> 2. Go to the <a href=\"https://www.kaggle.com/competitions/pest-clef-2026\">Kaggle PestCLEF 2026 challenge page</a> and compete</li>\n</ul>\n<h3 id=\"section-7\">Publication track</h3>\n<p>All registered participants are encouraged to submit a working-note paper to peer-reviewed LifeCLEF proceedings (CEUR-WS) after the competition ends.<br/>\nThis paper must provide sufficient information to reproduce the final submitted runs.</p>\n<p><b>Only participants who submitted a working-note paper will be part of the officially published ranking used for scientific communication.</b></p>\n<p>The results of the campaign appear in the working notes proceedings published by CEUR Workshop Proceedings (<a href=\"http://www.CEUR-WS.org\">CEUR-WS.org</a>).<br/>\nSelected contributions among the participants will be invited for publication in the Springer Lecture Notes in Computer Science (LNCS) the following year.</p>\n<h3 id=\"section-8\">Organizers</h3>\n<ul>\n<li>Robert Bossy, INRAE / Paris-Saclay University, France, <a href=\"mailto:robert.bossy@inrae.fr\">robert.bossy@inrae.fr</a></li>\n<li>Claire Nédellec, INRAE / Paris-Saclay University, France, <a href=\"mailto:claire.nedellec@inrae.fr\">claire.nedellec@inrae.fr</a></li>\n<li>Louise Deléger, INRAE / Paris-Saclay University, France, <a href=\"mailto:louise.deleger@inrae.fr\">louise.deleger@inrae.fr</a></li>\n<li>Marine Courtin, INRAE / Paris-Saclay University, France, <a href=\"mailto:marine.courtin@inrae.fr\">marine.courtin@inrae.fr</a></li>\n</ul>\n<h3 id=\"section-9\">Acknowledgements</h3>\n<p>This project has received funding from the French National Research Agency (ANR) under the grant agreement 20-PCPA-0002 (BEYOND project).</p>"
+}

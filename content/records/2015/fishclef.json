@@ -1,0 +1,109 @@
+{
+  "source": "https://www.imageclef.org/lifeclef/2015/fish",
+  "name": "FishCLEF",
+  "sections": [
+    [
+      "section-1",
+      "Results publication"
+    ],
+    [
+      "section-2",
+      "Context"
+    ],
+    [
+      "section-3",
+      "Task Description"
+    ],
+    [
+      "section-4",
+      "Fish species"
+    ],
+    [
+      "section-5",
+      "Training data"
+    ],
+    [
+      "section-6",
+      "Test data"
+    ],
+    [
+      "section-7",
+      "Run Format"
+    ],
+    [
+      "section-8",
+      "Metrics"
+    ],
+    [
+      "section-9",
+      "Results"
+    ],
+    [
+      "section-10",
+      "Working notes"
+    ],
+    [
+      "section-11",
+      "How to register for the task"
+    ],
+    [
+      "section-12",
+      "Contacts"
+    ]
+  ],
+  "uploads": [
+    {
+      "label": "Immagine1.png",
+      "href": "../files/dd95ff0159-Immagine1.png"
+    },
+    {
+      "label": "xml.png",
+      "href": "../files/e77eb4473c-xml_2.png"
+    },
+    {
+      "label": "Team_run1.txt",
+      "href": "../files/8f007389f1-Team_run1.txt"
+    },
+    {
+      "label": "occurences.png",
+      "href": "../files/91825116c6-occurences_0.png"
+    },
+    {
+      "label": "counting.png",
+      "href": "../files/22ea2a31ae-counting.png"
+    },
+    {
+      "label": "precision.png",
+      "href": "../files/0033f65140-precision.png"
+    },
+    {
+      "label": "NCS.png",
+      "href": "../files/ad9df83f9f-NCS.png"
+    },
+    {
+      "label": "Pr.png",
+      "href": "../files/eb39987b5b-Pr.png"
+    },
+    {
+      "label": "CS.png",
+      "href": "../files/7065cdd4d8-CS.png"
+    },
+    {
+      "label": "detailed.png",
+      "href": "../files/b305057490-detailed.png"
+    },
+    {
+      "label": "NCS_species.png",
+      "href": "../files/47c0126986-NCS_species.png"
+    },
+    {
+      "label": "NCS_values.png",
+      "href": "../files/7b8877ea7c-NCS_values.png"
+    },
+    {
+      "label": "fish.png",
+      "href": "../files/d4da059c74-fish_0.png"
+    }
+  ],
+  "html": "<p><img alt=\"banniere\" loading=\"lazy\" src=\"../files/dd95ff0159-Immagine1.png\"/></p>\n<h3 id=\"section-1\">Results publication</h3>\n<p>The LNCS lab overview paper summarizing the results of all LifeCLEF 2015 tasks is available here <a href=\"http://publications.hevs.ch/index.php/attachments/single/931\">HERE (pdf)</a>. Individual working notes of the participants can be found within <a href=\"http://ceur-ws.org/Vol-1391/\">CLEF 2015 CEUR-WS</a> proceedings.  </p>\n<h3 id=\"section-2\"> Context </h3>\n<p>Underwater video and imaging systems are used increasingly in a range of monitoring or exploratory applications, in particular for biological (e.g. benthic community structure, habitat classification), fisheries (e.g. stock assessment, species richness), geological (e.g. seabed type, mineral deposits) and physical surveys (e.g. pipelines, cables, oil industry infrastructure). Their use has benefitted from the increasing miniaturisation and cost-effectiveness of submersible ROVs (remotely operated vehicles) and advances in underwater digital video. These technologies have revolutionised our ability to capture high-resolution images in challenging aquatic environments and are also greatly improving our ability to effectively manage natural resources, increasing our competitiveness and reducing operational risk in industries that operate in both marine and freshwater systems. Despite these advances in data collection technologies, the analysis of video data usually requires very time-consuming and expensive input by human observers. This is particularly true for ecological and fishery video data, which often require laborious visual analysis. This analytical \"bottleneck\" greatly restricts the use of these otherwise powerful video technologies and demands effective methods for automatic content analysis to enable proactive provision of analytical information.</p>\n<h3 id=\"section-3\"> Task Description </h3>\n<p>The dataset for the video-based fish identification task will be released in two times: the participants will first have access to the training set and a few months later, they will be provided with the testing set. The goal is to automatically count fish per species in video segments (e.g., video X contains N1 instances of fish of species 1, ..., Nn instances of fish species N). </p>\n<h3 id=\"section-4\"> Fish species </h3>\n<p>The 15 considered fish species for this task are:</p>\n<p>Abudefduf Vaigiensis\t<a href=\"http://www.fishbase.us/summary/6630\">http://www.fishbase.us/summary/6630</a><br/>\nAcanthurus Nigrofuscus\t<a href=\"http://fishbase.sinica.edu.tw/summary/4739\">http://fishbase.sinica.edu.tw/summary/4739</a><br/>\nAmphiprion Clarkii\t<a href=\"http://www.fishbase.org/summary/5448\">http://www.fishbase.org/summary/5448</a><br/>\nChaetodon Speculum\t<a href=\"http://www.fishbase.org/summary/5576\">http://www.fishbase.org/summary/5576</a><br/>\nChaetodon Trifascialis\t<a href=\"http://www.fishbase.org/summary/5578\">http://www.fishbase.org/summary/5578</a><br/>\nChromis Chrysura\t<a href=\"http://www.fishbase.org/summary/Chromis-chrysura.html\">http://www.fishbase.org/summary/Chromis-chrysura.html</a><br/>\nDascyllus Aruanus\t<a href=\"http://www.fishbase.org/summary/5110\">http://www.fishbase.org/summary/5110</a><br/>\nHemigymnus Melapterus\t<a href=\"http://www.fishbase.us/summary/5636\">http://www.fishbase.us/summary/5636</a><br/>\nMyripristis Kuntee\t<a href=\"http://www.fishbase.org/summary/7306\">http://www.fishbase.org/summary/7306</a><br/>\nNeoglyphidodon Nigroris\t<a href=\"http://www.fishbase.org/summary/5708\">http://www.fishbase.org/summary/5708</a><br/>\nPlectrogly-Phidodon Dickii\t<a href=\"http://www.fishbase.org/summary/5709\">http://www.fishbase.org/summary/5709</a><br/>\nZebrasoma Scopas\t<a href=\"http://www.fishbase.org/summary/Zebrasoma-scopas.html\">http://www.fishbase.org/summary/Zebrasoma-scopas.html</a></p>\n<h3 id=\"section-5\"> Training data </h3>\n<p>The training dataset consists of 20 videos manually annotated, a list of fish species (15) and for each species, a set of sample images to support the learning of fish appearance models. </p>\n<p>Each video is manually labelled and agreed by two expert annotators and the ground truth consists of a set of bounding boxes (one for each instance of the given fish species list) together with the fish species. In total the training dataset contains more than 9000 annotations (bounding boxes + species) and more than 20000 sample images. However, it is not a statistical significant estimation of the test dataset rather its purpose is as a familiarization pack for designing the identification methods.<br/>\nThe dataset is unbalanced in the number of instances of fish species: for instance it contains 3165 instances of \"Dascyllus Reticulates\" and only 72 instances of \"Zebrasoma Scopas\". This was done not to favour nonparametric methods against model-based methods.</p>\n<p>For each considered fish species, its <a href=\"https://www.fishbase.org\">fishbase.org </a> link is also given. In the fishbase webpage, participants can find more detailed information about fish species including also high quality images. Please check the xls file provided in the training dataset archive. </p>\n<p>In order to make the identification process independent from tracking, temporal information has not be exploited. This means that the annotators only labelled fish for which the species was clearly identifiable, i.e., if at frame t the species of fish A is not clear, it was not labelled, no matter if the same fish was in the previous frame (t-1).</p>\n<p>Each video is accompanied by an xml file (UTF-8 encoded) that contains instances of the provided list species. Each XML file is named with the same name of the corresponding labelled video, e.g., “0b21f0579d247c855e05405d3ed805c1#201205251240.xml”. For each video information on the location and the camera recording the video is also given.</p>\n<p>The information is structured as follows:</p>\n<p><img alt=\"banniere\" loading=\"lazy\" src=\"../files/e77eb4473c-xml_2.png\"/></p>\n<h3 id=\"section-6\"> Test data </h3>\n<p>The test set consists of 73 underwater videos. The list of considered fish species is shown above and was released with the training dataset. The number of occurrences per fish species in the ground truth is:</p>\n<p><img alt=\"banniere\" loading=\"lazy\" src=\"../files/91825116c6-occurences_0.png\"/></p>\n<p>Please note that for three fish species there were no occurrences in the test set. Also in some video segments there were no fish.<br/>\nThis was done to test the methods'  capability to reject false positives.  </p>\n<h3 id=\"section-7\"> Run Format </h3>\n<p>The participants must provide a run file named as TeamName_runX.XML where X is the identifier of the run (up to three runs per participant). The run file must must contain all the videos included in the set and for each video the frame where fish have been detected together with the bounding box, contours (optional) and species name (only the most confident species) for each detected fish.  The videos may also contain fish not belonging to one of the 15 considered species, and in that case the run XML file should report \"Unknown\" in the fish_species field.</p>\n<p>Ax example of XML run file is <a href=\"../files/8f007389f1-Team_run1.txt\"> here </a>.</p>\n<h3 id=\"section-8\"> Metrics </h3>\n<p>As scoring functions, we computed:</p>\n<ul>\n<li> The <strong>counting score (CS) </strong> defined as<br/>\n<img alt=\"banniere\" loading=\"lazy\" src=\"../files/22ea2a31ae-counting.png\"/><br/>\nwith d being the difference between the number of occurrences in the run (per species) and the number of occurrences in the ground truth N_gt.\n </li>\n<li> The <strong> precision</strong> defined as<br/>\n<img alt=\"banniere\" loading=\"lazy\" src=\"../files/0033f65140-precision.png\"/><br/>\nwith TP and FP being, respectively, the true positives and the false positives.\n   </li>\n<li> The  <strong>normalised counting score (NCS) </strong> defined as<br/>\n NCS = CS x Pr\n   </li>\n</ul>\n<h3 id=\"section-9\">Results </h3>\n<p>The following charts show, respectively, the average (per video and species) normalized counting score, precision and counting score. </p>\n<p><img alt=\"banniere\" loading=\"lazy\" src=\"../files/ad9df83f9f-NCS.png\"/><br/>\n<img alt=\"banniere\" loading=\"lazy\" src=\"../files/eb39987b5b-Pr.png\"/><br/>\n<img alt=\"banniere\" loading=\"lazy\" src=\"../files/7065cdd4d8-CS.png\"/></p>\n<p>The detailed values are given in the following table.</p>\n<p><img alt=\"banniere\" loading=\"lazy\" src=\"../files/b305057490-detailed.png\"/></p>\n<p>The following figure and table show the normalized counting score per fish species.<br/>\n<img alt=\"banniere\" loading=\"lazy\" src=\"../files/47c0126986-NCS_species.png\"/></p>\n<p><img alt=\"banniere\" loading=\"lazy\" src=\"../files/7b8877ea7c-NCS_values.png\"/></p>\n<p>In cases, there were no occurrences of a given species (see fish species occurrences above) and in the runs no fish were observed of those species, CS = 1 (since d = 0) and we set Pr = 1. This explains why for some species the scores are much higher than for others. </p>\n<h3 id=\"section-10\">Working notes</h3>\n<p>Submitting a working note with the full description of the methods used in each run is mandatory (deadline is May 31st). Any run that could not be reproduced thanks to its description in the working notes might be removed from the official publication of the results. Working notes are published within CEUR-WS proceedings, resulting in an assignment of an individual DOI (URN) and an indexing by many bibliography systems including DBLP. According to the CEUR-WS policies, a light review of the working notes will be conducted by LifeCLEF organizing committee to ensure quality.</p>\n<h3 id=\"section-11\"> How to register for the task </h3>\n<p>LifeCLEF will use the ImageCLEF registration interface. Here you can choose a user name and a password. This registration interface is for example used for the submission of runs. If you already have a login from the former ImageCLEF benchmarks you can migrate it to LifeCLEF 2014 here.</p>\n<h3 id=\"section-12\"> Contacts </h3>\n<p>Concetto Spampinato  (University of Catania, Italy): cspampin[at]dieei[dot]unict[dot]it<br/>\nRobert Bob Fisher  (University of Edinburgh): rbf[at]inf[dot]ed[dot]ac[dot].uk<br/>\nSimone Palazzo  (University of Catania, Italy): simone.palazzo[at]dieei[dot]unict[dot]it</p>"
+}

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Image>
+	<FileName>29300.jpg</FileName>
+	<IndividualPlantId>1883</IndividualPlantId>
+	<Date>16/08/09</Date>
+	<Locality>France - ChÃ¢teauneuf-De-Randon</Locality>
+	<GPSLocality>
+		<Longitude>3.675263</Longitude>
+		<Latitude>44.641705</Latitude>
+	</GPSLocality>
+	<Author>Gregoire Duche</Author>
+	<Organization>Tela Botanica</Organization>
+	<Content>Flower</Content>
+	<ClassId>Epilobium angustifolium</ClassId>
+	<ClassFile>EpilobiumAngustifolium.xml</ClassFile>
+	<Year>ImageCLEF2013</Year>
+</Image>

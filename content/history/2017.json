@@ -1,0 +1,103 @@
+{
+  "year": 2017,
+  "source": "https://www.imageclef.org/LifeCLEF2017",
+  "summary": "The GeoLifeCLEF pilot asked which plants a person might find at a given location. The other challenges explored training from web images, locating calls in soundscapes and identifying marine animals.",
+  "tasks": [
+    {
+      "name": "PlantCLEF",
+      "source": "https://www.imageclef.org/lifeclef/2017/plant",
+      "summary": "Rank species for Pl@ntNet observations. Teams compared trusted Encyclopedia of Life images with noisier images collected through web searches.",
+      "dataset": "Both training collections targeted the same 10,000 plant species. The test observations came from Pl@ntNet mobile users.",
+      "metric": "Mean reciprocal rank of the correct species across observations.",
+      "results": "MarioTsaBerlin Run 4 scored 0.92 mean reciprocal rank. Eight groups submitted 29 runs.",
+      "resources": [
+        {
+          "label": "Task overview paper",
+          "url": "http://ceur-ws.org/Vol-1866/invited_paper_9.pdf"
+        },
+        {
+          "label": "Training packages",
+          "url": "https://lab.plantnet.org/LifeCLEF/PlantCLEF2017/TrainPackages/"
+        },
+        {
+          "label": "Test data",
+          "url": "https://lab.plantnet.org/LifeCLEF/PlantCLEF2017/TestPackage/PlantCLEF2017Test.tar.gz"
+        },
+        {
+          "label": "Final package",
+          "url": "https://lab.plantnet.org/LifeCLEF/PlantCLEF2017/FinalPackage/PlantCLEF2017FinalPackage.tar.gz"
+        }
+      ]
+    },
+    {
+      "name": "BirdCLEF",
+      "source": "https://www.imageclef.org/lifeclef/2017/bird",
+      "summary": "Identify audible birds and predict when they call in newly annotated soundscapes. The traditional recordings required a single ranked list for the entire file.",
+      "dataset": "The expanded Xeno-canto training set covered 1,500 species in 36,496 South American recordings.",
+      "metric": "Mean average precision per five-second segment for time-coded soundscapes and per recording for the traditional task.",
+      "results": "DYNI UTLN Run 1 scored 0.288 mAP on time-coded soundscapes and 0.616 on traditional recordings including background species.",
+      "resources": [
+        {
+          "label": "Task overview paper",
+          "url": "http://ceur-ws.org/Vol-1866/invited_paper_8.pdf"
+        },
+        {
+          "label": "DYNI UTLN system paper",
+          "url": "http://ceur-ws.org/Vol-1866/paper_177.pdf"
+        },
+        {
+          "label": "Multimodal system paper",
+          "url": "http://ceur-ws.org/Vol-1866/paper_179.pdf"
+        },
+        {
+          "label": "Convolutional network paper",
+          "url": "http://ceur-ws.org/Vol-1866/paper_143.pdf"
+        }
+      ]
+    },
+    {
+      "name": "SeaCLEF",
+      "source": "https://www.imageclef.org/lifeclef/2017/sea",
+      "summary": "Count coral reef fish, detect frames containing salmon near a turbine, rank marine species from weakly labeled images and match individual whales by their tail flukes.",
+      "dataset": "Training included 20 reef videos, eight turbine videos and a weakly labeled collection covering 148 marine animal species. The whale task used pairs of tail photographs.",
+      "metric": "Normalized counting score for reef fish, per-video F-measure for salmon, precision at 1, 3 and 5 for species ranking, and average precision for whales.",
+      "results": "SIATMMLAB achieved 0.82 recall and 0.04 precision on salmon detection, giving an F-measure of 0.07. Four teams submitted six whale runs.",
+      "resources": [
+        {
+          "label": "Reef fish scores",
+          "url": "http://www.imageclef.org/system/files/task1_2017.png"
+        },
+        {
+          "label": "Marine species ranking scores",
+          "url": "http://www.imageclef.org/system/files/task3_2017.png"
+        },
+        {
+          "label": "Whale scores",
+          "url": "http://www.imageclef.org/system/files/results-whale.png"
+        }
+      ]
+    },
+    {
+      "name": "GeoLifeCLEF (pilot)",
+      "source": "https://www.imageclef.org/lifeclef/2017/GeoLifeCLEF",
+      "summary": "Predict which plants are most likely to occur at a given location in metropolitan France using geographic coordinates, species records and local environmental conditions.",
+      "dataset": "The main task covered 855 species, with 990,328 GBIF training occurrences and 4,058 Pl@ntNet test observations. A smaller track covered 100 species.",
+      "metric": "Mean reciprocal rank of the observed species across test locations.",
+      "results": null,
+      "resources": [
+        {
+          "label": "Main dataset",
+          "url": "http://otmedia.lirmm.fr/LifeCLEF/GeoLifeCLEF2017/main/"
+        },
+        {
+          "label": "Small dataset",
+          "url": "http://otmedia.lirmm.fr/LifeCLEF/GeoLifeCLEF2017/short/"
+        },
+        {
+          "label": "Example submission",
+          "url": "http://www.imageclef.org/system/files/GLC_myteam_run2.txt"
+        }
+      ]
+    }
+  ]
+}

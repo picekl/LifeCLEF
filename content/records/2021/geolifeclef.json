@@ -1,0 +1,32 @@
+{
+  "source": "https://www.imageclef.org/GeoLifeCLEF2021",
+  "name": "GeoLifeCLEF",
+  "sections": [
+    [
+      "section-1",
+      "Motivation"
+    ],
+    [
+      "section-2",
+      "Data collection"
+    ],
+    [
+      "section-3",
+      "Task description"
+    ],
+    [
+      "section-4",
+      "How to participate ?"
+    ],
+    [
+      "section-5",
+      "Reward"
+    ],
+    [
+      "section-6",
+      "Credit"
+    ]
+  ],
+  "uploads": [],
+  "html": "<p><img alt=\"Location-Based Species Recommendation\" loading=\"lazy\" src=\"../files/5d10b251fc-Capture-d-e-cran-2017-01-10-a-10.22.24.png\"/></p>\n<h3 id=\"section-1\">Motivation</h3>\n<p>Automatic prediction of the list of species most likely to be observed at a given location is useful for many scenarios related to biodiversity management and conservation. First, it could improve species identification tools (whether automatic, semi-automatic or based on traditional field guides) by reducing the list of candidate species observable at a given site.  More generally, this could facilitate biodiversity inventories through the development of location-based recommendation services (e.g. on mobile phones), encourage the involvement of citizen scientist observers, and accelerate the annotation and validation of species observations to produce large, high-quality data sets.  Last but not least, this could be used for educational purposes through biodiversity discovery applications with features such as contextualized educational pathways.</p>\n<h3 id=\"section-2\">Data collection</h3>\n<p>The challenge relies on a collection of millions of occurrences of plants and animals in the US and France (primarily from <a href=\"https://www.gbif.org/\"> GBIF </a>,  <a href=\"https://www.inaturalist.org/\"> iNaturalist </a>, <a href=\"https://plantnet.org/\"> Pl@ntNet </a> and a few expert collections). In addition to geo-coordinates and species name, each occurrence will be matched with a set of geographic images characterizing the local landscape and environment around the occurrence. In more detail, this will include: (i) high resolution (about 1 meter per pixel) remotely sensed imagery (from <a href=\"https://www.fsa.usda.gov/programs-and-services/aerial-photography/imagery-programs/naip-imagery/\"> NAIP</a> for the US and from <a href=\"http://professionnels.ign.fr/bdortho\"> IGN</a> for France, (ii) bio-climatic rasters from <a href=\"https://www.worldclim.org/bioclim\"> WorldClim</a> (1 km resolution) and (iii), land cover rasters (from <a href=\"https://www.mrlc.gov/\"> NLCD</a> for the US (30m resolution) and from <a href=\"http://osr-cesbio.ups-tlse.fr/~oso/posts/2017-03-30-carte-s2-2016/\"> Cesbio</a> for France (10m resolution).</p>\n<h3 id=\"section-3\">Task description</h3>\n<p>The detailed description of the task will be provided on the Kaggle page of the challenge.<br/>\nIn a nutshell, the occurrence dataset is split in a training set with known species name labels and a test set used for the evaluation. For each occurrence in the test set (paired with the corresponding satellite image and environmental co-variates), the goal of the task will is to return a candidate set of species. The evaluation metric will be the top-30 error rate.</p>\n<h3 id=\"section-4\">How to participate ?</h3>\n<p>1. Subscribe to CLEF (GeoLifeCLEF task) by filling this <a href=\"http://clef2021-labs-registration.dei.unipd.it/registrationForm.php\"> form</a><br/>\n2. Go to the <a href=\"https://www.kaggle.com/c/geolifeclef-2021/\"> Kaggle GeoLifeCLEF challenge</a>  page</p>\n<h3 id=\"section-5\">Reward</h3>\n<p>The winner of each of the four LifeCLEF 2021 challenges will be offered a cloud credit grants of 5k USD as part of Microsoft's <a href=\"https://www.microsoft.com/en-us/ai/ai-for-earth\">AI for earth</a> program.<br/>\n<a href=\"https://www.microsoft.com/en-us/ai/ai-for-earth\"> <img alt=\"Pl@ntNet\" loading=\"lazy\" src=\"../files/09556e4d36-microsoft.png\"/></a></p>\n<h3 id=\"section-6\">Credit</h3>\n<p>This project has received funding from the French National Research Agency under the Investments for the Future Program, referred as ANR-16-CONV-0004 and from the European Union’s Horizon 2020 research and innovation program under grant agreement No 863463 (Cos4Cloud project).</p>"
+}

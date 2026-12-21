@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Image>
+  <ObservationId>18228</ObservationId>
+  <FileName>6.jpg</FileName>
+  <MediaId>6</MediaId>
+  <Vote>4</Vote>
+  <Content>Flower</Content>
+  <ClassId>30269</ClassId>
+  <Family>PAPAVERACEAE</Family>
+  <Species>Papaver rhoeas L.</Species>
+  <Genus>Papaver</Genus>
+  <Author>liliane roubaudi</Author>
+  <Date>26/05/13</Date>
+  <Location />
+  <Latitude />
+  <Longitude />
+  <YearInCLEF>PlantCLEF2014</YearInCLEF>
+  <IndividualPlantId2013 />
+  <ImageID2013 />
+  <LearnTag>Train</LearnTag>
+</Image>

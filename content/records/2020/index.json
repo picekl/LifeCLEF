@@ -1,0 +1,93 @@
+{
+  "source": "https://www.imageclef.org/LifeCLEF2020",
+  "name": "LifeCLEF",
+  "sections": [
+    [
+      "section-1",
+      "Results Publication"
+    ],
+    [
+      "section-2",
+      "LifeCLEF 2020 Workshop - Friday, 25th Sept (in the context of CLEF conference)"
+    ],
+    [
+      "section-3",
+      "15:00 - 16:30 LifeCLEF session 1 - chair: Alexis Joly"
+    ],
+    [
+      "section-4",
+      "17:00 - 18:30 LifeCLEF session 2 - chair: Hervé Goëau"
+    ],
+    [
+      "section-5",
+      "Schedule"
+    ],
+    [
+      "section-6",
+      "LifeCLEF 2020 brief overview"
+    ],
+    [
+      "section-7",
+      "Motivation"
+    ],
+    [
+      "section-8",
+      "Reward"
+    ],
+    [
+      "section-9",
+      "Registration and data access"
+    ],
+    [
+      "section-10",
+      "CLEF Conference and working notes"
+    ],
+    [
+      "section-11",
+      "Organizing Team"
+    ],
+    [
+      "section-12",
+      "Coordination"
+    ],
+    [
+      "section-13",
+      "BirdCLEF"
+    ],
+    [
+      "section-14",
+      "GeoLifeCLEF"
+    ],
+    [
+      "section-15",
+      "PlantCLEF"
+    ],
+    [
+      "section-16",
+      "SnakeCLEF"
+    ],
+    [
+      "section-17",
+      "Infrastructure support"
+    ],
+    [
+      "section-18",
+      "Credits"
+    ]
+  ],
+  "uploads": [
+    {
+      "label": "clef-2020.png",
+      "href": "../files/ac1aaa90e3-clef-2020.png"
+    },
+    {
+      "label": "OverviewPlantCLEF2020.pdf",
+      "href": "../files/0fef79ae43-OverviewPlantCLEF2020.pdf"
+    },
+    {
+      "label": "LearningFeaturesFromHerbariumsToPerformAutomaticClassificationOfFieldImages.pdf",
+      "href": "../files/fc97fca9cd-LearningFeaturesFromHerbariumsToPerformAutomaticClassificationOfFieldImages.pdf"
+    }
+  ],
+  "html": "<p><img alt=\"logolifeclef\" loading=\"lazy\" src=\"../files/3fbd16e7eb-Lifeclef.logo_.jpg\"/></p>\n<h3 id=\"section-1\">Results Publication</h3>\n<p>The overview paper summarizing the results of all LifeCLEF 2020 challenges is available: <a href=\"https://link.springer.com/chapter/10.1007/978-3-030-58219-7_23\">Springer version</a> - <a href=\"https://hal.inrae.fr/hal-02945382/document\">author version (pdf)</a></p>\n<p>Individual working notes of tasks organizers and participants can be found within <a href=\"http://ceur-ws.org/Vol-2696/\">CLEF 2019 CEUR-WS</a> proceedings (in \"LifeCLEF\" section).  </p>\n<h3 id=\"section-2\">LifeCLEF 2020 Workshop - Friday, 25th Sept (in the context of <a href=\"https://clef2020.clef-initiative.eu/\">CLEF</a> conference)</h3>\n<p>For Eastern Time (New York, Boston): +6<br/>\nFor Malaysia Time (Kuala Lumpur): +6</p>\n<h3 id=\"section-3\">15:00 - 16:30 LifeCLEF session 1 - chair: Alexis Joly</h3>\n<p>15:00 - 15:40 Invited talk 1 - Shyam Madhusudhana (CCB) &amp; Yu Shiu (Cornell) <a href=\"../files/03db832b2a-LifeClef_2020_Beyond-birds.pdf\">[presentation]</a><br/>\n15:40 - 16:00 PlantCLEF challenge overview - Hervé Goëau (CIRAD) <a href=\"../files/0fef79ae43-OverviewPlantCLEF2020.pdf\">[presentation]</a><a href=\"http://ceur-ws.org/Vol-2696/paper_140.pdf\">[related working note]</a><br/>\n16:00 - 16:15 Winner of PlantCLEF - Juan Villacis (CostaRica-TEC) <a href=\"../files/fc97fca9cd-LearningFeaturesFromHerbariumsToPerformAutomaticClassificationOfFieldImages.pdf\">[presentation]</a><br/>\n16:15 - 16:30 Participant to PlantCLEF - Sophia Chulif (NEUON AI)</p>\n<h3 id=\"section-4\">17:00 - 18:30 LifeCLEF session 2 - chair: Hervé Goëau</h3>\n<p>17:00 - 17:30 Invited talk 2 - Elijah Cole (Caltech)<br/>\n17:30 - 17:45 BirdCLEF challenge overview - Stefan Kahl (Cornell &amp; Chemnitz univ.) <a href=\"../files/74cc33b59e-LifeCLEF_2020_BirdCLEF_Overview.pdf\">[presentation]</a><br/>\n17:45 - 18:00 GeoLifeCLEF challenge overview - Benjamin Deneu (Inria, #DigitAG)<br/>\n18:00 - 18:15 SnakeCLEF challenge overview - Andrew Durso (Univ. of Geneva)<br/>\n18:15 - 18:30 Winner of SnakeCLEF - Gokula Krishnan (Eloop Mobility Solutions) <a href=\"../files/be27f681c2-snake_clef_2020_winner_gokul.pdf\">[presentation]</a></p>\n<h3 id=\"section-5\">Schedule</h3>\n<ul>\n<li>Dec 2019: registration opens for all LifeCLEF challenges</li>\n<li>Jan-April 2020: training and test data release</li>\n<li><b>14 June 2020: deadline for submission of runs by participants</b></li>\n<li>17-26 June 2020: release of processed results by the task organizers</li>\n<li><b>17 July 2020: deadline for submission of working note papers by participants [CEUR-WS proceedings]</b></li>\n<li>14 August 2020: notification of acceptance of working note papers [CEUR-WS proceedings]</li>\n<li>28 August 2020: camera ready working note papers by participants and organizers</li>\n<li>22-25 Sept 2020: <a href=\"https://clef2020.clef-initiative.eu/\">CLEF 2020</a> Thessaloniki, Greece</li>\n</ul>\n<h3 id=\"section-6\">LifeCLEF 2020 brief overview</h3>\n<p>A <a href=\"../files/c72e96228d-LifeCLEF-ECIR2020.pdf\">brief overview (slides) </a> was presented at <a href=\"https://ecir2020.org/\">ECIR 2020</a> conference. </p>\n<h3 id=\"section-7\">Motivation</h3>\n<p>Building accurate knowledge of the identity, the geographic distribution and the evolution of  species is essential for a sustainable development of humanity, as well as for biodiversity conservation. However, the burden of the routine identification of plants and animals in the field is strongly penalizing the aggregation of new data and knowledge. Identifying and naming living plants or animals is actually almost impossible for the general public and often a difficult task for professionals and naturalists. Bridging this gap is a key challenge towards enabling effective biodiversity monitoring systems. The LifeCLEF evaluation campaign aims at boosting and evaluating the advances in this domain since 2011. In particular, the 2020 edition proposes four data-oriented challenges related to the identification and prediction of biodiversity: (i) <a href=\"../2020/birdclef.html\">BirdCLEF 2020</a>: bird species recognition in audio soundscapes, (ii) <a href=\"../2020/geolifeclef.html\">GeoLifeCLEF 2020</a>: location-based prediction of species based on environmental and occurrence data, (iii) <a href=\"../2020/plantclef.html\">PlantCLEF 2020</a>: a cross-domain image classification task aimed at identifying plants in pictures based on a training set of herbarium sheets, (iv) <a href=\"../2020/snakeclef.html\">SnakeCLEF 2020</a>: an image-based snake identification.</p>\n<h3 id=\"section-8\">Reward</h3>\n<p>The winner of each of the four LifeCLEF 2020 challenges will be offered a cloud credit grants of 5k USD as part of Microsoft's <a href=\"https://www.microsoft.com/en-us/ai/ai-for-earth\">AI for earth</a> program.<br/>\n<a href=\"https://www.microsoft.com/en-us/ai/ai-for-earth\"> <img alt=\"Pl@ntNet\" loading=\"lazy\" src=\"../files/09556e4d36-microsoft.png\"/> </a></p>\n<h3 id=\"section-9\">Registration and data access</h3>\n<p></p>\n<ol>\n<li>Each participant has to register on AIcrowd (<a href=\"https://www.aicrowd.com/\">https://www.aicrowd.com/</a>) with username, email and password. A representative team name should be used<br/>\nas username.\n</li>\n<li>\nIn order to be compliant with the CLEF requirements, participants also have to fill in the following additional fields on their profile:\n<ul>\n<li>First name</li>\n<li>Last name</li>\n<li>Affiliation</li>\n<li>Address</li>\n<li>City</li>\n<li>Country</li>\n</ul>\n</li>\n<li>\n<p>This information will not be publicly visible and will be exclusively used to contact you and to send the registration data to CLEF, which is the main organizer of all CLEF labs. Once set up, participants will have access to the dataset tab on the challenge's page. A LifeCLEF participant will be considered as registered for a task as soon as he/she has downloaded a file of the task's dataset via the dataset tab of the challenge. </p>\n</li>\n</ol>\n<h3 id=\"section-10\">CLEF Conference and working notes</h3>\n<div class=\"scroll-table\" tabindex=\"0\"><table>\n<tbody>\n<tr>\n<td> <a href=\"https://clef2020.clef-initiative.eu/\">CLEF 2020</a> </td>\n<td> <a href=\"http://www.clef-initiative.eu/\"><img alt=\"CLEF Initiative\" loading=\"lazy\" src=\"../files/8894eb3ee6-clef-association-logo.png\"/></a> </td>\n</tr>\n</tbody>\n</table></div>\n<p>LifeCLEF lab is part of the Conference and Labs of the Evaluation Forum (<a href=\"http://www.clef-initiative.eu/\">CLEF</a>). CLEF consists of independent peer-reviewed workshops on a broad range of challenges in the fields of multilingual and multimodal information access evaluation, and a set of benchmarking activities carried in various labs designed to test different aspects of mono and cross-language Information retrieval systems. More details can be found on the <a href=\"https://clef2020.clef-initiative.eu/\">CLEF 2020</a> website. </p>\n<p>Submitting a working note with the full description of the methods used in each run is mandatory. Any run that could not be reproduced thanks to its description in the working notes might be removed from the official publication of the results. Working notes are published within CEUR-WS proceedings, resulting in an assignment of an individual DOI (URN) and an indexing by many bibliography systems including DBLP. According to the CEUR-WS policies, a light review of the working notes will be conducted by LifeCLEF organizing committee to ensure quality. As an illustration, LifeCLEF 2019 working notes (task overviews and participant working notes) can be found within <a href=\"http://ceur-ws.org/Vol-2380/\">CLEF 2020 CEUR-WS</a> proceedings. </p>\n<h3 id=\"section-11\">Organizing Team</h3>\n<h3 id=\"section-12\">Coordination</h3>\n<ul>\n<li> <a href=\"http://www-sop.inria.fr/members/Alexis.Joly/\">Alexis Joly</a>, INRIA / University of Montpellier, LIRMM, ZENITH team, France,, France, alexis.joly(replace-by-an-arrobe)inria.fr</li>\n<li><a href=\"http://medgift.hevs.ch/silverstripe/index.php/team/henning-mueller/\">Henning Müller</a>, University of Applied Sciences Western Switzerland in Sierre, Switzerland, henning.mueller(replace-by-an-arrobe)hevs.ch</li>\n</ul>\n<h3 id=\"section-13\">BirdCLEF</h3>\n<ul>\n<li><a href=\"https://medien.informatik.tu-chemnitz.de/skahl/about/\">Stefan Kahl</a>, Chemnitz University of Technology, Germany, stefan.kahl(replace-by-an-arrobe)informatik.tu-chemnitz.de&gt;</li>\n<li>Willem-Pier Vellinga, Xeno-Canto foundation for nature sounds, The Netherlands, wp(replace-by-an-arrobe)xeno-canto.org</li>\n<li><a href=\"http://glotin.univ-tln.fr/\">Hervé Glotin</a>, University of Toulon, France, glotin(replace-by-an-arrobe)univ-tln.fr</li>\n<li><a href=\"http://herve.goeau.free.fr/publications.htm\">Hervé Goëau</a>, Cirad - AMAP, Montpellier, France.</li>\n<li><a href=\"https://scholar.google.de/citations?user=7HsSdqwAAAAJ&amp;hl=de\">Fabian-Robert Stöter</a>, INRIA Sophia-Antipolis - ZENITH team, LIRMM, University of Montpellier, France</li>\n</ul>\n<h3 id=\"section-14\">GeoLifeCLEF</h3>\n<ul>\n<li> Benjamin Deneu, INRIA / University of Montpellier, LIRMM, ZENITH team, France, benjamin.deneu(replace-by-an-arrobe)inria.fr</li>\n<li> Christophe Botella, Université de Grenoble Rhônes Alpes, France, christophe.botella(replace-by-an-arrobe)gmail.com</li>\n<li> <a href=\"https://elijahcole.me/\">Elijah Cole</a>, Caltech,  Computing and Mathematical Sciences, US, ecole(replace-by-an-arrobe)caltech.edu</li>\n<li> <a href=\"https://scholar.google.fr/citations?user=NjbJVB4AAAAJ&amp;hl=en\">Titouan Lorieul</a>, University of Montpellier,  Inria, LIRMM, titouan.lorieul(replace-by-an-arrobe)inria.fr</li>\n<li> <a href=\"https://maximiliense.github.io/\">Maximilien Servajean</a>, LIRMM – UMPV, Montpellier, France, Maximilien.Servajean(replace-by-an-arrobe)lirmm.fr</li>\n</ul>\n<h3 id=\"section-15\">PlantCLEF</h3>\n<ul>\n<li><a href=\"http://herve.goeau.free.fr/publications.htm\">Hervé Goëau</a>, Cirad - AMAP, Montpellier, France.</li>\n<li> Pierre Bonnet, Cirad – AMAP, Montpellier, France, pierre.bonnet(replace-by-an-arrobe)cirad.fr</li>\n</ul>\n<h3 id=\"section-16\">SnakeCLEF</h3>\n<ul>\n<li><a href=\"https://www.unige.ch/medecine/isg/en/staff/rafael-ruiz-de-castaneda/\">Rafael Ruiz De Castaneda</a>, University of Geneva, Switzerland, Rafael.RuizDeCastaneda(replace-by-an-arrobe)unige.ch</li>\n<li><a href=\"https://www.unige.ch/medecine/isg/en/staff/andrew-durso/\">Andrew Dorso</a>, University of Geneva, Switzerland.</li>\n<li><a href=\"https://www.sites.google.com/view/picekl\">Lukas Picek</a>, Dept. of Cybernetics, FAV, University of West Bohemia, Czechia, lukaspicek(replace-by-an-arrobe)gmail.com</li>\n</ul>\n<h3 id=\"section-17\">Infrastructure support</h3>\n<ul>\n<li><a href=\"http://medgift.hevs.ch/silverstripe/index.php/team/ivan-eggel/\">Ivan Eggel</a>, University of Applied Sciences Western Switzerland, Sierre, Switzerland, ivan.eggel(replace-by-an-arrobe)hevs.ch</li>\n<li><a href=\"https://www.linkedin.com/in/julienchamp/?originalSubdomain=fr\">Julien Champ</a>, INRIA Sophia-Antipolis - ZENITH team, LIRMM, University of Montpellier, France, julien.champ(replace-by-an-arrobe)inria.fr</li>\n</ul>\n<h3 id=\"section-18\">Credits</h3>\n<p><a href=\"https://plantnet.org/en/\"> <img alt=\"Pl@ntNet\" loading=\"lazy\" src=\"../files/8d18352083-PlantNet_logo.png\"/> </a>       <a href=\"https://www.unige.ch/\"> <img alt=\"Pl@ntNet\" loading=\"lazy\" src=\"../files/f38da3f292-logo-unige-transparent.gif\"/> </a>      <a href=\"https://www.inria.fr/en/\"> <img alt=\"Inria\" loading=\"lazy\" src=\"../files/b380563d44-INRIA_LOGO.jpg\"/></a>     <a href=\"https://www.cirad.fr/en/\"> <img alt=\"Cirad\" loading=\"lazy\" src=\"../files/6d5fa81f66-logo-cirad-1024x342-1.png\"/></a>     <a href=\"http://www.cnrs.fr/mi/\"> <img alt=\"CNRS\" loading=\"lazy\" src=\"../files/d4daf2fdde-CNRSfr.jpg\"/></a>       <a href=\"http://www.xeno-canto.org/\"><img alt=\"Xeno-Canto\" loading=\"lazy\" src=\"../files/863856d9a9-LogoXenoCanto.png\"/></a>       <a href=\"https://www.caltech.edu/\"><img alt=\"Caltech\" loading=\"lazy\" src=\"../files/024e41c10f-caltech.jpg\"/></a>       <a href=\"https://tech.cornell.edu/\"><img alt=\"Cornell\" loading=\"lazy\" src=\"../files/333f7b3f0e-cornell.png\"/></a>       <a href=\"https://www.tu-chemnitz.de/index.html.en\"><img alt=\"Chemnitz\" loading=\"lazy\" src=\"../files/256702d11a-Logo_Chemnitz-University-of-Technology.png\"/></a>       <a href=\"https://www.umontpellier.fr/\"><img alt=\"UM\" loading=\"lazy\" src=\"../files/e71b9027ce-UM.png\"/></a>       <a href=\"https://www.cos4cloud-eosc.eu/\"><img alt=\"Cos4Cloud\" loading=\"lazy\" src=\"../files/b04aef994d-loCos4Cloud.png\"/></a> </p>"
+}

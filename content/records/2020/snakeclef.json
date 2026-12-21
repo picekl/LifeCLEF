@@ -1,0 +1,32 @@
+{
+  "source": "https://www.imageclef.org/SnakeCLEF2020",
+  "name": "SnakeCLEF",
+  "sections": [
+    [
+      "section-1",
+      "Motivation"
+    ],
+    [
+      "section-2",
+      "Data collection"
+    ],
+    [
+      "section-3",
+      "Task description"
+    ],
+    [
+      "section-4",
+      "How to participate ?"
+    ],
+    [
+      "section-5",
+      "Reward"
+    ],
+    [
+      "section-6",
+      "Results"
+    ]
+  ],
+  "uploads": [],
+  "html": "<p><img alt=\"SnakeCLEF\" loading=\"lazy\" src=\"../files/1d08eacdba-w2LzVat.jpg\"/></p>\n<h3 id=\"section-1\">Motivation</h3>\n<p>Developing a robust system for identifying species of snakes from photographs is an important goal in biodiversity and global health. With over half a million victims of death and disability from venomous snakebite annually, understanding the global distribution of the &gt;3700 species of snakes and differentiating species from images (particularly images of low quality) will significantly improve epidemiology data and treatment outcomes. The goals and usage of image-based snake identification are complementary with those of other challenges: classifying snake species in images, predicting the list of species that are the most likely to be observed at a given location, and eventually developing automated tools that can facilitate integration of changing taxonomies and new discoveries.</p>\n<h3 id=\"section-2\">Data collection</h3>\n<p>783 classes and 245,185 images of snakes from around the world and taken with different devices and conditions.</p>\n<h3 id=\"section-3\">Task description</h3>\n<p>Given the set of images and corresponding geographic locality information, the goal of the task will be to return for each image a ranked list of species sorted according to the likelihood that they are in the image and might have been observed at that location.</p>\n<h3 id=\"section-4\">How to participate ?</h3>\n<p>See registration instructions <a href=\"../2020/index.html\">here</a>. Fast link to the challenge on AICrowd: <a href=\"https://www.aicrowd.com/challenges/snake-species-identification-challenge\">SnakeCLEF 2020</a></p>\n<h3 id=\"section-5\">Reward</h3>\n<p>The winner of each of the four LifeCLEF 2020 challenges will be offered a cloud credit grants of 5k USD as part of Microsoft's <a href=\"https://www.microsoft.com/en-us/ai/ai-for-earth\">AI for earth</a> program.<br/>\n<a href=\"https://www.microsoft.com/en-us/ai/ai-for-earth\"> <img alt=\"Pl@ntNet\" loading=\"lazy\" src=\"../files/09556e4d36-microsoft.png\"/> </a></p>\n<h3 id=\"section-6\">Results</h3>\n<p>The overview paper presenting the results of the challenge is available <a href=\"http://ceur-ws.org/Vol-2696/paper_258.pdf\"> here (ceur-ws proceeedings)</a></p>"
+}

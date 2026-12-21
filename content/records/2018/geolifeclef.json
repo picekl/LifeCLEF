@@ -1,0 +1,45 @@
+{
+  "source": "https://www.imageclef.org/node/229",
+  "name": "GeoLifeCLEF",
+  "sections": [
+    [
+      "section-1",
+      "Usage scenario"
+    ],
+    [
+      "section-2",
+      "Challenge"
+    ],
+    [
+      "section-3",
+      "Data"
+    ],
+    [
+      "section-4",
+      "Metric"
+    ],
+    [
+      "section-5",
+      "Registration and data access"
+    ],
+    [
+      "section-6",
+      "Results"
+    ],
+    [
+      "section-7",
+      "References"
+    ]
+  ],
+  "uploads": [
+    {
+      "label": "GeolifeClef2018_Overview.pdf",
+      "href": "../files/d267aa7b97-GeolifeClef2018_Overview.pdf"
+    },
+    {
+      "label": "GLC18_protocol_note.pdf",
+      "href": "../files/b0fa50bdbd-GLC18_protocol_note_0.pdf"
+    }
+  ],
+  "html": "<div class=\"scroll-table\" tabindex=\"0\"><table>\n<tr>\n<th><img alt=\"Location-Based Species Recommendation\" loading=\"lazy\" src=\"../files/13d9f11ebc-Panneau-attention.jpg\"/></th>\n<th>We found a bug in the dataset of this challenge. We discourage using it anymore since it could lead to erroneous conclusions. Actually, all the environmental patches having some overlap with the sea contain information mistakenly copied from other patches instead of the undefined values of the sea pixels. In some cases, this information is directly correlated with the patches of the same species in the training set.</th>\n</tr>\n</table></div>\n<h3 id=\"section-1\">Usage scenario</h3>\n<p>Automatically predicting the list of species that are the most likely to be observed at a given location is useful for many scenarios in biodiversity informatics. First of all, it could improve species identification processes and tools by reducing the list of candidate species that are observable at a given location (be they automated, semi-automated or based on classical field guides or flora). More generally, it could facilitate biodiversity inventories through the development of location-based recommendation services (typically on mobile phones) as well as the involvement of non-expert nature observers. Last but not least, it might serve educational purposes thanks to biodiversity discovery applications providing functionalities such as contextualized educational pathways. </p>\n<h3 id=\"section-2\">Challenge</h3>\n<p>The aim of the challenge is to predict the list of species that are the most likely to be observed at a given location. Therefore, we will provide a large training set of species occurrences, each occurrence being associated to a multi-channel image characterizing the local environment. Indeed, it is usually not possible to learn a species distribution model directly from spatial positions because of the limited number of occurrences and the sampling bias. What is usually done in ecology is to predict the distribution on the basis of a representation in the environmental space, typically a feature vector composed of climatic variables (average temperature at that location, precipitation, etc.) and other variables such as soil type, land cover, distance to water, etc. The originality of GeoLifeCLEF is to generalize such niche modeling approach to the use of an image-based environmental representation space. Instead of learning a model from environmental feature vectors, the goal of the task will be to learn a model from k-dimensional image patches, each patch representing the value of an environmental variable in the neighborhood of the occurrence (see figure below for an illustration). From a machine learning point of view, the challenge will thus be treatable as an image classification task. </p>\n<p><img alt=\"\" loading=\"lazy\" src=\"../files/be8ef6ba6f-figure-1.png\"/></p>\n<h3 id=\"section-3\">Data</h3>\n<p>A detailed description of the protocol used to build the datasets is given in the file <b>GLC18_Protocol_note.pdf</b>, downloadable on this page. In a nutshell, the dataset was built from occurrence data of the Global Biodiversity Information Facility (GBIF), the world’s largest open data infrastructure in this domain, funded by governments. It is composed of 291,392 occurrences of 3,336 plant species observed on the French territory between 1835 and 2017 (DOIs: <a href=\"https://doi.org/10.15468/dl.vqsrdc\">https://doi.org/10.15468/dl.vqsrdc</a> and <a href=\"https://doi.org/10.15468/dl.wrhgft\">https://doi.org/10.15468/dl.wrhgft</a>). Each occurrence is characterized by 33 local environmental images of 64x64 pixels. These environmental images were constructed from various open datasets including Chelsea Climate [1], ESDB soil pedology data [2,3,4], Corine Land Cover 2012 soil occupation data, CGIAR-CSI evapotranspiration data [5,6], USGS Elevation data (Data available from the U.S. Geological Survey.) and BD Carthage hydrologic data. This dataset is split in 3/4 for training and 1/4 for testing. </p>\n<p><strong>External data</strong><br/>\nParticipants are allowed to use other external training data but at the condition that (i) the experiment is entirely re-produceable, i.e. that the used external ressource is clearly referenced and accessible to any other research group in the world, (ii) participants submit at least one run without external training data so that we can study the contribution of such ressources, (iii) the additional ressource does not contain any of the test observations.</p>\n<h3 id=\"section-4\">Metric</h3>\n<p>The used metric will be the Mean Reciprocal Rank (MRR). The MRR is a statistic measure for evaluating any process that produces a list of possible responses to a sample of queries (spatial occurrences in our case), ordered by probability of correctness. The reciprocal rank of a query response is the multiplicative inverse of the rank of the first correct answer. The MRR is the average of the reciprocal ranks for the whole test set:<br/>\n<a href=\"https://wikimedia.org/api/rest_v1/media/math/render/svg/d16e3616105fd3cbad78fa61e2f60c6abb458e26\">MRR formula</a><br/>\nwhere |Q| is the total number of query occurrences in the test set.</p>\n<h3 id=\"section-5\">Registration and data access</h3>\n<p>Please refer to the general <a href=\"../2018/index.html\"> LifeCLEF registration instructions </a></p>\n<p>The train and TEST datasets, as well as the ground truth of the test set can be downloaded at : <a href=\"http://otmedia.lirmm.fr/LifeCLEF/GeoLifeCLEF2018/\">http://otmedia.lirmm.fr/LifeCLEF/GeoLifeCLEF2018/</a></p>\n<p>The ground truth file is called gt_file.csv. It contains two columns, the first is the patch_id of the occurrence, while the second is the species_glc_id.</p>\n<h3 id=\"section-6\">Results</h3>\n<div class=\"scroll-table\" tabindex=\"0\"><table>\n<tr>\n<th><img alt=\"Location-Based Species Recommendation\" loading=\"lazy\" src=\"../files/13d9f11ebc-Panneau-attention.jpg\"/></th>\n<th>We found a bug in the dataset of this challenge so the following results might be biased. Actually, all the environmental patches having some overlap with the sea contain information mistakenly copied from other patches instead of the undefined values of the sea pixels. In some cases, this information is directly correlated with the patches of the same species in the training set.</th>\n</tr>\n</table></div>\n<p>The following table sum up the MRR results per participant:</p>\n<p><img alt=\"\" loading=\"lazy\" src=\"../files/709a76cddf-results_table.png\"/></p>\n<p>Alternatively, they are gathered in the pretty graph below:</p>\n<p><img alt=\"\" loading=\"lazy\" src=\"../files/11e0341b7c-result_graph_pretty.png\"/></p>\n<h3 id=\"section-7\">References</h3>\n<p>[1] Karger, Dirk Nikolaus, Conrad, Olaf, Böhner, Jürgen, Kawohl, Tobias, Kreft, Holger, Soria-Auza,<br/>\nRodrigo Wilber, Zimmermann, Niklaus, Linder, H Peter, &amp; Kessler, Michael. 2016. Climatologies<br/>\nat high resolution for the earth’s land surface areas. arXiv preprint arXiv :1607.00217.<br/>\n[2] Panagos, Panos. 2006. The European soil database. GEO : connexion, 5(7), 32–33.<br/>\n[3] Panagos, Panos, Van Liedekerke, Marc, Jones, Arwyn, &amp; Montanarella, Luca. 2012. European Soil<br/>\nData Centre : Response to European policy support and public data requirements. Land Use Policy,<br/>\n29(2), 329–338.<br/>\n[4] Van Liedekerke, M, Jones, A, &amp; Panagos, P. 2006. ESDBv2 Raster Library-a set of rasters derived<br/>\nfrom the European Soil Database distribution v2. 0. European Commission and the European Soil<br/>\nBureau Network, CDROM, EUR, 19945.<br/>\n[5] Zomer, Robert J, Bossio, Deborah A, Trabucco, Antonio, Yuanjie, Li, Gupta, Diwan C, &amp; Singh,<br/>\nVirendra P. 2007. Trees and water : smallholder agroforestry on irrigated lands in Northern India.<br/>\nVol. 122. IWMI.<br/>\n[6] Zomer, Robert J, Trabucco, Antonio, Bossio, Deborah A, &amp; Verchot, Louis V. 2008. Climate change<br/>\nmitigation : A spatial analysis of global land suitability for clean development mechanism afforestation<br/>\nand reforestation. Agriculture, ecosystems &amp; environment, 126(1), 67–80.</p>"
+}

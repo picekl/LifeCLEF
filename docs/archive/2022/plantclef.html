@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PlantCLEF 2022 · LifeCLEF</title>
+<meta name="description" content="Rank candidate species for each plant observation using several photographs and associated metadata. Teams had to handle large differences in the number and quality of examples per species.">
+<link rel="icon" href="../../assets/mark.svg"><link rel="stylesheet" href="../../style.css">
+<script defer src="../../site.js"></script></head>
+<body class="inner">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/mark.svg" width="38" height="38" alt="">LifeCLEF</a>
+<nav id="nav" aria-label="Main"><a href="../../index.html#challenges">Challenges</a><a href="../../index.html#schedule">Schedule</a><a href="../../index.html#archive">Archive</a><a href="../../index.html#about">About</a></nav>
+<a class="conference" href="https://clef2027.clef-initiative.eu/">CLEF 2027 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<button id="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 7h20M2 17h20"/></svg></button>
+</div></header>
+<main id="main" tabindex="-1">
+<div class="past-head">
+<div class="wrap">
+<div class="trail" role="navigation" aria-label="Breadcrumb"><a href="../../index.html#archive">← Past editions</a>
+<span aria-hidden="true">/</span><a href="index.html">LifeCLEF 2022</a>
+</div>
+<h1>PlantCLEF <span>2022</span></h1>
+<p>Rank candidate species for each plant observation using several photographs and associated metadata. Teams had to handle large differences in the number and quality of examples per species.</p>
+<div class="siblings" role="navigation" aria-label="LifeCLEF 2022 challenges"><a href="index.html"  >Overview</a><a href="birdclef.html"  >BirdCLEF</a><a href="geolifeclef.html"  >GeoLifeCLEF</a><a href="fungiclef.html"  >FungiCLEF</a><a href="plantclef.html" class="selected" aria-current="page">PlantCLEF</a><a href="snakeclef.html"  >SnakeCLEF</a></div>
+</div></div>
+<div class="wrap reading">
+<div class="index-box" role="navigation" aria-labelledby="contents">
+<h2 id="contents">On this page</h2>
+<a href="#facts">Challenge summary</a>
+<a href="#resources">Key resources</a>
+<a href="#papers-section">Publications</a>
+<a href="#record">Original description</a>
+<a href="#section-1">Image-based plant identification at global scale</a><a href="#section-2">Motivation</a><a href="#section-3">Data collection</a><a href="#section-4">Task description</a><a href="#section-5">How to participate ?</a><a href="#section-6">Results</a><a href="#section-7">CEUR Working Notes</a><a href="#section-8">Schedule</a>
+<a href="#uploads">Attachments (5)</a>
+<a class="origin" href="https://www.imageclef.org/PlantCLEF2022">View on ImageCLEF <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+</div>
+<article aria-label="PlantCLEF 2022">
+
+<dl id="facts" aria-label="Challenge summary"><div><dt>Dataset</dt><dd>Around four million training images covering 80,000 species, combining expert-checked material and images collected from the web.</dd></div><div><dt>Evaluation</dt><dd>Macro-averaged mean reciprocal rank (MA-MRR), which gives each species equal weight.</dd></div><div><dt>Results</dt><dd>Mingle Xu led with 0.62692 MA-MRR. Eight participants submitted 45 runs.</dd></div></dl>
+<h2 id="resources">Key resources</h2><div class="resource-links"><a href="https://ceur-ws.org/Vol-3180/paper-153.pdf">Task overview paper <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../files/509b140ab0-PlantCLEF-2022-Training-data-description-and-links.txt">Training data guide <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/197c22938c-PlantCLEF-2022-Test-data-description-and-links.txt">Test data guide <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></div>
+<h2 id="papers-section">Publications</h2>
+  <ul class="related" role="list"><li class="paper"><small>2022 · PlantCLEF</small>
+  <a href="https://ceur-ws.org/Vol-3180/paper-153.pdf">Overview of PlantCLEF 2022: Image-based plant identification at global scale <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Hervé Goëau, Pierre Bonnet, Alexis Joly</p></li><li class="paper"><small>2022 · PlantCLEF</small>
+  <a href="https://ceur-ws.org/Vol-3180/paper-159.pdf">Extreme Automatic Plant Identification Under Constrained Resources <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Jose Carranza-Rojas, Ruben Gonzalez-Villanueva, Kelvin Jimenez-Morales, Kevin Quesada-Montero, Esteban A. Esquivel-Barboza, Nicole Carvajal-Barboza</p></li><li class="paper"><small>2022 · PlantCLEF</small>
+  <a href="https://ceur-ws.org/Vol-3180/paper-160.pdf">A Global-Scale Plant Identification using Deep Learning: NEUON Submission to PlantCLEF 2022 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Sophia Chulif, Sue Han Lee, Yang Loong Chang</p></li><li class="paper"><small>2022 · PlantCLEF</small>
+  <a href="https://ceur-ws.org/Vol-3180/paper-165.pdf">Classification of Plant Species Using AlexNet Architecture <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Pravinkrishnan K, Naren Sivakumar, Ainsely Jebaraj, C Padma Pooja, Supraja Sridhar, Prabavathy Balasundaram, Lekshmi Kalinathan</p></li><li class="paper"><small>2022 · PlantCLEF</small>
+  <a href="https://ceur-ws.org/Vol-3180/paper-166.pdf">Plant Species Identification using Probability Tree Approach of Deep Learning Models <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Anantharaman Karun, Krishnakumar Divyasri, Sella Veluswami Jansi Rani</p></li><li class="paper"><small>2022 · PlantCLEF</small>
+  <a href="https://ceur-ws.org/Vol-3180/paper-172.pdf">Image-based plant identification with taxonomy aware architecture <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Jack Min Ong, Sze Jue Yang, Kam Woh Ng, Chee Seng Chan</p></li><li class="paper"><small>2022 · PlantCLEF</small>
+  <a href="https://ceur-ws.org/Vol-3180/paper-179.pdf">Transfer Learning with Self-Supervised Vision Transformer for Large-Scale Plant Identification <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Mingle Xu, Sook Yoon, Yongchae Jeong, Jaesu Lee, Dong Sun Park</p></li></ul>
+  <a class="all-papers" href="../../publications.html#year-2022">All 2022 papers <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
+<h2 id="record">Original description</h2>
+<p class="notice">Archived from 2022. Dates, registration instructions and external links reflect that edition.</p>
+<div class="legacy"><h3 id="section-1">Image-based plant identification at global scale</h3>
+<p><img alt="banniere" loading="lazy" src="../files/56a97e739e-small256fuzzr.gif"/></p>
+<p><br/></p>
+<div class="scroll-table" tabindex="0"><table>
+<tbody>
+<tr>
+<td> News </td>
+</tr>
+<tr>
+<td><em><strong>A direct link to the overview of the task</strong>:<br/>
+<a href="https://ceur-ws.org/Vol-3180/paper-153.pdf">Overview of PlantCLEF 2022: Image-based plant identification at global scale,  Hervé Goëau, Pierre Bonnet, Alexis Joly, LifeCLEF 2022 working notes, Bologna, Italy</a></em></td>
+</tr>
+<tr>
+<td><em><strong>Link to the data</strong><br/>
+<a href="../files/509b140ab0-PlantCLEF-2022-Training-data-description-and-links.txt">PlantCLEF 2022 Training data links and descriptions</a><br/>
+<a href="../files/197c22938c-PlantCLEF-2022-Test-data-description-and-links.txt">PlantCLEF 2022 Test data links and description</a><br/>
+</em></td>
+</tr>
+<tr>
+</tr>
+</tbody>
+</table></div>
+<h3 id="section-2">Motivation</h3>
+<p>It is estimated that there are more than 300,000 species of vascular plants in the world. Increasing our knowledge of these species is of paramount importance for the development of human civilization (agriculture, construction, pharmacopoeia, etc.), especially in the context of the biodiversity crisis. However, the burden of systematic plant identification by human experts strongly penalizes the aggregation of new data and knowledge. Since then, automatic identification has made considerable progress in recent years as highlighted during all previous editions of PlantCLEF. Deep learning techniques now seem mature enough to address the ultimate but realistic problem of global identification of plant biodiversity in spite of many problems that the data may present (a huge number of classes, very strongly unbalanced classes, partially erroneous identifications, duplications, variable visual quality, diversity of visual contents such as photos or herbarium sheets, etc). The PlantCLEF2022 challenge edition proposes to take a step in this direction by tackling a multi-image (and metadata) classification problem with a very large number of classes (80k plant species).</p>
+<h3 id="section-3">Data collection</h3>
+<p>The training dataset that will be used this year can be distinguished in 2 main categories: "trusted" and "web" (<em>i.e.</em> with or without species labels provided and checked by human experts), totaling 4M images on 80k classes.</p>
+<p>The "trusted" training dataset is based on a selection of more than 2.9M images covering 80k plant species shared and collected mainly by GBIF (and EOL to a lesser extent). These images come mainly from academic sources (museums, universities, national institutions) and collaborative platforms such as inaturalist or Pl@ntNet, implying a fairly high certainty of determination quality. Nowadays, many more photographs are available on these platforms for a few thousand species, but the number of images has been globally limited to around 100 images per species, favouring types of views adapted to the identification of plants (close-ups of flowers, fruits, leaves, trunks, ...), in order to not unbalance the classes and to not explode the size of the training dataset.</p>
+<p>In contrast, the second data set is based on a collection of web images provided by search engines Google and Bing. This initial collection of several million images suffers however from a significant rate of species identification errors and a massive presence of duplicates and images less adapted for visual identification of plants (herbariums, landscapes, microscopic views...), or even off-topic (portrait photos of botanists, maps, graphs, other kingdoms of the living, manufactured objects, ...). The initial collection has been then semi-automatically revised to drastically reduce the number of these irrelevant pictures and to maximise, as for the trusted dataset, close-ups of flowers, fruits, leaves, trunks, etc. The "web" dataset finally contains about 1.1 million images covering around 57k species.   </p>
+<p>Lastly, the test set will be a set of tens of thousands pictures verified by world class experts related to various regions of the world and taxonomic groups.</p>
+<h3 id="section-4">Task description</h3>
+<p>The task will be evaluated as a plant species retrieval task based on multi-image plant observations from the test set. The goal will be to retrieve the correct plant species among the top results of a ranked list of species returned by the evaluated system. The participants will first have access to the training set and a few months later, they will be provided with the whole test set.<br/>
+The primary metrics used for the evaluation of the task will be the Macro Averaged Mean Reciprocal Rank (MA-MRR). The MRR is a statistic measure for evaluating any process that produces a list of possible responses to a sample of queries ordered by probability of correctness. The reciprocal rank of a query response is the multiplicative inverse of the rank of the first correct answer. The MRR is the average of the reciprocal ranks for the whole test set:<br/>
+<img alt="plantclef2022results" loading="lazy" src="../files/ebe5d188ec-MRR.png"/><br/>
+where |Q| is the total number of query occurrences in the test set. However, given the long tail of the data distribution, in order to compensate for species that would be underrepresented in the test set, we will use a Macro-Averaged version of the MRR (average MRR per species). </p>
+<h3 id="section-5">How to participate ?</h3>
+<p>Go to the AIcrowd PlantCLEF challenge page : <a href="https://www.aicrowd.com/challenges/lifeclef-2022-plant">https://www.aicrowd.com/challenges/lifeclef-2022-plant</a></p>
+<ol>
+<li>Each participant has to register on AIcrowd (<a href="https://www.aicrowd.com/">https://www.aicrowd.com/</a>) with username, email and password. A representative team name should be used<br/>
+as username.
+</li>
+<li>
+In order to be compliant with the CLEF requirements, participants also have to fill in the following additional fields on their profile:
+<ul>
+<li>First name</li>
+<li>Last name</li>
+<li>Affiliation</li>
+<li>Address</li>
+<li>City</li>
+<li>Country</li>
+</ul>
+</li>
+<li>
+<p>This information will not be publicly visible and will be exclusively used to contact you and to send the registration data to CLEF, which is the main organizer of all CLEF labs. Once set up, participants will have access to the dataset tab on the challenge's page. A LifeCLEF participant will be considered as registered for a task as soon as he/she has downloaded a file of the task's dataset via the dataset tab of the challenge. </p>
+</li>
+</ol>
+<h3 id="section-6">Results</h3>
+<p>A total of 8 participants submitted 45 runs. The results are encouraging despite the great difficulty of the challenge! Thanks again for all your efforts and your investment on this problem of great importance for a better knowledge of the biodiversity of plants.</p>
+<div class="scroll-table" tabindex="0"><table>
+<tr>
+<th>Team run name</th>
+<th>Aicrowd name</th>
+<th>Filename</th>
+<th>MA-MRR</th>
+</tr>
+<tr>
+<td>Mingle Xu Run 8</td>
+<td>MingleXu</td>
+<td>submission_epoch80</td>
+<td>0.62692
+</td></tr>
+<tr>
+<td>Mingle Xu Run 7</td>
+<td>MingleXu</td>
+<td>submission_epoch77</td>
+<td>0.62497
+</td></tr>
+<tr>
+<td>Mingle Xu Run 6</td>
+<td>MingleXu</td>
+<td>submission_epoch67</td>
+<td>0.61632
+</td></tr>
+<tr>
+<td>Neuon AI Run 7</td>
+<td>neuon_ai</td>
+<td>7_trusted_with_trusted_and_web_inceptionres_inception_ens</td>
+<td>0.60781
+</td></tr>
+<tr>
+<td>Neuon AI Run 3</td>
+<td>neuon_ai</td>
+<td>3_trusted_and_web_inceptionres_inception_ens</td>
+<td>0.60583
+</td></tr>
+<tr>
+<td>Neuon AI Run 4</td>
+<td>neuon_ai</td>
+<td>4_trusted_with_trusted_and_web_inceptionres_inception_ens</td>
+<td>0.60381
+</td></tr>
+<tr>
+<td>Neuon AI Run 9</td>
+<td>neuon_ai</td>
+<td>9_trusted_with_trusted_and_web_inceptionres_inception_ens</td>
+<td>0.60301
+</td></tr>
+<tr>
+<td>Mingle Xu Run 5</td>
+<td>MingleXu</td>
+<td>submission_epoch49</td>
+<td>0.60219
+</td></tr>
+<tr>
+<td>Neuon AI Run 8</td>
+<td>neuon_ai</td>
+<td>8_trusted_with_trusted_and_web_inceptionres_inception_ens_pretained</td>
+<td>0.60113
+</td></tr>
+<tr>
+<td>Neuon AI Run 5</td>
+<td>neuon_ai</td>
+<td>5_trusted_and_web_inceptionres_inception_ens_triplet_dictionary</td>
+<td>0.59892
+</td></tr>
+<tr>
+<td>Neuon AI Run 6</td>
+<td>neuon_ai</td>
+<td>6_trusted_with_trusted_and_web_inceptionres_ens</td>
+<td>0.58874
+</td></tr>
+<tr>
+<td>Mingle Xu Run 4</td>
+<td>MingleXu</td>
+<td>submission_epoch24</td>
+<td>0.58110
+</td></tr>
+<tr>
+<td>Mingle Xu Run 3</td>
+<td>MingleXu</td>
+<td>submission_epoch15</td>
+<td>0.56772
+</td></tr>
+<tr>
+<td>Mingle Xu Run 2</td>
+<td>MingleXu</td>
+<td>submission</td>
+<td>0.55865
+</td></tr>
+<tr>
+<td>Neuon AI Run 2</td>
+<td>neuon_ai</td>
+<td>2_trusted_inceptionres_inception_ens</td>
+<td>0.55358
+</td></tr>
+<tr>
+<td>Neuon AI Run 1</td>
+<td>neuon_ai</td>
+<td>1_trusted_inceptionres_5_labels</td>
+<td>0.54613
+</td></tr>
+<tr>
+<td>Chans Temple Run 10</td>
+<td>Chans_Temple_1</td>
+<td>rs34n50e_attempt_lookup_ip_agg</td>
+<td>0.51043
+</td></tr>
+<tr>
+<td>Chans Temple Run 9</td>
+<td>Chans_Temple_1</td>
+<td>rs34e_attempt_lookup_ip_agg</td>
+<td>0.49994
+</td></tr>
+<tr>
+<td>Chans Temple Run 7</td>
+<td>Chans_Temple_1</td>
+<td>naive_attempt_lookup_i_agg</td>
+<td>0.49075
+</td></tr>
+<tr>
+<td>Chans Temple Run 6</td>
+<td>Chans_Temple_1</td>
+<td>naive_attempt_lookup_agg</td>
+<td>0.48804
+</td></tr>
+<tr>
+<td>Chans Temple Run 3</td>
+<td>Chans_Temple_1</td>
+<td>naive_attempt_lookup_agg</td>
+<td>0.48804
+</td></tr>
+<tr>
+<td>Chans Temple Run 2</td>
+<td>Chans_Temple_1</td>
+<td>naive_attempt</td>
+<td>0.48661
+</td></tr>
+<tr>
+<td>Chans Temple Run 8</td>
+<td>Chans_Temple_1</td>
+<td>hydra_attempt_lookup_i_agg</td>
+<td>0.47447
+</td></tr>
+<tr>
+<td>Chans Temple Run 4</td>
+<td>Chans_Temple_1</td>
+<td>naive_attempt_logit_agg</td>
+<td>0.47034
+</td></tr>
+<tr>
+<td>Bio Machina Run 5</td>
+<td>BioMachina</td>
+<td>results-resnet50-webpretrained-trusted-epoch25</td>
+<td>0.46010
+</td></tr>
+<tr>
+<td>Bio Machina Run 6</td>
+<td>BioMachina</td>
+<td>resnet101-epoch=7-step=180424-web.trusted</td>
+<td>0.45011
+</td></tr>
+<tr>
+<td>Bio Machina Run 7</td>
+<td>BioMachina</td>
+<td>resnet101-epoch=10-step=248083-web-trusted</td>
+<td>0.44910
+</td></tr>
+<tr>
+<td>Bio Machina Run 3</td>
+<td>BioMachina</td>
+<td>results-3</td>
+<td>0.43820
+</td></tr>
+<tr>
+<td>Bio Machina Run 2</td>
+<td>BioMachina</td>
+<td>results</td>
+<td>0.43813
+</td></tr>
+<tr>
+<td>Bio Machina Run 4</td>
+<td>BioMachina</td>
+<td>results-resnet50-webpretrained-trusted-epoch10</td>
+<td>0.43606
+</td></tr>
+<tr>
+<td>Bio Machina Run 1</td>
+<td>BioMachina</td>
+<td>best_supr_hefficientnet_b4-ds=trusted-epoch=15-train_loss=1.81-train_acc=0.57--val_loss=2.33-val_acc=0.49</td>
+<td>0.41950
+</td></tr>
+<tr>
+<td>Bio Machina Run 8</td>
+<td>BioMachina</td>
+<td>results</td>
+<td>0.41240
+</td></tr>
+<tr>
+<td>Chans Temple Run 1</td>
+<td>Chans_Temple_1</td>
+<td>sanity_baseline</td>
+<td>0.00036
+</td></tr>
+<tr>
+<td>klssncse Run 1</td>
+<td>klssncse</td>
+<td>output</td>
+<td>0.00029
+</td></tr>
+<tr>
+<td>Chans Temple Run 5</td>
+<td>Chans_Temple_1</td>
+<td>naive_attempt_lookup_i_agg</td>
+<td>0.00019
+</td></tr>
+<tr>
+<td>klssncse Run 3</td>
+<td>klssncse</td>
+<td>submission-kl</td>
+<td>0.00018
+</td></tr>
+<tr>
+<td>SVJ-SSN-CSE Run 3</td>
+<td>SVJ-SSN-CSE</td>
+<td>res_final</td>
+<td>0.00015
+</td></tr>
+<tr>
+<td>WeSeePlants Run 1</td>
+<td>WeSeePlants</td>
+<td>FinalResult</td>
+<td>0.00007
+</td></tr>
+<tr>
+<td>klssncse Run 2</td>
+<td>klssncse</td>
+<td>FinalSubmission_File</td>
+<td>0.00005
+</td></tr>
+<tr>
+<td>SVJ-SSN-CSE Run 1</td>
+<td>SVJ-SSN-CSE</td>
+<td>res</td>
+<td>0.00005
+</td></tr>
+<tr>
+<td>klssncse Run 4</td>
+<td>klssncse</td>
+<td>submission-kl</td>
+<td>0.00003
+</td></tr>
+<tr>
+<td>SSN Lekshmi Run 1</td>
+<td>SSN_Lekshmi</td>
+<td>submission-kl</td>
+<td>0.00003
+</td></tr>
+<tr>
+<td>Mingle Xu Run 1</td>
+<td>MingleXu</td>
+<td>results</td>
+<td>0.00003
+</td></tr>
+<tr>
+<td>SVJ-SSN-CSE Run 2</td>
+<td>SVJ-SSN-CSE</td>
+<td>res</td>
+<td>0.00000
+</td></tr>
+</table></div>
+<p><img alt="plantclef2022results" loading="lazy" src="../files/3899812216-PlantCLEF2022_results_1.png"/></p>
+<h3 id="section-7">CEUR Working Notes</h3>
+<p>For detailed instructions, please refer to <a href="http://clef2022.clef-initiative.eu/index.php?page=Pages%2Finstructions_for_authors.html">http://clef2022.clef-initiative.eu/index.php?page=Pages/instructions_for_authors.html</a>--&gt;.<br/>
+A summary of the most important points:</p>
+<ul>
+<li>All participating teams with at least one graded submission, regardless of the score, should submit a CEUR working notes paper. </li>
+<li>Submission of reports is done through <a href="https://easychair.org/conferences/?conf=clef2022">EasyChair</a> – please <b>make absolutely sure</b> that the <b>author (names and order), title, and affiliation</b> information you provide in EasyChair match the submitted PDF exactly
+</li><li>Strict deadline for Working Notes Papers: <b>27 May 2022</b></li>
+<li>Strict deadline for CEUR-WS Camera Ready Working Notes Papers: <b>1 July 2022</b></li>
+<li>Templates are available <a href="https://drive.google.com/drive/folders/1atq0bC9hSDMicqm79Jeu6TWOR-q_BCRQ?usp=sharing">here</a></li>
+<li>Working Notes Papers should cite both the LifeCLEF 2022 overview paper as well as the PlantCLEF task overview paper, citation information will be added in the <b>Citations</b> section below as soon as the titles have been finalized.</li>
+<li><p><br/></p></li>
+<li><h3 id="section-8">Schedule</h3></li>
+<li><ul>
+<li>Jan 2022: registration opens for all LifeCLEF challenges</li>
+<li>15 February 2022: training data release</li>
+<li>1 April 2022: test data release and opening of the submission system</li>
+<li>15 May 2022: closing the submission system and release of processed results by the task organizers (online)</li>
+<li>27 May 2022: deadline for submission of working notes papers by the participants</li>
+<li>13 June 2022: notification of acceptance of working note papers [CEUR-WS proceedings]</li>
+<li>1 July 022: camera ready working notes papers of participants and organizers</li>
+<li>5-9 Sept 2022: <a href="https://clef2022.clef-initiative.eu/">CLEF 2022</a> Università di Bologna</li>
+</ul></li>
+</ul></div>
+<h2 id="uploads">Attachments</h2><div class="resource-links"><a href="../files/56a97e739e-small256fuzzr.gif">small256fuzzr.gif <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/ebe5d188ec-MRR.png">MRR.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/3899812216-PlantCLEF2022_results_1.png">PlantCLEF2022_results_1.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/197c22938c-PlantCLEF-2022-Test-data-description-and-links.txt">PlantCLEF 2022 Test data description and links.txt <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/509b140ab0-PlantCLEF-2022-Training-data-description-and-links.txt">PlantCLEF 2022 Training data description and links.txt <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></div>
+</article>
+</div>
+<div class="wrap adjacent" role="navigation" aria-label="Adjacent editions">
+<a href="../2021/index.html">← LifeCLEF 2021</a>
+<a href="../2023/index.html">LifeCLEF 2023 →</a>
+</div></main>
+<footer><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/mark.svg" width="38" height="38" alt="">LifeCLEF</a> <a href="../../publications.html">Publications</a> <a href="https://www.imageclef.org/LifeCLEF2027">Original LifeCLEF site <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="#main">Back to top ↑</a></div></footer>
+</body></html>

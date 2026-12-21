@@ -1,0 +1,13 @@
+<run id="1" team_name="Team">															<!--- id is the run number for the team "Team"  -->
+<video id="0b21f0579d247c855e05405d3ed805c1#201205251240"> 								<!--- id is the video name  -->
+   <frame id="0">																		<!--- id indicated the frame number starting from 0 -->
+      <object fish_species="Dascyllus Aruanus" h="68" w="87" x="322" y="233"/>          <!--- Fish species should be either one ot the 15 considered fish species name or "Unknown" -->
+   </frame>
+   <frame id="1">
+      <object fish_species="Dascyllus Aruanus" h="68" w="87" x="319" y="230"/>
+   </frame>
+</video>
+
+<video id="0b21f0579d247c855e05405d3ed805c1#201205251240"> 								<!--- A video tag is needed for each video in the test set -->
+</video>
+</run>

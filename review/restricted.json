@@ -1,0 +1,212 @@
+[
+  {
+    "url": "http://dl.acm.org/ft_gateway.cfm?id=2390843&ftid=1305119&dwn=1",
+    "replacement": "https://doi.org/10.1145/2390832.2390843",
+    "reason": "Crossref identifies ACM article 2390843 as Multi-organ plant identification. The DOI replaces the blocked file gateway but full text may require access."
+  },
+  {
+    "url": "http://groups.inf.ed.ac.uk/f4k/",
+    "replacement": "https://homepages.inf.ed.ac.uk/rbf/fish4knowledge/",
+    "reason": "University of Edinburgh project homepage returned 200 with the Fish4Knowledge title."
+  },
+  {
+    "url": "http://ptak.felk.cvut.cz/personal/sulcmila/models/LifeCLEF2018/",
+    "replacement": null,
+    "reason": "CVUT model directory returned 403 over HTTP and HTTPS failed to connect. No verified mirror of the 2018 weights found."
+  },
+  {
+    "url": "http://publications.hevs.ch/index.php/attachments/single/1168",
+    "replacement": "https://hal.science/hal-01629191v1/file/Lifeclef2017_BlankVersion.pdf",
+    "reason": "The HES-SO attachment loops. The HAL PDF title page confirms the 2017 LifeCLEF lab overview by Joly et al."
+  },
+  {
+    "url": "http://publications.hevs.ch/index.php/attachments/single/931",
+    "replacement": "https://inria.hal.science/hal-01182782v1/document",
+    "reason": "The HES-SO attachment loops. The Inria HAL PDF title page confirms the 2015 LifeCLEF overview by Joly et al."
+  },
+  {
+    "url": "http://www.fishbase.org/summary/5110",
+    "replacement": "https://www.fishbase.se/summary/5110",
+    "reason": "FishBase Sweden returned 200 for the same record and confirmed Dascyllus aruanus."
+  },
+  {
+    "url": "http://www.fishbase.org/summary/5448",
+    "replacement": "https://www.fishbase.se/summary/5448",
+    "reason": "FishBase Sweden returned 200 for the same record and confirmed Amphiprion clarkii."
+  },
+  {
+    "url": "http://www.fishbase.org/summary/5576",
+    "replacement": "https://www.fishbase.se/summary/5576",
+    "reason": "FishBase Sweden returned 200 for the same record and confirmed Chaetodon speculum."
+  },
+  {
+    "url": "http://www.fishbase.org/summary/5578",
+    "replacement": "https://www.fishbase.se/summary/5578",
+    "reason": "FishBase Sweden returned 200 for the same record and confirmed Chaetodon trifascialis."
+  },
+  {
+    "url": "http://www.fishbase.org/summary/5708",
+    "replacement": "https://www.fishbase.se/summary/5708",
+    "reason": "FishBase Sweden returned 200 for the same record and confirmed Neoglyphidodon nigroris."
+  },
+  {
+    "url": "http://www.fishbase.org/summary/5709",
+    "replacement": "https://www.fishbase.se/summary/5709",
+    "reason": "FishBase Sweden returned 200 for the same record and confirmed Plectroglyphidodon dickii."
+  },
+  {
+    "url": "http://www.fishbase.org/summary/7306",
+    "replacement": "https://www.fishbase.se/summary/7306",
+    "reason": "FishBase Sweden returned 200 for the same record and confirmed Myripristis kuntee."
+  },
+  {
+    "url": "http://www.fishbase.org/summary/Chromis-chrysura.html",
+    "replacement": "https://www.fishbase.se/summary/Chromis-chrysura.html",
+    "reason": "FishBase Sweden returned 200 for the same record and confirmed Chromis chrysura."
+  },
+  {
+    "url": "http://www.fishbase.org/summary/Zebrasoma-scopas.html",
+    "replacement": "https://www.fishbase.se/summary/Zebrasoma-scopas.html",
+    "reason": "FishBase Sweden returned 200 for the same record and confirmed Zebrasoma scopas."
+  },
+  {
+    "url": "http://www.fishbase.us/summary/5636",
+    "replacement": "https://www.fishbase.se/summary/5636",
+    "reason": "FishBase Sweden returned 200 for the same record and confirmed Hemigymnus melapterus."
+  },
+  {
+    "url": "http://www.fishbase.us/summary/6630",
+    "replacement": "https://www.fishbase.se/summary/6630",
+    "reason": "FishBase Sweden returned 200 for the same record and confirmed Abudefduf vaigiensis."
+  },
+  {
+    "url": "http://www.gbif.org",
+    "replacement": "https://www.gbif.org/",
+    "reason": "GBIF lists this HTTPS homepage. Automated requests received a Cloudflare 403."
+  },
+  {
+    "url": "http://www.gbif.org/dataset/d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+    "replacement": "https://www.gbif.org/dataset/d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+    "reason": "The GBIF API and indexed GBIF page identify this exact UUID as GBIF Backbone Taxonomy. HTTPS page blocks automated checks."
+  },
+  {
+    "url": "http://www.worldclim.org/version1",
+    "replacement": "https://www.worldclim.org/data/v1.4/worldclim14.html",
+    "reason": "Official WorldClim 1.4 archive documentation returned 200 for the legacy version 1 product."
+  },
+  {
+    "url": "https://doi.org/10.15468/dl.1svgnx",
+    "replacement": null,
+    "reason": "DataCite confirms this DOI for GBIF occurrence download 0023937-181108115102211. Retain the DOI despite the GBIF access restriction."
+  },
+  {
+    "url": "https://doi.org/10.15468/dl.bpst9c",
+    "replacement": null,
+    "reason": "DataCite confirms this DOI for GBIF occurrence download 0023540-181108115102211. Retain the DOI despite the GBIF access restriction."
+  },
+  {
+    "url": "https://doi.org/10.15468/dl.d9vgqp",
+    "replacement": null,
+    "reason": "DataCite confirms this DOI for GBIF occurrence download 0023539-181108115102211. Retain the DOI despite the GBIF access restriction."
+  },
+  {
+    "url": "https://doi.org/10.15468/dl.feenmn",
+    "replacement": null,
+    "reason": "DataCite confirms this DOI for GBIF occurrence download 0023941-181108115102211. Retain the DOI despite the GBIF access restriction."
+  },
+  {
+    "url": "https://doi.org/10.15468/dl.ftdyfi",
+    "replacement": null,
+    "reason": "DataCite confirms this DOI for GBIF occurrence download 0023518-181108115102211. Retain the DOI despite the GBIF access restriction."
+  },
+  {
+    "url": "https://doi.org/10.15468/dl.pzgnxq",
+    "replacement": null,
+    "reason": "DataCite confirms this DOI for GBIF occurrence download 0023943-181108115102211. Retain the DOI despite the GBIF access restriction."
+  },
+  {
+    "url": "https://doi.org/10.15468/dl.vqsrdc",
+    "replacement": null,
+    "reason": "DataCite confirms this DOI for GBIF occurrence download 0001370-171020152545675. Retain the DOI despite the GBIF access restriction."
+  },
+  {
+    "url": "https://doi.org/10.15468/dl.wrhgft",
+    "replacement": null,
+    "reason": "DataCite confirms this DOI for GBIF occurrence download 0001358-171020152545675. Retain the DOI despite the GBIF access restriction."
+  },
+  {
+    "url": "https://doi.org/10.15468/dl.xsqc29",
+    "replacement": null,
+    "reason": "DataCite confirms this DOI for GBIF occurrence download 0023534-181108115102211. Retain the DOI despite the GBIF access restriction."
+  },
+  {
+    "url": "https://learnopencv.com/mean-average-precision-map-object-detection-model-evaluation-metric/",
+    "replacement": null,
+    "reason": "The original LearnOpenCV article is indexed at this exact URL as Mean Average Precision (mAP) in Object Detection. Automated checks returned 403."
+  },
+  {
+    "url": "https://lta.cr.usgs.gov/SRTMVF",
+    "replacement": "https://doi.org/10.5066/F7F76B1X",
+    "reason": "USGS and DataCite both identify this DOI as SRTM Void Filled, the specific SRTMVF elevation product."
+  },
+  {
+    "url": "https://www.birds.cornell.edu/ccb/holger-klinck/",
+    "replacement": "https://www.birds.cornell.edu/home/staff/holger-klinck/",
+    "reason": "Cornell’s indexed staff profile names Holger Klinck and the Center for Conservation Bioacoustics. Automated checks returned 403."
+  },
+  {
+    "url": "https://www.birds.cornell.edu/home/",
+    "replacement": null,
+    "reason": "Cornell’s current homepage is indexed at this exact URL. Automated checks returned 403."
+  },
+  {
+    "url": "https://www.birds.cornell.edu/home/staff/stefan-kahl/",
+    "replacement": "https://www.birds.cornell.edu/home/staff/stefan-kahl-2/",
+    "reason": "Cornell’s current indexed staff profile confirms Stefan Kahl at the suffixed URL. Automated checks returned 403."
+  },
+  {
+    "url": "https://www.fishbase.org",
+    "replacement": "https://www.fishbase.se/",
+    "reason": "The Swedish FishBase homepage and its Search FishBase destination both returned 200."
+  },
+  {
+    "url": "https://www.gbif.org",
+    "replacement": null,
+    "reason": "The official GBIF home URL is already correct. Cloudflare rejected automated checks."
+  },
+  {
+    "url": "https://www.gbif.org/",
+    "replacement": null,
+    "reason": "The official GBIF home URL is already correct. Cloudflare rejected automated checks."
+  },
+  {
+    "url": "https://www.mdpi.com/1424-8220/22/2/633",
+    "replacement": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8779018/",
+    "reason": "PubMed Central returned the full article Automatic Fungi Recognition: Deep Learning Meets Mycology with matching DOI 10.3390/s22020633."
+  },
+  {
+    "url": "https://www.unige.ch/",
+    "replacement": null,
+    "reason": "The University of Geneva homepage returned 403. No distinct equivalent homepage verified."
+  },
+  {
+    "url": "https://www.unige.ch/medecine/isg/en/staff/andrew-durso/",
+    "replacement": null,
+    "reason": "UNIGE lists Andrew Durso among former members. No equivalent individual profile was verified."
+  },
+  {
+    "url": "https://www.unige.ch/medecine/isg/en/staff/isabelle-bolon/",
+    "replacement": "https://www.unige.ch/medecine/isg/staff/current-members/isabelle-bolon",
+    "reason": "UNIGE’s indexed Institute of Global Health directory confirms the individual profile for Isabelle Bolon. Automated checks returned 403."
+  },
+  {
+    "url": "https://www.unige.ch/medecine/isg/en/staff/rafael-ruiz-de-castaneda/",
+    "replacement": "https://www.unige.ch/medecine/isg/staff/current-members/rafael-ruiz-de-castaneda",
+    "reason": "UNIGE’s indexed Institute of Global Health directory confirms the individual profile for Rafael Ruiz de Castañeda. Automated checks returned 403."
+  },
+  {
+    "url": "https://www.worldclim.org/bioclim",
+    "replacement": "https://www.worldclim.org/data/bioclim.html",
+    "reason": "Official WorldClim Bioclimatic variables documentation returned 200."
+  }
+]

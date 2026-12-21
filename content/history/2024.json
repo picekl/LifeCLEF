@@ -1,0 +1,121 @@
+{
+  "year": 2024,
+  "source": "https://www.imageclef.org/LifeCLEF2024",
+  "summary": "PlantCLEF moved from identifying one plant at a time to finding all species visible in a plot photograph. The other challenges covered birds in India’s Western Ghats, European plant distributions, fungal recognition and snake identification.",
+  "tasks": [
+    {
+      "name": "BirdCLEF",
+      "source": "https://www.imageclef.org/node/316",
+      "summary": "Identify birds from continuous recordings in India’s Western Ghats. Teams focused on endemic, threatened and nocturnal species with few labeled examples.",
+      "dataset": "Soundscapes from the high-elevation habitats of the Western Ghats and limited training recordings for species of conservation concern.",
+      "metric": "Class-averaged ROC-AUC.",
+      "results": "The highest private score was 0.690 ROC-AUC. The competition drew 974 teams and 30,118 submissions.",
+      "resources": [
+        {
+          "label": "Results and task overview (PDF)",
+          "url": "https://ceur-ws.org/Vol-3740/paper-184.pdf"
+        },
+        {
+          "label": "Kaggle competition",
+          "url": "https://www.kaggle.com/competitions/birdclef-2024"
+        }
+      ]
+    },
+    {
+      "name": "FungiCLEF",
+      "source": "https://www.imageclef.org/node/318",
+      "summary": "Rank fungal species from photographs and observation metadata. Models had to flag species absent from training and account for the consequences of confusing edible and poisonous fungi.",
+      "dataset": "Danish Fungi 2020 provided 295,938 training images across 1,604 species. The validation set covered 2,713 species.",
+      "metric": "Accuracy, macro F1 and four custom measures, including penalties for mistakes involving unknown or poisonous species.",
+      "results": "IES placed first, followed by jack-etheredge and upupup.",
+      "resources": [
+        {
+          "label": "Competition and results",
+          "url": "https://huggingface.co/spaces/BVRA/FungiCLEF2024"
+        },
+        {
+          "label": "Danish Fungi 2020 paper",
+          "url": "https://openaccess.thecvf.com/content/WACV2022/html/Picek_Danish_Fungi_2020_-_Not_Just_Another_Image_Recognition_Dataset_WACV_2022_paper.html"
+        },
+        {
+          "label": "Training metadata",
+          "url": "http://ptak.felk.cvut.cz/plants/DanishFungiDataset/FungiCLEF2023_train_metadata_PRODUCTION.csv"
+        },
+        {
+          "label": "Evaluation code",
+          "url": "https://github.com/BohemianVRA/FGVC-Competitions/blob/main/FungiCLEF2023/evaluate.py"
+        }
+      ]
+    },
+    {
+      "name": "GeoLifeCLEF",
+      "source": "https://www.imageclef.org/node/317",
+      "summary": "Predict the plant species present at a particular place and time in Europe. Teams combined surveys with satellite imagery, climate records, soil data and land cover.",
+      "dataset": "About five million plant occurrence records and 90,000 surveys covering roughly 10,000 species. The test set contained 20,000 plots.",
+      "metric": null,
+      "results": "webmaking placed first, followed by AI2Lab and Miss Qiu.",
+      "resources": [
+        {
+          "label": "Competition and results",
+          "url": "https://www.kaggle.com/competitions/geolifeclef-2024"
+        },
+        {
+          "label": "GeoLifeCLEF code repository",
+          "url": "https://github.com/plantnet/GLC"
+        }
+      ]
+    },
+    {
+      "name": "PlantCLEF",
+      "source": "https://www.imageclef.org/PlantCLEF2024",
+      "summary": "Identify all plant species visible in a high-resolution photograph of a vegetation plot. Teams trained on individual plants and tested their models on mixed vegetation.",
+      "dataset": "Pl@ntNet images of about 7,800 species in southwestern Europe, with expert plot photographs from habitats including the Pyrenees and Mediterranean.",
+      "metric": "F1 calculated for each plot image and averaged across samples.",
+      "results": "Atlantic led with 28.73% sample-averaged F1 on the private test set. NEUON AI followed with 21.31%.",
+      "resources": [
+        {
+          "label": "Results and task overview (PDF)",
+          "url": "https://ceur-ws.org/Vol-3740/paper-187.pdf"
+        },
+        {
+          "label": "Hugging Face competition",
+          "url": "https://huggingface.co/spaces/BVRA/PlantCLEF2024"
+        },
+        {
+          "label": "Training metadata",
+          "url": "https://lab.plantnet.org/LifeCLEF/PlantCLEF2024/single_plant_training_data/PlantCLEF2024singleplanttrainingdata.csv"
+        },
+        {
+          "label": "Test images (TAR)",
+          "url": "https://lab.plantnet.org/LifeCLEF/PlantCLEF2024/vegetation_plot_test_data/PlantCLEF2024test.tar"
+        }
+      ]
+    },
+    {
+      "name": "SnakeCLEF",
+      "source": "https://www.imageclef.org/node/319",
+      "summary": "Identify snakes from photographs and locality data while limiting costly mistakes. The organizers expanded the private test set to cover more underrepresented regions.",
+      "dataset": "The 2023 development set covered 1,784 snake species. Supplementary tables related species to countries and indicated which species were venomous.",
+      "metric": "Accuracy, macro F1, venomous species confusion error and measures that penalize different mistakes according to their consequences.",
+      "results": "upupup placed first, followed by jack-etheredge and TZTEK.",
+      "resources": [
+        {
+          "label": "Competition and results",
+          "url": "https://huggingface.co/spaces/BVRA/SnakeCLEF2024"
+        },
+        {
+          "label": "Training metadata",
+          "url": "https://ptak.felk.cvut.cz/plants/plants/SnakeCLEF2023/SnakeCLEF2023-TrainMetadata-iNat.csv"
+        },
+        {
+          "label": "Additional training metadata",
+          "url": "https://ptak.felk.cvut.cz/plants/plants/SnakeCLEF2023/SnakeCLEF2023-TrainMetadata-HM.csv"
+        },
+        {
+          "label": "Validation metadata",
+          "url": "https://ptak.felk.cvut.cz/plants/plants/SnakeCLEF2023/SnakeCLEF2023-ValMetadata.csv"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GeoLifeCLEF 2020 · LifeCLEF</title>
+<meta name="description" content="For each observation site, teams predicted likely plant and animal species from aerial imagery and environmental data. They could vary the number of predictions according to the site.">
+<link rel="icon" href="../../assets/mark.svg"><link rel="stylesheet" href="../../style.css">
+<script defer src="../../site.js"></script></head>
+<body class="inner">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/mark.svg" width="38" height="38" alt="">LifeCLEF</a>
+<nav id="nav" aria-label="Main"><a href="../../index.html#challenges">Challenges</a><a href="../../index.html#schedule">Schedule</a><a href="../../index.html#archive">Archive</a><a href="../../index.html#about">About</a></nav>
+<a class="conference" href="https://clef2027.clef-initiative.eu/">CLEF 2027 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<button id="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 7h20M2 17h20"/></svg></button>
+</div></header>
+<main id="main" tabindex="-1">
+<div class="past-head">
+<div class="wrap">
+<div class="trail" role="navigation" aria-label="Breadcrumb"><a href="../../index.html#archive">← Past editions</a>
+<span aria-hidden="true">/</span><a href="index.html">LifeCLEF 2020</a>
+</div>
+<h1>GeoLifeCLEF <span>2020</span></h1>
+<p>For each observation site, teams predicted likely plant and animal species from aerial imagery and environmental data. They could vary the number of predictions according to the site.</p>
+<div class="siblings" role="navigation" aria-label="LifeCLEF 2020 challenges"><a href="index.html"  >Overview</a><a href="birdclef.html"  >BirdCLEF</a><a href="geolifeclef.html" class="selected" aria-current="page">GeoLifeCLEF</a><a href="plantclef.html"  >PlantCLEF</a><a href="snakeclef.html"  >SnakeCLEF</a></div>
+</div></div>
+<div class="wrap reading">
+<div class="index-box" role="navigation" aria-labelledby="contents">
+<h2 id="contents">On this page</h2>
+<a href="#facts">Challenge summary</a>
+<a href="#resources">Key resources</a>
+<a href="#papers-section">Publications</a>
+<a href="#record">Original description</a>
+<a href="#section-1">Motivation</a><a href="#section-2">Data collection</a><a href="#section-3">Task description</a><a href="#section-4">How to participate ?</a><a href="#section-5">Reward</a><a href="#section-6">Results</a><a href="#section-7">Credits</a>
+
+<a class="origin" href="https://www.imageclef.org/GeoLifeCLEF2020">View on ImageCLEF <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+</div>
+<article aria-label="GeoLifeCLEF 2020">
+
+<dl id="facts" aria-label="Challenge summary"><div><dt>Dataset</dt><dd>Over 1.9 million observations of 31,435 species in France and the United States, paired with environmental maps and high-resolution imagery.</dd></div><div><dt>Evaluation</dt><dd>Adaptive top-30 accuracy, allowing 30 predictions per observation on average. Fixed top-30 accuracy was the secondary metric.</dd></div><div><dt>Results</dt><dd>LIRMM Submission 3 achieved 23.3% adaptive top-30 accuracy using high-resolution imagery, land cover and elevation.</dd></div></dl>
+<h2 id="resources">Key resources</h2><div class="resource-links"><a href="http://ceur-ws.org/Vol-2696/paper_272.pdf">GeoLifeCLEF overview and results <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://www.aicrowd.com/challenges/lifeclef-2020-geo">AIcrowd challenge <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+<h2 id="papers-section">Publications</h2>
+  <ul class="related" role="list"><li class="paper"><small>2020 · GeoLifeCLEF</small>
+  <a href="https://ceur-ws.org/Vol-2696/paper_272.pdf">Overview of LifeCLEF Location-based Species Prediction Task 2020 (GeoLifeCLEF) <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Benjamin Deneu, Titouan Lorieul, Elijah Cole, Maximilien Servajean, Christophe Botella, Pierre Bonnet, Alexis Joly</p></li><li class="paper"><small>2020 · GeoLifeCLEF</small>
+  <a href="https://ceur-ws.org/Vol-2696/paper_192.pdf">Participation of LIRMM / Inria to the GeoLifeCLEF 2020 Challenge <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Benjamin Deneu, Maximilien Servajean, Pierre Bonnet, François Munoz, Alexis Joly</p></li></ul>
+  <a class="all-papers" href="../../publications.html#year-2020">All 2020 papers <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
+<h2 id="record">Original description</h2>
+<p class="notice">Archived from 2020. Dates, registration instructions and external links reflect that edition.</p>
+<div class="legacy"><p><img alt="Location-Based Species Recommendation" loading="lazy" src="../files/5d10b251fc-Capture-d-e-cran-2017-01-10-a-10.22.24.png"/></p>
+<h3 id="section-1">Motivation</h3>
+<p>Automatic prediction of the list of species most likely to be observed at a given location is useful for many scenarios related to biodiversity management and conservation. First, it could improve species identification tools (whether automatic, semi-automatic or based on traditional field guides) by reducing the list of candidate species observable at a given site.  More generally, this could facilitate biodiversity inventories through the development of location-based recommendation services (e.g. on mobile phones), encourage the involvement of citizen scientist observers, and accelerate the annotation and validation of species observations to produce large, high-quality data sets.  Last but not least, this could be used for educational purposes through biodiversity discovery applications with features such as contextualized educational pathways.</p>
+<h3 id="section-2">Data collection</h3>
+<p>The challenge will rely on a collection of millions of occurrences of plants and animals in the US and France (primarily from <a href="https://www.gbif.org/"> GBIF </a>,  <a href="https://www.inaturalist.org/"> iNaturalist </a>, <a href="https://plantnet.org/"> Pl@ntNet </a> and a few expert collections). In addition to geo-coordinates and species name, each occurrence will be matched with a set of geographic images characterizing the local landscape and environment around the occurrence. In more detail, this will include: (i) high resolution (about 1 meter per pixel) remotely sensed imagery (from <a href="https://web.archive.org/web/20220303174829/https://www.fsa.usda.gov/programs-and-services/aerial-photography/imagery-programs/naip-imagery/"> NAIP</a> for the US and from <a href="https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-ORTHO"> IGN</a> for France, (ii) bio-climatic rasters from <a href="https://www.worldclim.org/data/bioclim.html"> WorldClim</a> (1 km resolution) and (iii), land cover rasters (from <a href="https://www.mrlc.gov/"> NLCD</a> for the US (30m resolution) and from <a href="https://www.cesbio.cnrs.fr/multitemp/la-premiere-carte-doccupation-des-sols-2016-de-la-france-avec-sentinel-2/"> Cesbio</a> for France (10m resolution).</p>
+<h3 id="section-3">Task description</h3>
+<p>The detailed description of the challenge is provided on the AICrowd page of the challenge: <a href="https://www.aicrowd.com/challenges/lifeclef-2020-geo"> GeoLifeCLEF 2020 </a>.<br/>
+In a nutshell, the occurrence dataset is split in a training set with known species name labels and a test set used for the evaluation. For each occurrence in the test set (paired with the corresponding satellite image and environmental co-variates), the goal of the task will is to return a candidate set of species with associated confidence scores. The evaluation metric will be an adaptive top-K accuracy.</p>
+<h3 id="section-4">How to participate ?</h3>
+<p>See registrations instructions <a href="../2020/index.html">here</a>. Fast link to the GeoLifeCLEF challenge on AICrowd: <a href="https://www.aicrowd.com/challenges/lifeclef-2020-geo"> GeoLifeCLEF 2020 </a></p>
+<h3 id="section-5">Reward</h3>
+<p>The winner of each of the four LifeCLEF 2020 challenges will be offered a cloud credit grants of 5k USD as part of Microsoft's <a href="https://www.microsoft.com/en-us/ai/ai-for-earth">AI for earth</a> program.<br/>
+<a href="https://www.microsoft.com/en-us/ai/ai-for-earth"> <img alt="Pl@ntNet" loading="lazy" src="../files/09556e4d36-microsoft.png"/></a></p>
+<h3 id="section-6">Results</h3>
+<p>The overview paper presenting the results of the challenge is available <a href="http://ceur-ws.org/Vol-2696/paper_272.pdf"> here (ceur-ws proceeedings)</a></p>
+<p>Two participants submitted a total of 8 runs but only 3 runs were finally considered as valid:<br/>
+<img alt="geolifeclef2020results" loading="lazy" src="../files/89c4253a96-geo2020.png"/><br/>
+The method achieving the best results (LIRMM Submission 3) was based solely on a convolutional neural network (CNN) trained on the high-resolution covariates (RGB-IR imagery, land cover, and altitude). It did not make use of any bioclimatic or soil variables, which are often considered to be the most informative in the ecological literature. On the contrary, LIRMM Submission 1 was a machine learning method classically used for species distribution models (Random Forest) trained solely on the climatic and soil variables.  Submission 3 of Stanford was a baseline method that always predicted the list of the most frequent species in the training set.</p>
+<h3 id="section-7">Credits</h3>
+<p><a href="https://plantnet.org/en/"> <img alt="Pl@ntNet" loading="lazy" src="../files/8d18352083-PlantNet_logo.png"/> </a>       <a href="https://www.inria.fr/en/"> <img alt="Inria" loading="lazy" src="../files/b380563d44-INRIA_LOGO.jpg"/></a>           <a href="https://www.caltech.edu/"><img alt="Caltech" loading="lazy" src="../files/024e41c10f-caltech.jpg"/></a>       <a href="https://www.umontpellier.fr/"><img alt="UM" loading="lazy" src="../files/e71b9027ce-UM.png"/></a>       <a href="https://www.cos4cloud-eosc.eu/"><img alt="Cos4Cloud" loading="lazy" src="../files/b04aef994d-loCos4Cloud.png"/></a></p></div>
+
+</article>
+</div>
+<div class="wrap adjacent" role="navigation" aria-label="Adjacent editions">
+<a href="../2019/index.html">← LifeCLEF 2019</a>
+<a href="../2021/index.html">LifeCLEF 2021 →</a>
+</div></main>
+<footer><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/mark.svg" width="38" height="38" alt="">LifeCLEF</a> <a href="../../publications.html">Publications</a> <a href="https://www.imageclef.org/LifeCLEF2027">Original LifeCLEF site <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="#main">Back to top ↑</a></div></footer>
+</body></html>

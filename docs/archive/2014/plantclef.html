@@ -1,0 +1,701 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PlantCLEF 2014 · LifeCLEF</title>
+<meta name="description" content="Rank candidate species from one to five views of the same plant. Photographs of different organs could provide clues that a single leaf or flower could not.">
+<link rel="icon" href="../../assets/mark.svg"><link rel="stylesheet" href="../../style.css">
+<script defer src="../../site.js"></script></head>
+<body class="inner">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/mark.svg" width="38" height="38" alt="">LifeCLEF</a>
+<nav id="nav" aria-label="Main"><a href="../../index.html#challenges">Challenges</a><a href="../../index.html#schedule">Schedule</a><a href="../../index.html#archive">Archive</a><a href="../../index.html#about">About</a></nav>
+<a class="conference" href="https://clef2027.clef-initiative.eu/">CLEF 2027 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<button id="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 7h20M2 17h20"/></svg></button>
+</div></header>
+<main id="main" tabindex="-1">
+<div class="past-head">
+<div class="wrap">
+<div class="trail" role="navigation" aria-label="Breadcrumb"><a href="../../index.html#archive">← Past editions</a>
+<span aria-hidden="true">/</span><a href="index.html">LifeCLEF 2014</a>
+</div>
+<h1>PlantCLEF <span>2014</span></h1>
+<p>Rank candidate species from one to five views of the same plant. Photographs of different organs could provide clues that a single leaf or flower could not.</p>
+<div class="siblings" role="navigation" aria-label="LifeCLEF 2014 challenges"><a href="index.html"  >Overview</a><a href="plantclef.html" class="selected" aria-current="page">PlantCLEF</a><a href="birdclef.html"  >BirdCLEF</a><a href="fishclef.html"  >FishCLEF</a></div>
+</div></div>
+<div class="wrap reading">
+<div class="index-box" role="navigation" aria-labelledby="contents">
+<h2 id="contents">On this page</h2>
+<a href="#facts">Challenge summary</a>
+<a href="#resources">Key resources</a>
+<a href="#papers-section">Publications</a>
+<a href="#record">Original description</a>
+<a href="#section-1">Context</a><a href="#section-2">Task Overview</a><a href="#section-3">Dataset</a><a href="#section-4">Task description</a><a href="#section-5">Goal</a><a href="#section-6">Training and test data</a><a href="#section-7">Run format</a><a href="#section-8">Metrics</a><a href="#section-9">How to register for the task</a><a href="#section-10">Schedule</a><a href="#section-11">Frequently asked questions</a><a href="#section-12">Results</a><a href="#section-13">Main task</a><a href="#section-14">Complementary results on images</a><a href="#section-15">Complementary results on images detailed by organs</a><a href="#section-16">Contacts</a>
+<a href="#uploads">Attachments (20)</a>
+<a class="origin" href="https://www.imageclef.org/2014/lifeclef/plant">View on ImageCLEF <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+</div>
+<article aria-label="PlantCLEF 2014">
+
+<dl id="facts" aria-label="Challenge summary"><div><dt>Dataset</dt><dd>Pl@ntView covered 500 species of herbs, trees and ferns. The split included 47,815 training images and 8,163 test observations illustrated by 13,146 images.</dd></div><div><dt>Evaluation</dt><dd>Average the reciprocal rank of the correct species for each contributor, then average across contributors.</dd></div><div><dt>Results</dt><dd>IBM AU Run 4 scored 0.471 on the main task. Ten groups submitted 27 observation runs.</dd></div></dl>
+<h2 id="resources">Key resources</h2><div class="resource-links"><a href="http://ceur-ws.org/Vol-1180/CLEF2014wn-Life-JolyEt2014a.pdf">Task overview paper <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://lab.plantnet.org/LifeCLEF/PlantCLEF2014/TrainPackages/PlantCLEF2014trainAllInOne.tar">Training images <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://lab.plantnet.org/LifeCLEF/PlantCLEF2014/TestPackages/PlantCLEF2014test.tar">Test images <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://lab.plantnet.org/LifeCLEF/PlantCLEF2014/TestPackages/PlantCLEF2014LastPackage.tar.gz">Final package <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../files/3a630d49f9-PlantCLEF2014ResultsOnObservations_0.png">Observation scores <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></div>
+<h2 id="papers-section">Publications</h2>
+  <ul class="related" role="list"><li class="paper"><small>2014 · PlantCLEF</small>
+  <a href="https://ceur-ws.org/Vol-1180/CLEF2014wn-Life-JolyEt2014a.pdf">LifeCLEF Plant Identification Task 2014 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Alexis Joly, Hervé Goëau</p></li><li class="paper"><small>2014 · PlantCLEF</small>
+  <a href="https://ceur-ws.org/Vol-1180/CLEF2014wn-Life-BanhalmiEt2014.pdf">Wlab of University of Szeged at ImageCLEF 2014 Plant Identification Task <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>András Bánhalmi, Dénes Paczolay, Vilmos Bilicki, László Nyúl, Árpád Sárosi</p></li><li class="paper"><small>2014 · PlantCLEF</small>
+  <a href="https://ceur-ws.org/Vol-1180/CLEF2014wn-Life-ChenEt2014.pdf">IBM Research Australia at LifeCLEF2014: Plant Identification Task <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Qiang Chen, Mani Abedini, Rahil Garnavi, Xi Liang</p></li><li class="paper"><small>2014 · PlantCLEF</small>
+  <a href="https://ceur-ws.org/Vol-1180/CLEF2014wn-Life-DimitrovskiEt2014.pdf">Maestra at LifeCLEF 2014 Plant Task: Plant Identification using Visual Data <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Ivica Dimitrovski, Gjorgji Madjarov, Dragi Kocev, Petre Lameski</p></li><li class="paper"><small>2014 · PlantCLEF</small>
+  <a href="https://ceur-ws.org/Vol-1180/CLEF2014wn-Life-FakhfakhEt2014.pdf">A Visual Search of Multimedia Documents in ImageCLEF 2014 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Sana Fakhfakh Akrout, Belhassen Akrout, Mohamed Tmar, Walid Mahdi</p></li><li class="paper"><small>2014 · PlantCLEF</small>
+  <a href="https://ceur-ws.org/Vol-1180/CLEF2014wn-Life-GoeauEt2014b.pdf">PlantNet Participation at LifeCLEF2014 Plant Identification Task <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Hervé Goëau, Alexis Joly, Itheri Yahiaoui</p></li><li class="paper"><small>2014 · PlantCLEF</small>
+  <a href="https://ceur-ws.org/Vol-1180/CLEF2014wn-Life-IssolahEt2014.pdf">Plant Species Recognition using Bag-Of-Word with SVM Classifier in the Context of the LifeCLEF Challenge <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Mohamed Issolah, Diane Lingrand, Frederic Precioso</p></li><li class="paper"><small>2014 · PlantCLEF</small>
+  <a href="https://ceur-ws.org/Vol-1180/CLEF2014wn-Life-KaramtiEt2014.pdf">MIRACL at ImageCLEF 2014: Plant Identification Task <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Hanen Karamti, Sana Fakhfakh, Mohamed Tmar, Faiez Gargouri</p></li><li class="paper"><small>2014 · PlantCLEF</small>
+  <a href="https://ceur-ws.org/Vol-1180/CLEF2014wn-Life-SunderhaufEt2014.pdf">Fine-Grained Plant Classification Using Convolutional Neural Networks for Feature Extraction <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Niko Sunderhauf, Chris Mccool, Ben Upcroft, Tristan Perez</p></li><li class="paper"><small>2014 · PlantCLEF</small>
+  <a href="https://ceur-ws.org/Vol-1180/CLEF2014wn-Life-SzucsEt2014.pdf">Viewpoints Combined Classification Method in Image-based Plant Identification Task <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Gábor Szűcs, Dávid Papp, Dániel Lovas</p></li><li class="paper"><small>2014 · PlantCLEF</small>
+  <a href="https://ceur-ws.org/Vol-1180/CLEF2014wn-Life-YanicogluEt2014.pdf">Sabanci-Okan System at LifeCLEF 2014 Plant Identification Competition <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <p>Berrin Yanikoglu, S.Tolga Yildiran, Caglar Tirkaz, Erchan Aptoula</p></li></ul>
+  <a class="all-papers" href="../../publications.html#year-2014">All 2014 papers <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
+<h2 id="record">Original description</h2>
+<p class="notice">Archived from 2014. Dates, registration instructions and external links reflect that edition.</p>
+<div class="legacy"><p><img alt="banniere" loading="lazy" src="../files/2a0668cfe8-BanniereMini.png"/></p>
+<p><br/></p>
+<div class="scroll-table" tabindex="0"><table>
+<tbody>
+<tr>
+<td> News </td>
+</tr>
+<tr>
+<td><em>A direct link to the overview of the task:<br/>
+<a href="http://ceur-ws.org/Vol-1180/CLEF2014wn-Life-JolyEt2014a.pdf">LifeCLEF Plant Identification Task 2014, CLEF 2014 working notes, Goëau H., Joly A., Bonnet P., Selmi S., Molino J-F., Barthélémy D. and Boujemaa N., LifeCLEF 2014 working notes, Sheffield, United Kingdom.</a></em></td>
+</tr>
+<tr>
+<td><em>10.02.2015 The public packages containing all the data of the LifeCLEF 2014 plant retrieval task are now available (including the ground truth, an executable in order to compute new scores, the working notes and some additional informations). The entire data is under Creative Common license. You can download it using the following urls:<br/>
+<a href="https://lab.plantnet.org/LifeCLEF/PlantCLEF2014/TrainPackages/PlantCLEF2014trainAllInOne.tar">https://lab.plantnet.org/LifeCLEF/PlantCLEF2014/TrainPackages/PlantCLEF2...</a><br/>
+<a href="https://lab.plantnet.org/LifeCLEF/PlantCLEF2014/TestPackages/PlantCLEF2014test.tar">https://lab.plantnet.org/LifeCLEF/PlantCLEF2014/TestPackages/PlantCLEF20...</a><br/>
+<a href="https://lab.plantnet.org/LifeCLEF/PlantCLEF2014/TestPackages/PlantCLEF2014LastPackage.tar.gz">https://lab.plantnet.org/LifeCLEF/PlantCLEF2014/TestPackages/PlantCLEF20...</a><br/>
+</em></td>
+</tr>
+</tbody>
+</table></div>
+<p><br/></p>
+<h3 id="section-1">Context</h3>
+<p>If agricultural development is to be successful and biodiversity is to be conserved, then accurate knowledge of the identity, geographic distribution and uses of plants is essential. Unfortunately, such basic information is often only partially available for professional stakeholders, teachers, scientists and citizens, and often incomplete for ecosystems that possess the highest plant diversity. So that simply identifying plant species is usually a very difficult task, even for professionals (such as farmers or wood exploiters) or for the botanists themselves. Using image retrieval technologies is nowadays considered by botanists as a promising direction in reducing this taxonomic gap. Evaluating recent advances of the IR community on this challenging task might therefore have a strong impact. The organization of this task is funded by the French project <a href="https://plantnet.org/en/">Pl@ntNet </a>(INRIA, CIRAD, Telabotanica) and the French CNRS program MASTODONS.</p>
+<p><a href="https://plantnet.org/"> <img alt="PlantNet" loading="lazy" src="../files/46a446184c-plantnet_logo.png"/></a>      <a href="http://www.cnrs.fr/index.php"> <img alt="CNRS" loading="lazy" src="../files/5a1acd7d30-CNRSfilaire-grand.jpg"/> </a></p>
+<h3 id="section-2">Task Overview</h3>
+<p>Following the success of the three previous <a href="http://www.imageclef.org/2013/plant">ImageCLEF 2011-13</a> plant identification tasks, we are glad to organize this year a new challenge dedicated to botanical data. The task will be focused on tree, herbs and ferns species identification based on different types of images. Main novelties compared to the last years are the following (see bellow for more explanations):<br/>
+ - an explicit <strong>multi-image query</strong> scenario<br/>
+ - <strong>user ratings on image quality</strong><br/>
+ - a <strong>new type of view called "Branch"</strong> additionally to the 6 others views: Scan (scan or scan-like pictures of leaf), photos of Flower, Fruit, Stem, Leaf and Entire views<br/>
+ - and basically <strong>more species</strong>: the number of species will be this year about 500, which is an important step towards covering the entire flora of a given region.</p>
+<p><strong>Multi-image query</strong><br/>
+The motivation of the task is to fit better with a real scenario where one user tries to identify a plant by observing its different organs, such as it has been demonstrated in <a href="https://doi.org/10.1145/2390832.2390843">[MAED2012]</a>. Indeed, botanists usually observe simultaneously several organs like the leaves and the fruits or the flowers in order to disambiguate species which could be confused if only one organ were observed. Moreover, if only one organ is observed, such as the bark of a deciduous plant during winter where nothing else is observable, then the observation of this organ with several photos related to different point of views could be more informative than only one point of view.<br/>
+<strong>Thus, contrary to the previous years, the species identification task won't be image-centered but OBSERVATION-centered.</strong> The aim of the task will be to produce a list of relevant species for each <strong>observation of a plant</strong> of the test dataset, i.e. one or a set of several pictures related to a same <em>event</em>: one same person photographing several detailed views on various organs the same day with the same device with the same lightening conditions observing one same plant.</p>
+<p><img alt="prunus" loading="lazy" src="../files/95a65ba1bb-OnePrunus.png"/><br/>
+<em>One observation of one individual-plant observed the same day by a same author involving several pictures with the same Observation ID. If this observation is in the test dataset, participants of the task will have to produce a list of relevant species according to the set of the 6 pictures.</em></p>
+<p><strong>User ratings on image quality </strong><br/>
+The training and test data will be composed of images collected through a citizen sciences initiative that was initiated 4 years ago in collaboration with <a href="http://www.tela-botanica.org/site:accueil?langue=en">Tela Botanica</a> (social network of amateur and expert botanists). This makes the task closer to the conditions of a real-world application: (i) images of the same species are coming from distinct plants living in distinct areas (ii) pictures are taken by different users that might not used the same protocol to acquire the images (iii) pictures are taken at different periods in the year. Additional information will include contextual meta-data (author, date, locality name) and some EXIF data.<br/>
+An important novelty this year is the vote annotation for most of the pictures. These annotations are collectively produced by the Tela Botanica members through a collaborative web tool called <a href="http://www.tela-botanica.org/appli:pictoflora">pictoflora</a> released one year ago now.</p>
+<p>The following table gives some examples of pictures with the average of the user ratings on image quality, and illustrates at the same time the different types of views (the "LeafScan" views, the photographs of "Leaf", "Flower", "Fruit", "Stem", "Entire", and the new view called "Branch"). More the value is close to 5, more the organ is well photographed, typically a close-up photo where the organ covers a wide surface of the picture, sharp while the background is optically blurred thanks to a short deep-of-field, and thus with a clear and useful visual content for helping the plant identification. At the opposite, more the value is close to 1, less the picture is helpful for identifying the species for various reasons: the picture is globally blurred or the organ is out of focus, the organ is to small or/and the background is predominant with a sharp visual content like grass or leafage of other plants, the organ is too damaged like old fruit or dry leaves, some external object like a ruler, a pen or a coin for giving some information on size, etc.<br/>
+<strong>Participants will be free to exploit or not all the pictures of the training dataset according to these user rating informations.</strong></p>
+<div class="scroll-table" tabindex="0"><table>
+<tr>
+<td><strong>Stars</strong></td>
+<td><img alt="" loading="lazy" src="../files/7d0d7a37ae-5stars.png"/></td>
+<td><img alt="" loading="lazy" src="../files/eed82273db-4stars.png"/></td>
+<td><img alt="" loading="lazy" src="../files/f15861501d-3stars.png"/></td>
+<td><img alt="" loading="lazy" src="../files/6ba9727a6a-2stars.png"/></td>
+<td><img alt="" loading="lazy" src="../files/94fb3b7140-1stars.png"/></td>
+</tr>
+<tr>
+<td><strong>Branch<br/> Cercis silliquastrum L.</strong></td>
+<td><a href="http://www.tela-botanica.org/appli:cel-img:000073372XS.jpg">External image</a></td>
+<td><a href="http://www.tela-botanica.org/appli:cel-img:000067108XS.jpg">External image</a></td>
+<td><a href="http://www.tela-botanica.org/appli:cel-img:000116894XS.jpg">External image</a></td>
+<td><a href="http://www.tela-botanica.org/appli:cel-img:000026690XS.jpg">External image</a></td>
+<td><a href="http://www.tela-botanica.org/appli:cel-img:000027113XS.jpg">External image</a></td>
+</tr>
+<tr>
+<td><strong>Entire<br/> Quercus ilex L.</strong></td>
+<td><a href="http://www.tela-botanica.org/appli:cel-img:000156540XS.jpg">External image</a></td>
+<td><a href="http://www.tela-botanica.org/appli:cel-img:000133683XS.jpg">External image</a></td>
+<td><a href="http://www.tela-botanica.org/appli:cel-img:000090565XS.jpg">External image</a></td>
+<td><a href="http://www.tela-botanica.org/appli:cel-img:000070068XS.jpg">External image</a></td>
+<td><a href="http://www.tela-botanica.org/appli:cel-img:000050898XS.jpg">External image</a></td>
+</tr>
+<tr>
+<td><strong>Leaf (photo)<br/> Pittosporum tobira L.</strong></td>
+<td><a href="http://www.tela-botanica.org/appli:cel-img:000027409XS.jpg">External image</a></td>
+<td><a href="http://www.tela-botanica.org/appli:cel-img:000032898XS.jpg">External image</a></td>
+<td><a href="http://www.tela-botanica.org/appli:cel-img:000018114XS.jpg">External image</a></td>
+<td><a href="http://www.tela-botanica.org/appli:cel-img:000155936XS.jpg">External image</a></td>
+<td><a href="http://www.tela-botanica.org/appli:cel-img:000133409XS.jpg">External image</a></td>
+</tr>
+<tr>
+<td><strong>Leaf (scan &amp; scan-like)<br/> Hedera helix L.</strong></td>
+<td><a href="http://www.tela-botanica.org/appli:cel-img:000155003XS.jpg">External image</a></td>
+<td><a href="http://www.tela-botanica.org/appli:cel-img:000116877XS.jpg">External image</a></td>
+<td><a href="http://www.tela-botanica.org/appli:cel-img:000111130XS.jpg">External image</a></td>
+<td><a href="http://www.tela-botanica.org/appli:cel-img:000093748XS.jpg">External image</a></td>
+<td><a href="http://www.tela-botanica.org/appli:cel-img:000069409XS.jpg">External image</a></td>
+</tr>
+<tr>
+<td><strong>Flower<br/> Papaver rhoeas L.</strong></td>
+<td><a href="http://www.tela-botanica.org/appli:cel-img:000158123XS.jpg">External image</a></td>
+<td><a href="http://www.tela-botanica.org/appli:cel-img:000028620XS.jpg">External image</a></td>
+<td><a href="http://www.tela-botanica.org/appli:cel-img:000155955XS.jpg">External image</a></td>
+<td><a href="http://www.tela-botanica.org/appli:cel-img:000132765XS.jpg">External image</a></td>
+<td><a href="http://www.tela-botanica.org/appli:cel-img:000040940XS.jpg">External image</a></td>
+</tr>
+<tr>
+<td><strong>Fruit<br/> Crataegus monogyna L.</strong></td>
+<td><a href="http://www.tela-botanica.org/appli:cel-img:000092909XS.jpg">External image</a></td>
+<td><a href="http://www.tela-botanica.org/appli:cel-img:000191950XS.jpg">External image</a></td>
+<td><a href="http://www.tela-botanica.org/appli:cel-img:000091749XS.jpg">External image</a></td>
+<td><a href="http://www.tela-botanica.org/appli:cel-img:000092484XS.jpg">External image</a></td>
+<td><a href="http://www.tela-botanica.org/appli:cel-img:000110159XS.jpg">External image</a></td>
+</tr>
+<tr>
+<td><strong>Stem<br/> Betula pendula L.</strong></td>
+<td><a href="http://www.tela-botanica.org/appli:cel-img:000065958XS.jpg">External image</a></td>
+<td><a href="http://www.tela-botanica.org/appli:cel-img:000065953XS.jpg">External image</a></td>
+<td><a href="http://www.tela-botanica.org/appli:cel-img:000087600XS.jpg">External image</a></td>
+<td><a href="http://www.tela-botanica.org/appli:cel-img:000069181XS.jpg">External image</a></td>
+<td><a href="http://www.tela-botanica.org/appli:cel-img:000015600XS.jpg">External image</a></td>
+</tr>
+</table></div>
+<p>All the dataset is built and produced collaboratively by the Tela Botanica members: the quality votes, but also the view tags on each pictures, and the taxonomical names associated to the observations through a second online tool called <a href="http://www.tela-botanica.org/appli:identiplante">Identiplante</a>. It means that the annotations, the rates and the species names are revised and slightly improved days by days, but some errors can occur in the dataset.</p>
+<h3 id="section-3">Dataset </h3>
+<p>The task will be based on the Pl@ntView dataset which focuses on 500 herb, tree and fern species centered on France (some plants observations are from neighboring countries). It contains more than 60000 pictures belonging each to one of the 7 types of view reported into the meta-data, in a xml file (one per image) with explicit tags.</p>
+<p>To sum up each image is associated with the following meta-data:<br/>
+ - <strong>ObservationId</strong>: the plant observation ID from which several pictures can be associated<br/>
+ - <strong>FileName</strong><br/>
+-  <strong>MediaId</strong><br/>
+ - View <strong>Content</strong>: Branch, Entire, Flower, Fruit, Leaf, LeafScan, Stem<br/>
+ - <strong>ClassId</strong>: the class number ID that must be used as ground-truth. It is a numerical taxonomical number used by Tela Botanica<br/>
+ - <strong>Species</strong> the species names (containing 3 parts: the Genus name, the Species name, the author(s) who discovered or revised the name of the species)<br/>
+ - <strong>Genus</strong>: the name of the Genus, one level above the Species in the taxonomical hierarchy used by Tela Botanica<br/>
+ - <strong>Family</strong>: the name of the Family, two levels above the Species in the taxonomical hierarchy used by Tela Botanica<br/>
+ - <strong>Date</strong>: (if available) the date when the plant was observed,<br/>
+ - <strong>Vote</strong>: the (round up) average of the user ratings on image quality<br/>
+ - <strong>Locality</strong>: (if available) locality name, most of the time a town<br/>
+ - <strong>Latitude &amp; Longitude</strong>: (if available) the GPS coordinates of the observation in the EXIF metadata, or, if no GPS information were found in the EXIF, the GPS coordinates of the locality where the plant was observed (only for the towns of metropolitan France)<br/>
+ - <strong>Author</strong>: name of the author of the picture,<br/>
+And if the image was included in previous plant task:<br/>
+ - <strong>Year</strong>: ImageCLEF2011, ImageCLEF2012, ImageCLEF2013, PlantCLEF2014 when the image was integrated in the benchmark<br/>
+ - <strong>IndividualPlantId2013</strong>: the plant observation ID used last year during the ImageCLEF2013 plant task,<br/>
+ - <strong>ImageID2013</strong>: the image id.jpg used in 2013.</p>
+<p>We provide here a set of 2 files related to one image: the picture and its associated xml file:<br/>
+ - <a href="../files/3f468ca9d8-6.jpg"> 6.jpg</a><br/>
+ - <a href="../files/1b67cc7a28-6.txt"> 6.xml</a></p>
+<p>Partial meta-data information can be found in the image's EXIF, and might include:<br/>
+- the camera or the scanner model,<br/>
+- the image resolutions and the dimensions,<br/>
+- for photos, the optical parameters, the white balance, the light measures…</p>
+<p>All data are published under a creative commons license.</p>
+<p><strong>Please notice that, to allow a fair evaluation, it will be strictly forbidden to use more external online resources as training data to enrich the provided one.</strong></p>
+<h3 id="section-4">Task description</h3>
+<h3 id="section-5">Goal</h3>
+<p>The task will be evaluated as a plant species retrieval task based on multi-image plant observations queries. The goal is to retrieve the correct plant species among the top results of a ranked list of species returned by the evaluated system. Contrary to previous plant identification benchmarks, queries are not defined as single images but as <strong>plant observations</strong>, meaning a set of 1 to 5 images depicting the same individual plant observed by the same person the same day. Each image of a query observation is associated with a single view type (entire plant, branch, leaf, fruit, flower, stem or leaf scan) and with contextual meta-data (data, location, author).  Each participating group is allowed to submit up to 4 runs built from different methods. <b>Semi-supervised and interactive approaches</b>, particularly for segmenting leaves from the background, are allowed but will be compared independently from fully automatic methods. Any human assistance in the processing of the test queries has therefore to be <b>signaled in the submitted runs</b> (see next section on how to do that). </p>
+<h3 id="section-6">Training and test data</h3>
+<p>A part of PlantCLEF dataset will be provided as training data whereas the remaining part will be used later as test data. Training AND test pictures used during <a href="http://www.imageclef.org/2013/plant">ImageCLEF 2013 Plant Identification Task </a> are mostly part from the dataset and they will be systematically included in the training set. Test observation will be chosen by randomly sampling 1/3 of the observations of each species.</p>
+<p>- The training data finally results in 47815 images (1987 of "Branch", 6356 photographs of "Entire", 13164 of Flower", 3753 "Fruit", 7754 of "Leaf", 3466 "Stem" and 11335 scans and scan-like pictures of leaf) with complete xml files associated to them. Download link of training data will be sent to participants on 15/01/2014.</p>
+<p>- The test data results in 8163 plant-observation-queries. These queries are based on 13146 images (731 of "Branch", 2983 photographs of "Entire", 4559 of Flower", 1184 "Fruit", 2058 of "Leaf", 935 "Stem" and 696 scans and scan-like pictures of leaf) with purged xml files, i.e without the taxon name (the ground truth), the vernacular name (common name of the plant) and the image quality ratings (that would not be available at query stage in a real-world mobile application).<br/>
+The queries are expressed in the ObservationId field in the purged xml, but an explicitly list of queries can be found here: <a href="../files/d65f3a8137-QueriesObservationId_0.txt">http://www.imageclef.org/system/files/QueriesObservationId_0.txt</a><br/>
+The link between the queries and the images are expressed with the ObservationId and FileName fields in each purged xml files, but an explicitly map between the test images and the queries can be found here:<br/>
+<a href="../files/1412682d5e-TestImageToObservationIdQuery.txt">http://www.imageclef.org/system/files/TestImageToObservationIdQuery.txt</a></p>
+<p>Participants are allowed to train distinct classifiers, use different training subsets or use distinct methods for each type of view. </p>
+<h3 id="section-7">Run format</h3>
+<p>The <b>run file</b> must be named as "teamname_runX.run" where X is the identifier of the run (i.e. 1, 2, 3 or 4). The run file has to contain as much lines as the total number of predictions, with at least one prediction per test observation plant and a maximum of 500 predictions per test image (500 being the total number of species). Each prediction item (i.e. each line of the run file) has to respect the following format:</p>
+<p>&lt;ObservationId;ClassId;rank;score&gt;</p>
+<p>The ClassId is the main taxonomical number in an official french taxonomical referential used by Tela Botanica and helping botanists to deal with synonymy. &lt;rank&gt; is the ranking of a given species for a given test ObservationId. &lt;Score&gt; is a confidence score of a prediction item (the lower the score the lower the confidence). Here is a short fake run example respecting this format on only 8 test observations:<br/>
+<a href="../files/a8f198a2f8-fakeRunFile_0.txt">myteam_run3.txt</a> </p>
+<p>The order of the prediction items (i.e. the lines of the run file) has no influence on the evaluation metric, so that contrary to our example prediction items might be sorted in any way. On the other side, the <b>&lt;rank&gt; field is the most important one since it will be used as the main key to sort species and compute the final metric.</b></p>
+<p>For each submitted run, please give in the submission system a description of the run. A combobox will specify wether the run was performed fully automatically or with a human assistance in the processing of the queries. Then, a textarea should contain a short description of the used method, particularly for helping differentiating the different runs submitted by the same group, for instance:<br/>
+<em>selecting only pictures with a vote &gt;1 in the training dataset, and for each image of the test observation plant: matching-based method using SIFT features, RANSAC algorithm and K-NN classifier with K=20 in order to produce a probability distribution. Then bayesian rule for combining the probabilities for producing a species list following a decreasing order of final probabilities</em><br/>
+Optionally, you can add one or several bibtex reference(s) to publication(s) describing the method more in details.</p>
+<p>For each submitted run, it will be asked (<strong>optional but highly recommended</strong>) to produce a second run file detailing species prediction at image level like previous years, before the combination of multiple-image of the observation query. This <b>complementary run file</b> must be named as "teamname_runX_image.run" where X is the identifier of the run (i.e. 1,2 or 3). The run file has to contain as much lines as the total number of predictions, with at least one prediction per test image and a maximum of 500 predictions per test image (500 being the total number of species). Each prediction item (i.e. each line of the file) has to respect the following format :<br/>
+&lt;test_image_name.jpg;ClassId;rank;score&gt;</p>
+<p>Here is a fake run example respecting this format:<br/>
+<a href="../files/3a412029ca-fakeRunImageFile.txt">myteam_run3_image.txt</a><br/>
+This optional file will be very useful in order to analysis how much the combination of pictures from a same plant contribute to the final contribution comparing a single image species prediction. Moreover, it will enable to produce detailed scores by type of view like the three previous years.</p>
+<h3 id="section-8">Metrics</h3>
+<p>The primary metric used to evaluate the submitted runs will be a score related to the rank of the correct species in the list of retrieved species. Each plant observation test will be attributed with a score between 0 and 1: of 1 if the 1st returned species is correct and will decrease quickly while the rank of the correct species increases. An average score will then be computed on all test individual plant. A simple mean on all plant observation test would however introduce some bias. Indeed, we remind that the PlantCLEF dataset was built in a collaborative manner. So that few contributors might have provided much more observations and pictures than many other contributors who provided few. Since we want to evaluate the ability of a system to provide correct answers to all users, we rather measure the mean of the average classification rate per author. Finally, our primary metric is defined as the following average classification score S:</p>
+<p><img alt="texte_alternatif" loading="lazy" src="../files/9896992bd7-Score2014_0.png"/> </p>
+<p>U : number of users (who have at least one image in the test data)<br/>
+Pu : number of individual plants observed by the u-th user<br/>
+Su,p : score between 1 and 0 equals to the inverse of the rank of the correct species (for the p-th plant observed by the u-th user) </p>
+<p>A secondary metric will be used to evaluate the complementary submitted runs providing species determinations at the image level. Each test image will be attributed with a score between 0 and 1 : of 1 if the 1st returned species is correct and will decrease quickly while the rank of the correct species increases. An average score will then be computed on all test images. Following the same motivations express above, a simple mean on all test images would however introduce some bias. Some authors sometimes provided many pictures of the same individual plant (to enrich training data with less efforts). Since we want to evaluate the ability of a system to provide the correct answer based on a single plant observation, we also have to average the classification rate on each individual plant. Finally, our secondary metric is defined as the following average classification score S:<br/>
+<img alt="texte_alternatif" loading="lazy" src="../files/25c71133a9-equation-score.jpg"/> </p>
+<p>U : number of users (who have at least one image in the test data)<br/>
+Pu : number of individual plants observed by the u-th user<br/>
+Nu,p : number of pictures taken from the p-th plant observed by the u-th user<br/>
+Su,p,n : score between 1 and 0 equals to the inverse of the rank of the correct species (for the n-th picture taken from the p-th plant observed by the u-th user)</p>
+<h3 id="section-9">How to register for the task</h3>
+<p>LifeCLEF will use the ImageCLEF <a href="http://medgift.hevs.ch:8080/CLEF2014/faces/Login.jsp">registration interface</a>. Here you can choose a user name and a password. This registration interface is for example used for the submission of runs.  If you already have a login from the former ImageCLEF benchmarks you can migrate it to LifeCLEF 2014 <a href="http://medgift.hevs.ch:8080/ImageClefEvents/">here</a> </p>
+<h3 id="section-10">Schedule</h3>
+<ul>
+<li>01.12.2013:  Registration opens (<a href="http://lifeclef.org/2014">register here</a>) </li>
+<li>15.01.2014:  training data release</li>
+<li>19.03.2014:  test data release</li>
+<li><strike>08.05.2014</strike><strong>15.05.2014:</strong> deadline for submission of runs</li>
+<li><strike>15.05.2014</strike><strong>22.05.2014:</strong>release of results</li>
+<li>07.06.2014: deadline for submission of working notes</li>
+<li>15-18.09.2014:  CLEF 2014 Conference (Sheffield, UK)</li>
+</ul>
+<h2> </h2>
+<h3 id="section-11">Frequently asked questions</h3>
+<p><b>In the "test" dataset there are associated xml files where "Content" attributes are indicated. Are we allowed to use this information during the prediction task or would it be considered as a manual intervention on the process.</b></p>
+<ul><li>Yes, you are allowed to use this information during the prediction (like in the two previous years). We consider that species identification is a very challenging task and we don't want to add more difficulties with an organ/view prediction step.</li></ul>
+<h2> </h2>
+<h3 id="section-12">Results </h3>
+<p>A total of 10 participating groups submitted 27 runs focusing on plant observations. 6 teams submitted 14 complementary runs on images. Thanks to all of you for your efforts and your constructive feedbacks regarding the organization.</p>
+<h3 id="section-13">Main task </h3>
+<p>The following graphic and table show the scores obtained on the main task on multi-image plant observation queries.<br/>
+<a href="../files/3a630d49f9-PlantCLEF2014ResultsOnObservations_0.png"> <img alt="ObservationScores" loading="lazy" src="../files/3a630d49f9-PlantCLEF2014ResultsOnObservations_0.png"/> </a> </p>
+<p>&lt;<br/>
+</p><div class="scroll-table" tabindex="0"><table>
+<tr>
+<th>Run name</th>
+<th>Run filename</th>
+<th>Score</th>
+</tr>
+<tr>
+<td>IBM AU Run 4</td>
+<td>1400024261057__ibmau_run4</td>
+<td>0,471</td>
+</tr>
+<tr>
+<td>IBM AU Run 3</td>
+<td>1399956011853__ibmau_run3</td>
+<td>0,459</td>
+</tr>
+<tr>
+<td>IBM AU Run 2</td>
+<td>1399341122320__ibmau_run2</td>
+<td>0,454</td>
+</tr>
+<tr>
+<td>PlantNet Run 2</td>
+<td>1400190690390__PlantNet_run2</td>
+<td>0,289</td>
+</tr>
+<tr>
+<td>PlantNet Run 3</td>
+<td>1400191097248__PlantNet_run3</td>
+<td>0,289</td>
+</tr>
+<tr>
+<td>PlantNet Run 4</td>
+<td>1400192000624__PlantNet_run4</td>
+<td>0,282</td>
+</tr>
+<tr>
+<td>PlantNet Run 1</td>
+<td>1400192943635__PlantNet_run1</td>
+<td>0,278</td>
+</tr>
+<tr>
+<td>IBM AU Run 1</td>
+<td>1399340349340__ibmau_run1</td>
+<td>0,271</td>
+</tr>
+<tr>
+<td>BME TMIT Run 1</td>
+<td>1400149655446__bme-tmit_run1</td>
+<td>0,255</td>
+</tr>
+<tr>
+<td>BME TMIT Run 2</td>
+<td>1400156045211__bme-tmit_run2</td>
+<td>0,255</td>
+</tr>
+<tr>
+<td>BME TMIT Run 3</td>
+<td>1400156500287__bme-tmit_run3</td>
+<td>0,255</td>
+</tr>
+<tr>
+<td>QUT Run 1</td>
+<td>1400132196272__QUT_run1</td>
+<td>0,249</td>
+</tr>
+<tr>
+<td>FINKI Run 1</td>
+<td>1400136735418__run_maestra_mixed</td>
+<td>0,205</td>
+</tr>
+<tr>
+<td>FINKI Run 3</td>
+<td>1400142101128__run_maestra_prob</td>
+<td>0,204</td>
+</tr>
+<tr>
+<td>FINKI Run 2</td>
+<td>1400141893031__run_maestra_min_rank</td>
+<td>0,166</td>
+</tr>
+<tr>
+<td>Sabanci Okan Run 1</td>
+<td>1400183415332__Sabanci-Okan_run1</td>
+<td>0,127</td>
+</tr>
+<tr>
+<td>Sabanci Okan Run 2</td>
+<td>1400186247207__Sabanci-Okan_run2</td>
+<td>0,127</td>
+</tr>
+<tr>
+<td>I3S Run 1</td>
+<td>1400054588907__mind_run1</td>
+<td>0,091</td>
+</tr>
+<tr>
+<td>I3S Run 2</td>
+<td>1400146846184__mind_run2</td>
+<td>0,089</td>
+</tr>
+<tr>
+<td>SZTE Run 1</td>
+<td>1399379800927__run1</td>
+<td>0,088</td>
+</tr>
+<tr>
+<td>SZTE Run 3</td>
+<td>1399381417968__run3</td>
+<td>0,086</td>
+</tr>
+<tr>
+<td>SZTE Run 2</td>
+<td>1399380824176__run2</td>
+<td>0,085</td>
+</tr>
+<tr>
+<td>SZTE Run 4</td>
+<td>1399381815308__run4</td>
+<td>0,085</td>
+</tr>
+<tr>
+<td>Miracl Run 1</td>
+<td>miracl_run1</td>
+<td>0,063</td>
+</tr>
+<tr>
+<td>Miracl Run 2</td>
+<td>miracl_run2</td>
+<td>0,051</td>
+</tr>
+<tr>
+<td>Miracl Run 3</td>
+<td>miracl_run3</td>
+<td>0,047</td>
+</tr>
+<tr>
+<td>IV Processing Run 1</td>
+<td>IVprocessing_run1</td>
+<td>0,043</td>
+</tr>
+</table></div>
+<h3 id="section-14">Complementary results on images </h3>
+<p>The following graphic and table and below present the scores obtained on the complementary run files focusing on images. Thanks to the participants who produced these not mandatory run files. In order to evaluate the benefit of the combination of the test images from the same observation, the graphic compares the pairs of run files on images and on observations assumed to have been produced with the same method.<br/>
+(Click on the graphic to enlarge it.)<br/>
+<a href="../files/17c94d9310-PlantCLEF2014ResultsImages.png"> <img alt="ObservationScores" loading="lazy" src="../files/17c94d9310-PlantCLEF2014ResultsImages.png"/> </a> </p>
+<div class="scroll-table" tabindex="0"><table>
+<tr>
+<th>Run name</th>
+<th>Run filename</th>
+<th>Score Image</th>
+<th>Score Observation</th>
+</tr>
+<tr>
+<td>IBM AU Run 4</td>
+<td>1400024432284__ibmau_run4_image</td>
+<td>0,456</td>
+<td>0,471
+</td></tr>
+<tr>
+<td>IBM AU Run 3</td>
+<td>1399956119246__ibmau_run3_image</td>
+<td>0,446</td>
+<td>0,459
+</td></tr>
+<tr>
+<td>IBM AU Run 2</td>
+<td>1399943893376__ibmau_run2_image</td>
+<td>0,438</td>
+<td>0,454
+</td></tr>
+<tr>
+<td>PlantNet Run 2</td>
+<td>1400190941511__PlantNet_run2_image</td>
+<td>0,28</td>
+<td>0,289
+</td></tr>
+<tr>
+<td>PlantNet Run 4</td>
+<td>1400191994221__PlantNet_run4_image</td>
+<td>0,276</td>
+<td>0,282
+</td></tr>
+<tr>
+<td>PlantNet Run 1</td>
+<td>1400191748018__PlantNet_run1_image</td>
+<td>0,271</td>
+<td>0,278
+</td></tr>
+<tr>
+<td>IBM AU Run 1</td>
+<td>1399943759499__ibmau_run1_image</td>
+<td>0,263</td>
+<td>0,271
+</td></tr>
+<tr>
+<td>FINKI Run 1</td>
+<td>1400141784337__run_maestra_per_image_mixed</td>
+<td>0,205</td>
+<td>0,205
+</td></tr>
+<tr>
+<td>FINKI Run 3</td>
+<td>1400142192439__run_maestra_per_image_prob</td>
+<td>0,204</td>
+<td>0,204
+</td></tr>
+<tr>
+<td>FINKI Run 2</td>
+<td>1400141974924__run_maestra_per_image_min_rank</td>
+<td>0,166</td>
+<td>0,166
+</td></tr>
+<tr>
+<td>Sabanci Okan Run1</td>
+<td>1400190140405__Sabanci-Okan_run1_image</td>
+<td>0,123</td>
+<td>0,127
+</td></tr>
+<tr>
+<td>Sabanci Okan Run2</td>
+<td>1400190220805__Sabanci-Okan_run2_image</td>
+<td>0,123</td>
+<td>0,127
+</td></tr>
+<tr>
+<td>BME TMIT Run 1</td>
+<td>1400157686528__bme-tmit_run1_image</td>
+<td>0,086</td>
+<td>0,255
+</td></tr>
+<tr>
+<td>I3S Run 1</td>
+<td>1400056844108__mind_run1_image</td>
+<td>0,043</td>
+<td>0,091
+</td></tr>
+</table></div>
+<h3 id="section-15">Complementary results on images detailed by organs</h3>
+<p>The following table and graphics below show the detailed scores obtained for each type of plant organs. Remember that we use a specific metric weighted by authors and plants, and not by sub-categories, explaining why the score on images not detailed is not the mean of the 7 scores of these sub-categories.<br/>
+(Click on the graphics to enlarge them.)</p>
+<p><a href="../files/2f69127fb4-PlantCLEF2014ResultsImagesAllOrgans_0.png"> <img alt="AllOrgans" loading="lazy" src="../files/2f69127fb4-PlantCLEF2014ResultsImagesAllOrgans_0.png"/><br/>
+</a><a href="../files/256dfbcca4-PlantCLEF2014ResultsImagesBranch.png"> <img alt="Branch" loading="lazy" src="../files/256dfbcca4-PlantCLEF2014ResultsImagesBranch.png"/> </a><a href="../files/e84b24e0c8-PlantCLEF2014ResultsImagesEntire.png"> <img alt="Entire" loading="lazy" src="../files/e84b24e0c8-PlantCLEF2014ResultsImagesEntire.png"/> </a><a href="../files/ba851acb45-PlantCLEF2014ResultsImagesFlower_0.png"> <img alt="Flower" loading="lazy" src="../files/ba851acb45-PlantCLEF2014ResultsImagesFlower_0.png"/> </a><a href="../files/78235d1f4f-PlantCLEF2014ResultsImagesFruit.png"> <img alt="Fruit" loading="lazy" src="../files/78235d1f4f-PlantCLEF2014ResultsImagesFruit.png"/> </a><a href="../files/404fc3384c-PlantCLEF2014ResultsImagesLeaf.png"> <img alt="Leaf" loading="lazy" src="../files/404fc3384c-PlantCLEF2014ResultsImagesLeaf.png"/> </a><a href="../files/f6d1727c4d-PlantCLEF2014ResultsImagesLeafScan_0.png"> <img alt="LeafScan" loading="lazy" src="../files/f6d1727c4d-PlantCLEF2014ResultsImagesLeafScan_0.png"/> </a><a href="../files/bd693ab63f-PlantCLEF2014ResultsImagesStem.png"> <img alt="Stem" loading="lazy" src="../files/bd693ab63f-PlantCLEF2014ResultsImagesStem.png"/></a></p>
+<div class="scroll-table" tabindex="0"><table>
+<tr>
+<th>Run name</th>
+<th>Run filename</th>
+<th>Run name</th>
+<th>Branch</th>
+<th>Entire</th>
+<th>Flower</th>
+<th>Fruit</th>
+<th>Leaf</th>
+<th>Leaf Scan</th>
+<th>Stem</th>
+</tr>
+<tr>
+<td>IBM AU Run 4</td>
+<td>1400024432284__ibmau_run4_image</td>
+<td>IBM AU Run 4</td>
+<td>0,292</td>
+<td>0,333</td>
+<td>0,585</td>
+<td>0,339</td>
+<td>0,318</td>
+<td>0,64</td>
+<td>0,269
+</td></tr>
+<tr>
+<td>IBM AU Run 3</td>
+<td>1399956119246__ibmau_run3_image</td>
+<td>IBM AU Run 3</td>
+<td>0,298</td>
+<td>0,34</td>
+<td>0,57</td>
+<td>0,326</td>
+<td>0,304</td>
+<td>0,614</td>
+<td>0,267
+</td></tr>
+<tr>
+<td>IBM AU Run 2</td>
+<td>1399943893376__ibmau_run2_image</td>
+<td>IBM AU Run 2</td>
+<td>0,294</td>
+<td>0,335</td>
+<td>0,555</td>
+<td>0,317</td>
+<td>0,3</td>
+<td>0,612</td>
+<td>0,267
+</td></tr>
+<tr>
+<td>PlantNet Run 4</td>
+<td>1400191994221__PlantNet_run4_image</td>
+<td>PlantNet Run 4</td>
+<td>0,112</td>
+<td>0,167</td>
+<td>0,366</td>
+<td>0,197</td>
+<td>0,165</td>
+<td>0,541</td>
+<td>0,152
+</td></tr>
+<tr>
+<td>PlantNet Run 2</td>
+<td>1400190941511__PlantNet_run2_image</td>
+<td>PlantNet Run 2</td>
+<td>0,112</td>
+<td>0,181</td>
+<td>0,376</td>
+<td>0,22</td>
+<td>0,164</td>
+<td>0,453</td>
+<td>0,156
+</td></tr>
+<tr>
+<td>PlantNet Run 1</td>
+<td>1400191748018__PlantNet_run1_image</td>
+<td>PlantNet Run 1</td>
+<td>0,112</td>
+<td>0,168</td>
+<td>0,366</td>
+<td>0,197</td>
+<td>0,165</td>
+<td>0,449</td>
+<td>0,133
+</td></tr>
+<tr>
+<td>Sabanci Okan Run1</td>
+<td>1400190140405__Sabanci-Okan_run1_image</td>
+<td>Sabanci Okan Run1</td>
+<td>0,007</td>
+<td>0,077</td>
+<td>0,149</td>
+<td>0,118</td>
+<td>0,066</td>
+<td>0,449</td>
+<td>0,089
+</td></tr>
+<tr>
+<td>Sabanci Okan Run2</td>
+<td>1400190220805__Sabanci-Okan_run2_image</td>
+<td>Sabanci Okan Run2</td>
+<td>0,007</td>
+<td>0,077</td>
+<td>0,149</td>
+<td>0,118</td>
+<td>0,066</td>
+<td>0,449</td>
+<td>0,089
+</td></tr>
+<tr>
+<td>FINKI Run 1</td>
+<td>1400141784337__run_maestra_per_image_mixed</td>
+<td>FINKI Run 1</td>
+<td>0,088</td>
+<td>0,117</td>
+<td>0,255</td>
+<td>0,177</td>
+<td>0,16</td>
+<td>0,4</td>
+<td>0,157
+</td></tr>
+<tr>
+<td>FINKI Run 2</td>
+<td>1400141974924__run_maestra_per_image_min_rank</td>
+<td>FINKI Run 2</td>
+<td>0,108</td>
+<td>0,099</td>
+<td>0,187</td>
+<td>0,16</td>
+<td>0,14</td>
+<td>0,399</td>
+<td>0,18
+</td></tr>
+<tr>
+<td>FINKI Run 3</td>
+<td>1400142192439__run_maestra_per_image_prob</td>
+<td>FINKI Run 3</td>
+<td>0,088</td>
+<td>0,117</td>
+<td>0,255</td>
+<td>0,177</td>
+<td>0,162</td>
+<td>0,36</td>
+<td>0,159
+</td></tr>
+<tr>
+<td>IBM AU Run 1</td>
+<td>1399943759499__ibmau_run1_image</td>
+<td>IBM AU Run 1</td>
+<td>0,103</td>
+<td>0,193</td>
+<td>0,389</td>
+<td>0,161</td>
+<td>0,103</td>
+<td>0,278</td>
+<td>0,138
+</td></tr>
+<tr>
+<td>BME TMIT Run 1</td>
+<td>1400157686528__bme-tmit_run1_image</td>
+<td>BME TMIT Run 1</td>
+<td>0,052</td>
+<td>0,06</td>
+<td>0,115</td>
+<td>0,07</td>
+<td>0,019</td>
+<td>0,119</td>
+<td>0,072
+</td></tr>
+<tr>
+<td>I3S Run 1</td>
+<td>1400056844108__mind_run1_image</td>
+<td>I3S Run 1</td>
+<td>0,041</td>
+<td>0,023</td>
+<td>0,04</td>
+<td>0,04</td>
+<td>0,035</td>
+<td>0,089</td>
+<td>0,086
+</td></tr>
+</table></div>
+<p>____________________________________________________________________________________________________________________</p>
+<h3 id="section-16">Contacts</h3>
+<p>Hervé Goeau (INRIA-ZENITH, INRIA-IMEDIA): herve(replace-that-by-a-dot)goeau(replace-that-by-an-arrobe)inria.fr<br/>
+Alexis Joly (INRIA-ZENITH): alexis(replace-that-by-a-dot)joly(replace-that-by-an-arrobe)inria.fr<br/>
+Pierre Bonnet (AMAP): pierre(replace-that-by-a-dot)bonnet(replace-that-by-an-arrobe)cirad.fr</p></div>
+<h2 id="uploads">Attachments</h2><div class="resource-links"><a href="../files/22b1435f2a-29300_1.txt">29300.txt <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/405bf0f51f-EpilobiumAngustifolium_0.txt">EpilobiumAngustifolium.txt <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/3b42cb2391-myteam_run3.txt">myteam_run3.txt <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/3f468ca9d8-6.jpg">6.jpg <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/1b67cc7a28-6.txt">6.txt <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/3a412029ca-fakeRunImageFile.txt">fakeRunImageFile.txt <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/a8f198a2f8-fakeRunFile_0.txt">fakeRunFile.txt <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/d65f3a8137-QueriesObservationId_0.txt">QueriesObservationId.txt <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/1412682d5e-TestImageToObservationIdQuery.txt">TestImageToObservationIdQuery.txt <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/17c94d9310-PlantCLEF2014ResultsImages.png">PlantCLEF2014ResultsImages.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/256dfbcca4-PlantCLEF2014ResultsImagesBranch.png">PlantCLEF2014ResultsImagesBranch.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/e84b24e0c8-PlantCLEF2014ResultsImagesEntire.png">PlantCLEF2014ResultsImagesEntire.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/78235d1f4f-PlantCLEF2014ResultsImagesFruit.png">PlantCLEF2014ResultsImagesFruit.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/404fc3384c-PlantCLEF2014ResultsImagesLeaf.png">PlantCLEF2014ResultsImagesLeaf.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/bd693ab63f-PlantCLEF2014ResultsImagesStem.png">PlantCLEF2014ResultsImagesStem.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/3a630d49f9-PlantCLEF2014ResultsOnObservations_0.png">PlantCLEF2014ResultsOnObservations.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/2f69127fb4-PlantCLEF2014ResultsImagesAllOrgans_0.png">PlantCLEF2014ResultsImagesAllOrgans.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/ba851acb45-PlantCLEF2014ResultsImagesFlower_0.png">PlantCLEF2014ResultsImagesFlower.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/f6d1727c4d-PlantCLEF2014ResultsImagesLeafScan_0.png">PlantCLEF2014ResultsImagesLeafScan.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/9896992bd7-Score2014_0.png">Score2014.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></div>
+</article>
+</div>
+<div class="wrap adjacent" role="navigation" aria-label="Adjacent editions">
+
+<a href="../2015/index.html">LifeCLEF 2015 →</a>
+</div></main>
+<footer><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/mark.svg" width="38" height="38" alt="">LifeCLEF</a> <a href="../../publications.html">Publications</a> <a href="https://www.imageclef.org/LifeCLEF2027">Original LifeCLEF site <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="#main">Back to top ↑</a></div></footer>
+</body></html>

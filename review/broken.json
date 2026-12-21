@@ -1,0 +1,87 @@
+[
+  {
+    "url": "http://avmediasearch.eu/",
+    "replacement": "https://www.ifs.tuwien.ac.at/~andi/projects/archived_mirrors/chorus_avmediasearch.eu/",
+    "reason": "TU Wien preserves the original AVmediaSearch.eu CHORUS+ homepage in its project archives."
+  },
+  {
+    "url": "http://chelsa-climate.org/downloads/",
+    "replacement": "https://www.wdc-climate.de/ui/entry?acronym=CHELSA_v1_1",
+    "reason": "The World Data Center for Climate lists the exact CHELSA version 1.1 climatologies cited by GeoLifeCLEF 2017."
+  },
+  {
+    "url": "http://clef2018.clef-initiative.eu/index.php?page=Pages%2Fprogramme.html",
+    "replacement": null,
+    "reason": "The 2018 CLEF host serves a Scaleway placeholder. No full archived conference programme was verified."
+  },
+  {
+    "url": "http://clef2019.clef-initiative.eu/index.php?page=Pages%2Fconference_session.html",
+    "replacement": "https://clef2019.clef-initiative.eu/index2c19.html?page=Pages/conference_session.html",
+    "reason": "The archived CLEF 2019 navigation links to this static copy of Conference Sessions."
+  },
+  {
+    "url": "http://lifeclef.org/2014",
+    "replacement": null,
+    "reason": "The original 2014 registration form is gone. Registration closed with that edition."
+  },
+  {
+    "url": "http://medgift.hevs.ch/silverstripe/index.php/team/henning-mueller/",
+    "replacement": "https://medgift.hevs.ch/wordpress/team/henning-mueller/",
+    "reason": "The MedGIFT team directory now links to this profile for Henning Müller."
+  },
+  {
+    "url": "http://medgift.hevs.ch/silverstripe/index.php/team/ivan-eggel/",
+    "replacement": "https://medgift.hevs.ch/wordpress/team/ivan-eggel/",
+    "reason": "The MedGIFT LaMIA project links to this team profile for Ivan Eggel."
+  },
+  {
+    "url": "http://medgift.hevs.ch:8080/ImageClefEvents/",
+    "replacement": null,
+    "reason": "The original ImageCLEF event registration service on port 8080 returned 404. No equivalent historical form was verified."
+  },
+  {
+    "url": "http://professionnels.ign.fr/bdortho",
+    "replacement": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-ORTHO",
+    "reason": "The IGN BD ORTHO product URL at geoservices.ign.fr/bdortho redirects to this dataset."
+  },
+  {
+    "url": "http://www-rocq.inria.fr/~ajoly/index.php",
+    "replacement": "https://www-sop.inria.fr/members/Alexis.Joly/",
+    "reason": "Alexis Joly’s current Inria homepage identifies him as founder and general chair of LifeCLEF."
+  },
+  {
+    "url": "http://www-sop.inria.fr/members/Alexis.Joly/Lifeclef2014.pdf",
+    "replacement": "https://inria.hal.science/hal-01075770v1",
+    "reason": "Alexis Joly’s Inria bibliography links the exact 2014 chapter and DOI to this HAL record. Label as a paper record, since it is not a direct PDF."
+  },
+  {
+    "url": "http://www-sop.inria.fr/members/Alexis.Joly/Lifeclef2016.pdf",
+    "replacement": "https://hal.science/hal-01373781/file/Lifeclef2016%20%281%29.pdf",
+    "reason": "Alexis Joly’s Inria bibliography links this 2016 overview file directly. HAL returned HTTP 200 and application/pdf."
+  },
+  {
+    "url": "http://www.cgiar-csi.org/data/global-aridity-and-pet-database",
+    "replacement": "https://csidotinfo.wordpress.com/data/global-aridity-and-pet-database/",
+    "reason": "CGIAR-CSI hosts the original Global Aridity and PET Database page at the same path on WordPress. Drop the old fragment."
+  },
+  {
+    "url": "http://www.inria.fr/en/teams/zenith",
+    "replacement": "https://team.inria.fr/zenith/",
+    "reason": "The LIRMM Zenith project URL redirects to this Inria team site for Scientific Data Management."
+  },
+  {
+    "url": "http://www.kky.zcu.cz/cs/people/hruz-marek",
+    "replacement": "https://kky-sw.zcu.cz/cs/people/hruz-marek",
+    "reason": "The same Czech department profile path on the university’s kky-sw host identifies Ing. Marek Hrúz, Ph.D."
+  },
+  {
+    "url": "http://www.theplantlist.org/",
+    "replacement": "https://zenodo.org/records/19866388",
+    "reason": "Zenodo preserves The Plant List 1.1 final dataset, the checklist available for the 2017 pilot. Label as the archived dataset."
+  },
+  {
+    "url": "https://www.ecir2021.eu/",
+    "replacement": null,
+    "reason": "Both ECIR 2021 homepage variants return 404. No verified mirror of the conference site was found."
+  }
+]

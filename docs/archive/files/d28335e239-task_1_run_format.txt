@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!-- "run" tag: a submitted run.
+     Occurrences: 1
+     Attributes:
+     - id: run id; teams can submit up to 3 runs per task, each in a separate XML file
+     - team_name: must be consistent in all submitted run files
+-->
+<run id="1" team_name="TeamName">
+	<!-- "video" tag: results on a video
+	     Occurrences: as many as test videos
+	     Attributes:
+	     - id: video id, i.e. its filename without extension, as in the training XML files
+	-->
+	<video id="video_1_filename_without_extension">
+		<!-- "frame" tag: groups fish detections in a frame.
+		     A missing frame tag for a given frame number implies absence of detections.
+		     Occurrences: at most, as many as frames in a video
+		     Attributes:
+		     - id: frame number, starting from 0
+		-->
+		<frame id='10'>
+			<!-- "object" tag: defines a fish detection in a frame, in terms of species name and bounding box.
+			     The bounding box is defined in terms of pixels, where the origin of the coordinate system is the
+			     frame's top left corner.
+			     Occurrences: as many as detected fish in a video
+			     Attributes:
+			     - fish_species: species of the detected fish; the name must match the names in the training XML files
+			     - x: x-coordinate of the top-left corner of the detection bounding box
+			     - y: y-coordinate of the top-left corner of the detection bounding box
+			     - h: height of the detection bounding box
+			     - w: width of the detection bounding box
+			-->
+			<object fish_species="Dascyllus Reticulatus" h="81" w="76" x="478" y="216"/>
+			<object fish_species="Amphiprion Clarkii" h="41" w="41" x="5" y="159"/>
+		</frame>
+		<frame id='20'>
+			<object fish_species="Dascyllus Reticulatus" h="81" w="76" x="478" y="216"/>
+		</frame>
+	</video>
+	<video id="video_2_filename_without_extension">
+		<frame id='15'>
+			<object fish_species="Dascyllus Reticulatus" h="81" w="76" x="478" y="216"/>
+			<object fish_species="Amphiprion Clarkii" h="41" w="41" x="5" y="159"/>
+		</frame>
+		<frame id='50'>
+			<object fish_species="Dascyllus Reticulatus" h="81" w="76" x="478" y="216"/>
+		</frame>
+	</video>
+</run>
