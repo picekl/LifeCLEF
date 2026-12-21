@@ -1,9 +1,9 @@
 @font-face{font-family:DM;src:url(assets/dm-sans.ttf);font-weight:100 1000;font-display:swap}
-:root{--ink:#11261f;--lime:#c0f675;--line:#dce4df;--fog:#f3f6f2}
+:root{--ink:#11261f;--brand-green:#96b349;--brand-light:#c8d99a;--line:#dce4df;--fog:#f3f6f2}
 *{box-sizing:border-box}
 body{margin:0;color:var(--ink);font:16px/1.55 DM,Arial,sans-serif}
 :focus-visible{outline:3px solid #287449;outline-offset:3px}
-:is(header,footer,.past-head,.hero) :focus-visible{outline-color:var(--lime)}
+:is(header,footer,.past-head,.hero) :focus-visible{outline-color:var(--brand-light)}
 a,button,input{color:inherit;font:inherit}
 button,a{cursor:pointer}
 a{text-decoration:none}
@@ -21,23 +21,23 @@ header,footer{background:#0b241c;color:white}
 header .bar{border-bottom:1px solid #ffffff36}
 .brand{font-size:28px;font-weight:750;letter-spacing:-.8px;gap:8px}
 nav{gap:clamp(26px,3vw,56px)}
-nav a:hover,.actions a:not(.button):hover{color:var(--lime);text-decoration:none}
+nav a:hover,.actions a:not(.button):hover{color:var(--brand-light);text-decoration:none}
 .conference{gap:10px;padding:10px 19px;border-radius:28px;border:1px solid #ffffffac;font-size:15px}
 .conference:hover{background:white;color:var(--ink);text-decoration:none}
 #menu{display:none}
 .hero{background:linear-gradient(90deg,#031914b0,#03191463 43%,transparent 65%),linear-gradient(#02140f9c,transparent 32%,transparent 72%,#04160875),url(assets/toucan.webp) 60% center/cover;color:white}
 .hero .wrap{position:relative;padding:clamp(164px,13vw,211px) 0 clamp(80px,7vw,125px)}
-.eyebrow{gap:14px;color:var(--lime);font-size:13px;font-weight:700;letter-spacing:.17em;text-transform:uppercase}
+.eyebrow{gap:14px;color:var(--brand-light);font-size:13px;font-weight:700;letter-spacing:.17em;text-transform:uppercase}
 .eyebrow:before{content:'';width:36px;height:2px;background:currentColor}
 h1,h2,h3,p{margin:0}
 h1,h2,h3{line-height:1.08;letter-spacing:-.023em}
 h1{font-size:clamp(68px,7.45vw,126px);margin:18px 0 20px;letter-spacing:-.028em;font-weight:650}
-h1 span{color:var(--lime);font-weight:450}
+h1 span{color:var(--brand-light);font-weight:450}
 .hero p{font-size:clamp(18px,1.53vw,25px);max-width:28em;line-height:1.48;text-wrap:pretty}
 .actions{margin-top:34px;gap:34px;font-weight:600}
 .actions a:not(.button){gap:10px}
-.button{gap:18px;width:fit-content;background:var(--lime);color:#102518;border-radius:40px;padding:15px 24px;font-weight:700}
-.button:hover{background:#d6ffa2;text-decoration:none}
+.button{gap:18px;width:fit-content;background:var(--brand-green);color:#102518;border-radius:40px;padding:15px 24px;font-weight:700}
+.button:hover{background:var(--brand-light);text-decoration:none}
 aside{position:absolute;bottom:28px;right:0;font-size:14px;gap:9px;text-shadow:0 1px 5px #000}
 aside svg{font-size:19px}
 section{padding:clamp(48px,4.6vw,80px) 0}
@@ -175,7 +175,7 @@ html{scroll-behavior:smooth}
 .past-head p{max-width:70ch;font-size:clamp(17px,1.42vw,21px);color:#e2ede6}
 .siblings{margin-top:32px;gap:9px}
 .siblings a,.resource-links a{border:1px solid #ffffff50;border-radius:22px;padding:8px 16px;font-weight:550;font-size:15px}
-.siblings .selected,.siblings a:hover{color:var(--ink);background:var(--lime);text-decoration:none}
+.siblings .selected,.siblings a:hover{color:var(--ink);background:var(--brand-light);text-decoration:none}
 .reading{display:grid;grid-template-columns:minmax(200px,24%) minmax(0,820px);gap:7%;padding:58px 0;align-items:start;justify-content:center}
 .index-box{position:sticky;top:24px;max-height:calc(100vh - 48px);overflow:auto;border-right:1px solid var(--line);padding-right:18px;overflow-wrap:anywhere;scroll-padding:8px}
 .index-box h2{font-size:21px;margin-bottom:12px}
@@ -251,3 +251,25 @@ html{scroll-behavior:smooth}
 }
 .legacy .formula{display:block;max-width:100%;overflow-x:auto;padding:4px}
 .formula-inline{display:inline-block;vertical-align:middle;max-width:100%;overflow-x:auto;padding:3px}
+
+/* LifeCLEF / FGVC identity */
+.bar .brand img{width:86px;height:55px;display:block}
+.species{width:1.55em;height:1.55em;stroke:color-mix(in srgb,var(--accent) 78%,#11261f);stroke-width:5;vertical-align:middle;margin-right:.42em}
+.card{position:relative}
+.emblem{position:absolute;top:12px;left:12px;display:grid;place-items:center;background:white;border-radius:50%;width:42px;height:42px;box-shadow:0 2px 6px #0002}
+.emblem .species{width:31px;height:31px;margin:0;stroke-width:4}
+.cards:not(.list) .card>div{border-top:4px solid var(--accent)}
+.list .card>div{border-left:4px solid var(--accent)}
+.task .task-logo{width:190px;height:auto;max-width:100%;margin-bottom:20px;border-radius:0}
+.task .eyebrow:before{background:var(--accent)}
+.past-head h1 span{color:color-mix(in srgb,var(--accent,var(--brand-green)) 56%,white)}
+.about-heading{display:flex;align-items:center;gap:14px}
+.split .about-heading img{width:64px;height:41px;margin:0;border-radius:0;object-fit:contain}
+.year .species{width:1.55em}
+.year div a,.siblings a{display:inline-flex;align-items:center}
+.siblings a:not(.selected):not(:hover) .species,.past-head h1 .species{stroke:color-mix(in srgb,var(--accent) 70%,white)}
+.siblings .selected .species,.siblings a:hover .species{stroke:var(--ink)}
+.past-head h1 .species{width:.9em;height:.9em;margin-right:.25em;vertical-align:-.08em;stroke-width:3}
+.paper small .species{margin:0;width:22px;height:22px}
+@media(max-width:830px){.bar .brand img{width:72px;height:46px}}
+@media(max-width:640px){.list .emblem{width:32px;height:32px;left:6px;top:6px}.list .emblem .species{width:24px;height:24px}.past-head h1 .species{display:block;margin-bottom:12px}}

@@ -1,3 +1,4 @@
+import {badge} from './identity.mjs'
 import {readFileSync} from 'node:fs'
 import assert from 'node:assert/strict'
 const data = file => JSON.parse(readFileSync('content/'+file+'.json','utf8'))
@@ -12,7 +13,7 @@ for (const p of papers) {
   entries.add(p.url)
 }
 function item(p,icon){
-  return `<li class="paper"><small>${p.year} · ${escape(p.kind||p.task||'LifeCLEF')}</small>
+  return `<li class="paper"><small>${badge(p.task)}${p.year} · ${escape(p.kind||p.task||'LifeCLEF')}</small>
   <a href="${escape(p.url)}">${escape(p.title)} ${icon('out')}</a>
   ${p.authors?'<p>'+escape(p.authors)+'</p>':''}</li>`
 }

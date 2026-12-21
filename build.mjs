@@ -1,3 +1,4 @@
+import {badge,buildIdentity,theme} from './identity.mjs'
 import {repairLinks} from './link-repairs.mjs'
 import {bibliography} from './bibliography.mjs'
 import {buildHistory,taskPath} from './history.mjs'
@@ -6,6 +7,7 @@ import assert from "node:assert/strict"
 
 const load = name => JSON.parse(readFileSync('content/'+name+'.json', 'utf8'))
 const [challenges, archive, teams, credits] = ['challenges','archive','teams','credits'].map(load)
+buildIdentity(challenges.map(c=>c.id))
 const source = 'https://www.imageclef.org/LifeCLEF2027'
 const clef = 'https://clef2027.clef-initiative.eu/'
 const paths = {
@@ -24,9 +26,9 @@ const paths = {
 }
 const icon = name => `<svg aria-hidden="true" viewBox="0 0 24 24"><path d="${paths[name]}"/></svg>`
 const link = (url, label) => `<a href="${url}">${label} ${icon('out')}</a>`
-const details = (title, body) => `<details><summary>${title}</summary>${body}</details>`
+const details = (title, body) => `<details><summary>${badge(title)}${title}</summary>${body}</details>`
 const people = name => teams[name].map(p=>`<p><b>${p.name}</b><br>${p.affiliation}</p>`).join('')
-const logo = '<a class="brand" href="index.html"><img src="assets/mark.svg" width="38" height="38" alt="">LifeCLEF</a>'
+const logo = '<a class="brand" href="index.html"><img src="assets/lifeclef-white.svg" width="86" height="55" alt="LifeCLEF home"></a>'
 function page(file, title, body, description) {
  const base = '../'.repeat(file.split('/').length-1)
  const brand = logo.replace('href="','href="'+base).replace('src="','src="'+base)
@@ -51,14 +53,14 @@ function page(file, title, body, description) {
 }
 
 const cards = challenges.map(c=>`
-<a class="card" href="${c.id}.html">
+<a class="card" ${theme(c.name)} href="${c.id}.html">
 <img src="assets/${c.id}.webp" width="618" height="410" alt="">
-<div><h3>${c.name} ${icon('right')}</h3>
+<div><span class="emblem">${badge(c.name)}</span><h3>${c.name} ${icon('right')}</h3>
 <p>${c.summary}</p><small>${icon(({Audio:'sound',Images:'photo',Text:'text'})[c.type])} ${c.type}</small></div></a>`).join('')
 
 const years = archive.map(y=>`
 <div class="year"><h3><a href="${taskPath(y.year)}" aria-label="LifeCLEF ${y.year} overview">${y.year} ${icon('right')}</a></h3>
-<div>${y.tasks.map(t=>`<a href="${taskPath(y.year,t)}" aria-label="${t.name} ${y.year}">${t.name}</a>`).join('')}</div></div>`).join('')
+<div>${y.tasks.map(t=>`<a href="${taskPath(y.year,t)}" aria-label="${t.name} ${y.year}">${badge(t.name)}${t.name}</a>`).join('')}</div></div>`).join('')
 page('index','Biodiversity challenges 2027',`
 <div class="hero"><div class="wrap">
 <div class="eyebrow">Biodiversity research lab</div>
@@ -93,7 +95,8 @@ ${details('What are working notes?',`<p>Each team must submit a paper describing
 ${years}
 </section>
 <section id="about"><div class="wrap split">
-<div><h2>About LifeCLEF</h2>
+<div><div class="about-heading"><h2>About LifeCLEF</h2>
+<img src="assets/lifeclef-color.svg" width="64" height="41" alt=""></div>
 <p>Since 2014, LifeCLEF has brought researchers together to test how well computers recognize life in images, sound and text. Shared datasets and evaluation methods let teams compare their results on the same ecological questions.</p>
 <p>LifeCLEF is part of the ${link('https://www.clef-initiative.eu/','CLEF initiative')}.</p>
 <img src="assets/forest.webp" width="618" height="410" loading="lazy" alt=""></div>
@@ -107,7 +110,7 @@ for(const c of challenges){
  assert(team && previous && /^[a-z]+$/.test(c.id))
  page(c.id,c.name+' 2027',`<section class="wrap">
  <a href="index.html#challenges">← All challenges</a>
- <div class="split task"><div><div class="eyebrow">LifeCLEF 2027 · ${c.type}</div>
+ <div class="split task" ${theme(c.name)}><div><img class="task-logo" src="assets/${c.id}-logo.svg" alt=""><div class="eyebrow">LifeCLEF 2027 · ${c.type}</div>
  <h1>${c.name}</h1><h2 class="question">${c.question}</h2><p>${c.description}</p>
  <p class="note">Provisional overview based on <a href="${taskPath(2026,previous)}">the 2026 task</a>. The 2027 specifications are still being prepared.</p></div>
  <img src="assets/${c.id}.webp" width="618" height="410" alt=""></div>

@@ -13,12 +13,12 @@ Lead with the current year, five scientific questions and the route to registrat
 
 ## Visual direction
 
-Use a natural history field guide as the reference. The proposed leaf mark, DM Sans typography and large wildlife image identify the lab. Keep the left side of the hero quiet for the title and use the lime accent for the edition and primary action. On phones the bird sits above the copy. A small scientific caption gives the hero a specific subject. It does not identify a benchmark species.
+Use a natural history field guide as the reference. The stacked LifeCLEF mark, DM Sans typography and large wildlife image identify the lab. Keep the left side of the hero quiet for the title and use the plant-green palette for the edition and primary action. On phones the bird sits above the copy. A small scientific caption gives the hero a specific subject. It does not identify a benchmark species.
 
 | Element | Implementation |
 | --- | --- |
 | Text and surfaces | Ink #11261F, evergreen #0B241C, white, mist #F3F6F2 |
-| Accent | #C0F675 against dark green, dark text on lime controls |
+| Accent | Plant green #96B349 for primary controls and lighter green #C8D99A for highlights on dark backgrounds |
 | Typography | Local variable DM Sans. Body 16px with 1.55 line height. Fluid headings and spaced uppercase labels |
 | Grid | Centered up to 1400px. Five columns above 1100px, then three, two at 830px and one at 640px |
 | Controls | Arrow up-right for external destinations, right for a detail page, down for section navigation. Show text labels or accessible names |
@@ -30,4 +30,6 @@ The [2027 overview](https://www.imageclef.org/LifeCLEF2027) supplies names, date
 
 The [archive index](content/archive.json) maps 13 years and 52 task links to ImageCLEF. Each local record retains its original URL. See [migration notes](MIGRATION.md). For SnakeCLEF 2022 the annual menu resolves to the correct year while the old body pointed to 2021. BirdCLEF+ follows the 2026 overview despite a different title on its task page.
 
-The WebP images are AI-generated illustrations for this concept. Replace with approved, attributed field photographs if available. The custom leaf is a proposed mark pending brand review. DM Sans is bundled with its [OFL license](docs/assets/OFL.txt).
+The WebP images are AI-generated illustrations for this concept. Replace with approved, attributed field photographs if available. DM Sans is bundled with its [OFL license](docs/assets/OFL.txt).
+
+The [LifeCLEF / FGVC Figma board](https://www.figma.com/design/GeaZ4sETFTARkAxEEnXLjs/LifeCLEF---FGVC?node-id=0-1) supplies the visual reference. The SVGs were redrawn from the public viewer and use sampled colors. The MarineCLEF squid also identifies FathomNetCLEF and older marine events. The plant icon identifies ExperLifeCLEF in the archive.

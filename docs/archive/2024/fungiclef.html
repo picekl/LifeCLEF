@@ -7,20 +7,20 @@
 <script defer src="../../site.js"></script></head>
 <body class="inner">
 <a class="skip" href="#main">Skip to content</a>
-<header><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/mark.svg" width="38" height="38" alt="">LifeCLEF</a>
+<header><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/lifeclef-white.svg" width="86" height="55" alt="LifeCLEF home"></a>
 <nav id="nav" aria-label="Main"><a href="../../index.html#challenges">Challenges</a><a href="../../index.html#schedule">Schedule</a><a href="../../index.html#archive">Archive</a><a href="../../index.html#about">About</a></nav>
 <a class="conference" href="https://clef2027.clef-initiative.eu/">CLEF 2027 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
 <button id="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 7h20M2 17h20"/></svg></button>
 </div></header>
 <main id="main" tabindex="-1">
-<div class="past-head">
+<div class="past-head" style="--accent:#a28a64">
 <div class="wrap">
 <div class="trail" role="navigation" aria-label="Breadcrumb"><a href="../../index.html#archive">← Past editions</a>
 <span aria-hidden="true">/</span><a href="index.html">LifeCLEF 2024</a>
 </div>
-<h1>FungiCLEF <span>2024</span></h1>
+<h1><svg aria-hidden="true" class="species" style="--accent:#a28a64" viewBox="0 0 80 80"><path d="M11 42C11 1 69 1 69 42Q69 44 66 44Q40 42 14 44Q11 44 11 42ZM28 49Q28 72 41 71Q54 71 54 49M24 32h.2M29 24h.2"/></svg>FungiCLEF <span>2024</span></h1>
 <p>Rank fungal species from photographs and observation metadata. Models had to flag species absent from training and account for the consequences of confusing edible and poisonous fungi.</p>
-<div class="siblings" role="navigation" aria-label="LifeCLEF 2024 challenges"><a href="index.html"  >Overview</a><a href="birdclef.html"  >BirdCLEF</a><a href="fungiclef.html" class="selected" aria-current="page">FungiCLEF</a><a href="geolifeclef.html"  >GeoLifeCLEF</a><a href="plantclef.html"  >PlantCLEF</a><a href="snakeclef.html"  >SnakeCLEF</a></div>
+<div class="siblings" role="navigation" aria-label="LifeCLEF 2024 challenges"><a href="index.html"  >Overview</a><a href="birdclef.html"  ><svg aria-hidden="true" class="species" style="--accent:#d9bf44" viewBox="0 0 80 80"><path d="M6 73Q22 45 62 19M13 64Q20 40 27 35L29 41V31C41 19 64 4 72 13Q79 19 58 35Q20 71 13 64Z"/></svg>BirdCLEF</a><a href="fungiclef.html" class="selected" aria-current="page"><svg aria-hidden="true" class="species" style="--accent:#a28a64" viewBox="0 0 80 80"><path d="M11 42C11 1 69 1 69 42Q69 44 66 44Q40 42 14 44Q11 44 11 42ZM28 49Q28 72 41 71Q54 71 54 49M24 32h.2M29 24h.2"/></svg>FungiCLEF</a><a href="geolifeclef.html"  ><svg aria-hidden="true" class="species" style="--accent:#c56630" viewBox="0 0 80 80"><path d="M40 62Q3 23 30 11C47 3 65 19 57 37Q52 49 40 62ZM46 27a6 6 0 1 1-12 0a6 6 0 1 1 12 0M20 55H18L8 72H61L71 55H63"/></svg>GeoLifeCLEF</a><a href="plantclef.html"  ><svg aria-hidden="true" class="species" style="--accent:#96b349" viewBox="0 0 80 80"><path d="M21 66C14 14 47 28 60 7C78 41 58 72 21 66ZM10 73Q38 59 54 28"/></svg>PlantCLEF</a><a href="snakeclef.html"  ><svg aria-hidden="true" class="species" style="--accent:#51a7a8" viewBox="0 0 80 80"><path d="M57 70C77 55 80 13 53 12Q24 9 16 35C14 40 6 46 12 53Q20 62 37 52C46 47 62 49 61 32L58 28M35 39Q41 38 44 32M17 56Q11 68 6 61M11 63L10 58"/></svg>SnakeCLEF</a></div>
 </div></div>
 <div class="wrap reading">
 <div class="index-box" role="navigation" aria-labelledby="contents">
@@ -38,15 +38,15 @@
 <dl id="facts" aria-label="Challenge summary"><div><dt>Dataset</dt><dd>Danish Fungi 2020 provided 295,938 training images across 1,604 species. The validation set covered 2,713 species.</dd></div><div><dt>Evaluation</dt><dd>Accuracy, macro F1 and four custom measures, including penalties for mistakes involving unknown or poisonous species.</dd></div><div><dt>Results</dt><dd>IES placed first, followed by jack-etheredge and upupup.</dd></div></dl>
 <h2 id="resources">Key resources</h2><div class="resource-links"><a href="https://huggingface.co/spaces/BVRA/FungiCLEF2024">Competition and results <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://openaccess.thecvf.com/content/WACV2022/html/Picek_Danish_Fungi_2020_-_Not_Just_Another_Image_Recognition_Dataset_WACV_2022_paper.html">Danish Fungi 2020 paper <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="http://ptak.felk.cvut.cz/plants/DanishFungiDataset/FungiCLEF2023_train_metadata_PRODUCTION.csv">Training metadata <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://github.com/BohemianVRA/FGVC-Competitions/blob/main/FungiCLEF2023/evaluate.py">Evaluation code <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
 <h2 id="papers-section">Publications</h2>
-  <ul class="related" role="list"><li class="paper"><small>2024 · FungiCLEF</small>
+  <ul class="related" role="list"><li class="paper"><small><svg aria-hidden="true" class="species" style="--accent:#a28a64" viewBox="0 0 80 80"><path d="M11 42C11 1 69 1 69 42Q69 44 66 44Q40 42 14 44Q11 44 11 42ZM28 49Q28 72 41 71Q54 71 54 49M24 32h.2M29 24h.2"/></svg>2024 · FungiCLEF</small>
   <a href="https://ceur-ws.org/Vol-3740/paper-185.pdf">Overview of FungiCLEF 2024: Revisiting Fungi Species Recognition Beyond 0-1 Cost <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-  <p>Lukas Picek, Milan Šulc, Jiří Matas</p></li><li class="paper"><small>2024 · FungiCLEF</small>
+  <p>Lukas Picek, Milan Šulc, Jiří Matas</p></li><li class="paper"><small><svg aria-hidden="true" class="species" style="--accent:#a28a64" viewBox="0 0 80 80"><path d="M11 42C11 1 69 1 69 42Q69 44 66 44Q40 42 14 44Q11 44 11 42ZM28 49Q28 72 41 71Q54 71 54 49M24 32h.2M29 24h.2"/></svg>2024 · FungiCLEF</small>
   <a href="https://ceur-ws.org/Vol-3740/paper-191.pdf">Fine-Grained Classification for Poisonous Fungi Identification with Transfer Learning <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-  <p>Christopher Chiu, Maximilian Heil, Teresa Kim, Anthony Miyaguchi</p></li><li class="paper"><small>2024 · FungiCLEF</small>
+  <p>Christopher Chiu, Maximilian Heil, Teresa Kim, Anthony Miyaguchi</p></li><li class="paper"><small><svg aria-hidden="true" class="species" style="--accent:#a28a64" viewBox="0 0 80 80"><path d="M11 42C11 1 69 1 69 42Q69 44 66 44Q40 42 14 44Q11 44 11 42ZM28 49Q28 72 41 71Q54 71 54 49M24 32h.2M29 24h.2"/></svg>2024 · FungiCLEF</small>
   <a href="https://ceur-ws.org/Vol-3740/paper-195.pdf">OpenWGAN-GP for Fine-Grained Open-Set Fungi Classification <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-  <p>Jack N. Etheredge</p></li><li class="paper"><small>2024 · FungiCLEF</small>
+  <p>Jack N. Etheredge</p></li><li class="paper"><small><svg aria-hidden="true" class="species" style="--accent:#a28a64" viewBox="0 0 80 80"><path d="M11 42C11 1 69 1 69 42Q69 44 66 44Q40 42 14 44Q11 44 11 42ZM28 49Q28 72 41 71Q54 71 54 49M24 32h.2M29 24h.2"/></svg>2024 · FungiCLEF</small>
   <a href="https://ceur-ws.org/Vol-3740/paper-209.pdf">Say No to the Poisonous Fungi: An Effective Strategy for Reducing 0-1 Cost in FungiCLEF2024 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-  <p>Bao-Feng Tan, Yang-Yang Li, Peng Wang, Lin Zhao, Xiu-Shen Wei</p></li><li class="paper"><small>2024 · FungiCLEF</small>
+  <p>Bao-Feng Tan, Yang-Yang Li, Peng Wang, Lin Zhao, Xiu-Shen Wei</p></li><li class="paper"><small><svg aria-hidden="true" class="species" style="--accent:#a28a64" viewBox="0 0 80 80"><path d="M11 42C11 1 69 1 69 42Q69 44 66 44Q40 42 14 44Q11 44 11 42ZM28 49Q28 72 41 71Q54 71 54 49M24 32h.2M29 24h.2"/></svg>2024 · FungiCLEF</small>
   <a href="https://ceur-ws.org/Vol-3740/paper-212.pdf">Poison-Aware Open-Set Fungi Classification: Reducing the Risk of Poisonous Confusion <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
   <p>Stefan Wolf, Philipp Thelen, Jürgen Beyerer</p></li></ul>
   <a class="all-papers" href="../../publications.html#year-2024">All 2024 papers <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
@@ -175,5 +175,5 @@ For the benchmark, we set <math display="inline" xmlns="http://www.w3.org/1998/M
 <a href="../2023/index.html">← LifeCLEF 2023</a>
 <a href="../2025/index.html">LifeCLEF 2025 →</a>
 </div></main>
-<footer><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/mark.svg" width="38" height="38" alt="">LifeCLEF</a> <a href="../../publications.html">Publications</a> <a href="https://www.imageclef.org/LifeCLEF2027">Original LifeCLEF site <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="#main">Back to top ↑</a></div></footer>
+<footer><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/lifeclef-white.svg" width="86" height="55" alt="LifeCLEF home"></a> <a href="../../publications.html">Publications</a> <a href="https://www.imageclef.org/LifeCLEF2027">Original LifeCLEF site <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="#main">Back to top ↑</a></div></footer>
 </body></html>

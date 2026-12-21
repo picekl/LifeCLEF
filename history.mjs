@@ -1,3 +1,4 @@
+import {badge,theme} from './identity.mjs'
 import {related} from './bibliography.mjs'
 import {readFileSync, mkdirSync, readdirSync} from 'node:fs'
 import assert from 'node:assert/strict'
@@ -47,14 +48,14 @@ export function buildHistory(archive, page, icon) {
     const previous = archive.find(y=>y.year===year-1)
     const next = archive.find(y=>y.year===year+1)
     page('archive/'+year+'/'+file,title,`
-<div class="past-head">
+<div class="past-head" ${theme(record.name)}>
 <div class="wrap">
 <div class="trail" role="navigation" aria-label="Breadcrumb"><a href="../../index.html#archive">← Past editions</a>
 ${isYear?'': '<span aria-hidden="true">/</span><a href="index.html">LifeCLEF '+year+'</a>'}
 ${current!==file?'<span aria-hidden="true">/</span><a href="birdclef.html">BirdCLEF</a>':''}</div>
-<h1>${escape(record.name)} <span>${year}</span></h1>
+<h1>${badge(record.name)}${escape(record.name)} <span>${year}</span></h1>
 <p>${escape(intro)}</p>
-<div class="siblings" role="navigation" aria-label="LifeCLEF ${year} challenges">${nav.map(({name,id})=>`<a href="${id}.html" ${id===current?'class="selected"':''} ${id===file?'aria-current="page"':''}>${escape(name)}</a>`).join('')}</div>
+<div class="siblings" role="navigation" aria-label="LifeCLEF ${year} challenges">${nav.map(({name,id})=>`<a href="${id}.html" ${id===current?'class="selected"':''} ${id===file?'aria-current="page"':''}>${badge(name)}${escape(name)}</a>`).join('')}</div>
 </div></div>
 <div class="wrap reading">
 <div class="index-box" role="navigation" aria-labelledby="contents">
