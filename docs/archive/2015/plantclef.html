@@ -27,9 +27,9 @@
 <div class="index-box" role="navigation" aria-labelledby="contents">
 <h2 id="contents">On this page</h2>
 <a href="#record">Overview</a>
-<a href="#section-2">Task Overview</a><a href="#section-3">Dataset</a><a href="#section-4">Task description</a><a href="#section-5">Goal</a><a href="#section-6">Training and test data</a><a href="#section-7">Run format</a><a href="#section-8">Metrics</a><a href="#section-9">Frequently asked questions</a><a href="#section-10">Results</a><a href="#section-11">Complementary results on images</a><a href="#section-12">Complementary results on images detailed by organs</a><a href="#section-13">Contacts</a>
+<a href="#section-2">Task Overview</a><a href="#section-3">Dataset</a><a href="#section-4">Task description</a><a href="#section-5">Goal</a><a href="#section-6">Training and test data</a><a href="#section-8">Metrics</a><a href="#section-10">Results</a><a href="#section-11">Complementary results on images</a><a href="#section-12">Complementary results on images detailed by organs</a><a href="#section-13">Contacts</a>
 <a href="#facts">Challenge summary</a>
-<a href="#edition-details">Event details</a>
+<a href="#edition-details">Additional information</a>
 <a href="#resources">Key resources</a>
 <a href="#uploads">Attachments</a>
 <a href="#papers-section">Publications</a>
@@ -91,30 +91,16 @@ And if the image was included in previous plant task:<br/>
 <p>All data are published under a creative commons license.</p>
 <h3 id="section-4">Task description</h3>
 <h3 id="section-5">Goal</h3>
-<p>The task will be evaluated as a plant species retrieval task based on multi-image plant observations queries. The goal is to retrieve the correct plant species among the top results of a ranked list of species returned by the evaluated system. Contrary to previous plant identification benchmarks, queries are not defined as single images but as <strong>plant observations</strong>, meaning a set of 1 to 5 images depicting the same individual plant observed by the same person the same day. Each image of a query observation is associated with a single view type (entire plant, branch, leaf, fruit, flower, stem or leaf scan) and with contextual meta-data (data, location, author).  Each participating group is allowed to submit up to 4 runs built from different methods. <b>Semi-supervised and interactive approaches</b>, particularly for segmenting leaves from the background, are allowed but will be compared independently from fully automatic methods. Any human assistance in the processing of the test queries has therefore to be <b>signaled in the submitted runs</b> (see next section on how to do that). </p>
+<p>The task will be evaluated as a plant species retrieval task based on multi-image plant observations queries. The goal is to retrieve the correct plant species among the top results of a ranked list of species returned by the evaluated system. Contrary to previous plant identification benchmarks, queries are not defined as single images but as <strong>plant observations</strong>, meaning a set of 1 to 5 images depicting the same individual plant observed by the same person the same day. Each image of a query observation is associated with a single view type (entire plant, branch, leaf, fruit, flower, stem or leaf scan) and with contextual meta-data (data, location, author).   <b>Semi-supervised and interactive approaches</b>, particularly for segmenting leaves from the background, are allowed but will be compared independently from fully automatic methods. Any human assistance in the processing of the test queries has therefore to be <b>signaled in the submitted runs</b>. </p>
 <h3 id="section-6">Training and test data</h3>
 <p>A part of PlantCLEF dataset will be provided as training data whereas the remaining part will be used later as test data. Training AND test pictures used during <a href="../2014/plantclef.html">LifeCLEF 2014 Plant Identification Task </a> are mostly part from the dataset and they will be systematically included in the training set. Test observation will be chosen by randomly sampling 1/3 of the observations of each species.</p>
-<p>- The training data finally results in 27,907 plant-observations illustrated by 91,759 images (8130 of "Branch", 16235 photographs of "Entire", 28225 of Flower", 7720 "Fruit", 13367 of "Leaf", 5476 "Stem" and 12605 scans and scan-like pictures of leaf) with complete xml files associated to them. The download link of training data is now available through the <a href="http://medgift.hevs.ch:8080/CLEF2015/faces/Login.jsp">registration interface</a>.</p>
+<p>- The training data finally results in 27,907 plant-observations illustrated by 91,759 images (8130 of "Branch", 16235 photographs of "Entire", 28225 of Flower", 7720 "Fruit", 13367 of "Leaf", 5476 "Stem" and 12605 scans and scan-like pictures of leaf) with complete xml files associated to them. The download link of training data is available through the <a href="http://medgift.hevs.ch:8080/CLEF2015/faces/Login.jsp">registration interface</a>.</p>
 <p>- The test data results in 13,887 plant-observation-queries illustrated by 21,446 images (2088 of "Branch", 6113 photographs of "Entire", 8327 of Flower", 1423 of "Fruit", 2690 of "Leaf", 584 "Stem" and 221 scans and scan-like pictures of leaf) with purged xml files, i.e without the taxon name (the ground truth), the vernacular name (common name of the plant) and the image quality ratings (that would not be available at query stage in a real-world mobile application).<br/>
 The queries are expressed in the ObservationId field in the purged xml, but an explicit list of queries can be found here:<br/>
 to be completed<br/>
 The link between the queries and the images are expressed with the ObservationId and FileName fields in each purged xml files, but an explicitly map between the test images and the queries can be found here:<br/>
 to be completed</p>
 <p><b>As a novelty this year, participants are also allowed to use external training data but at the condition that (i) the experiment is entirely re-produceable, i.e. that the used external ressource is clearly referenced and accessible to any other research group in the world, (ii) participants submit at least one run without external training data so that we can study the contribution of such ressources, (iii) the additional ressource does not contain any of the test observations. </b></p>
-<h3 id="section-7">Run format</h3>
-<p>The <b>run file</b> must be named as "teamname_runX.run" where X is the identifier of the run (i.e. 1, 2, 3 or 4). The run file has to contain as much lines as the total number of predictions, with at least one prediction per test observation plant and a maximum of 1 000 predictions per test image (1 000 being the total number of species). Each prediction item (i.e. each line of the run file) has to respect the following format:</p>
-<p>&lt;ObservationId;ClassId;rank;score&gt;</p>
-<p>The ClassId is the main taxonomical number in an official french taxonomical referential used by Tela Botanica and helping botanists to deal with synonymy. &lt;rank&gt; is the ranking of a given species for a given test ObservationId. &lt;Score&gt; is a confidence score of a prediction item (the lower the score the lower the confidence). Here is a short fake run example respecting this format on only 8 test observations:<br/>
-<a href="../files/a8f198a2f8-fakeRunFile_0.txt">myteam_run3.txt</a> </p>
-<p>The order of the prediction items (i.e. the lines of the run file) has no influence on the evaluation metric, so that contrary to our example prediction items might be sorted in any way. On the other side, the <b>&lt;rank&gt; field is the most important one since it will be used as the main key to sort species and compute the final metric.</b></p>
-<p>For each submitted run, please give in the submission system a description of the run. A combobox will specify whether the run was performed fully automatically or with a human assistance in the processing of the queries. Then, a textarea should contain a short description of the used method, particularly for helping differentiating the different runs submitted by the same group, for instance:<br/>
-<em>selecting only pictures with a vote &gt;1 in the training dataset, and for each image of the test observation plant: matching-based method using SIFT features, RANSAC algorithm and K-NN classifier with K=20 in order to produce a probability distribution. Then bayesian rule for combining the probabilities for producing a species list following a decreasing order of final probabilities</em><br/>
-Optionally, you can add one or several bibtex reference(s) to publication(s) describing the method more in details.</p>
-<p>For each submitted run, it will be asked (<strong>optional but highly recommended</strong>) to produce a second run file detailing species prediction at image level like previous years, before the combination of multiple-image of the observation query. This <b>complementary run file</b> must be named as "teamname_runX_image.run" where X is the identifier of the run (i.e. 1,2 or 3). The run file has to contain as much lines as the total number of predictions, with at least one prediction per test image and a maximum of 1 000 predictions per test image (1 000 being the total number of species). Each prediction item (i.e. each line of the file) has to respect the following format :<br/>
-&lt;test_image_name.jpg;ClassId;rank;score&gt;</p>
-<p>Here is a fake run example respecting this format:<br/>
-<a href="../files/3a412029ca-fakeRunImageFile.txt">myteam_run3_image.txt</a><br/>
-This optional file will be very useful in order to analysis how much the combination of pictures from a same plant contribute to the final contribution comparing a single image species prediction. Moreover, it will enable to produce detailed scores by type of view like the three previous years.</p>
 <h3 id="section-8">Metrics</h3>
 <p>The primary metric used to evaluate the submitted runs will be a score related to the rank of the correct species in the list of retrieved species. Each plant observation test will be attributed with a score between 0 and 1: of 1 if the 1st returned species is correct and will decrease quickly while the rank of the correct species increases. An average score will then be computed on all test individual plant. A simple mean on all plant observation test would however introduce some bias. Indeed, we remind that the PlantCLEF dataset was built in a collaborative manner. So that few contributors might have provided much more observations and pictures than many other contributors who provided few. Since we want to evaluate the ability of a system to provide correct answers to all users, we rather measure the mean of the average classification rate per author. Finally, our primary metric is defined as the following average classification score S:</p>
 <p><img alt="texte_alternatif" loading="lazy" src="../files/9896992bd7-Score2014_0.png"/> </p>
@@ -127,9 +113,6 @@ Su,p : score between 1 and 0 equals to the inverse of the rank of the correct sp
 Pu : number of individual plants observed by the u-th user<br/>
 Nu,p : number of pictures taken from the p-th plant observed by the u-th user<br/>
 Su,p,n : score between 1 and 0 equals to the inverse of the rank of the correct species (for the n-th picture taken from the p-th plant observed by the u-th user)</p>
-<h3 id="section-9">Frequently asked questions</h3>
-<p><b>In the "test" dataset there are associated xml files where "Content" attributes are indicated. Are we allowed to use this information during the prediction task or would it be considered as a manual intervention on the process.</b></p>
-<ul><li>Yes, you are allowed to use this information during the prediction (like in the two previous years). We consider that species identification is a very challenging task and we don't want to add more difficulties with an organ/view prediction step.</li></ul>
 <h3 id="section-10">Results </h3>
 <p>The task overview working note summarizing the results of the whole task is available <a href="http://ceur-ws.org/Vol-1391/157-CR.pdf">HERE (pdf)</a>. Individual working notes of the participants can be found within <a href="http://ceur-ws.org/Vol-1391/156-CR.pdf">CLEF 2015 CEUR-WS</a> proceedings.  </p>
 <p>A total of 7 participating groups submitted 19 official runs and 14 complementary runs on images. Thanks to all of them for their efforts.</p>
@@ -456,10 +439,10 @@ Su,p,n : score between 1 and 0 equals to the inverse of the rank of the correct 
 Pierre Bonnet (AMAP): pierre(replace-that-by-a-dot)bonnet(replace-that-by-an-arrobe)cirad.fr<br/>
 Hervé Goeau (INRIA-ZENITH, INRIA-IMEDIA)</p></div>
 <h2>Challenge summary</h2><dl id="facts" aria-label="Challenge summary"><div><dt>Dataset</dt><dd>Pl@ntView covered 1,000 species and seven types of view. There were 27,907 training observations and 13,887 test observations.</dd></div><div><dt>Evaluation</dt><dd>Reciprocal rank of the correct species, averaged first over each contributor’s observations and then over contributors.</dd></div><div><dt>Results</dt><dd>SNUMED INFO run 4 scored 0.667 on the main task. Seven teams submitted 19 official and 14 supplementary runs.</dd></div></dl>
-<h2 id="edition-details">Event details</h2><div class="legacy"><div class="scroll-table" tabindex="0"><table>
+<h2 id="edition-details">Additional information</h2><div class="legacy"><div class="scroll-table" tabindex="0"><table>
 <tbody>
 <tr>
-<td> News </td>
+<td>Data and publications</td>
 </tr>
 <tr>
 <td><em><strong>A direct link to the overview of the task</strong>:<br/>
@@ -467,7 +450,7 @@ Hervé Goeau (INRIA-ZENITH, INRIA-IMEDIA)</p></div>
 </tr>
 <tr>
 <td><em><strong>Dataset:</strong><br/>
-<a href="https://lab.plantnet.org/LifeCLEF/PlantCLEF2015/">A public package</a> containing the training set and the test set is now available (including the ground truth, a script to compute scores, the working notes and additional informations). The entire data is under Creative Common license.</em><br/>
+<a href="https://lab.plantnet.org/LifeCLEF/PlantCLEF2015/">A public package</a> containing the training set and the test set is available (including the ground truth, a script to compute scores, the working notes and additional informations). The entire data is under Creative Common license.</em><br/>
 </td></tr>
 </tbody>
 </table></div></div>

@@ -27,9 +27,9 @@
 <div class="index-box" role="navigation" aria-labelledby="contents">
 <h2 id="contents">On this page</h2>
 <a href="#record">Overview</a>
-<a href="#section-2">Data collection</a><a href="#section-3">Tasks description and datasets</a><a href="#section-4">Task participation and run format</a><a href="#section-5">Metrics</a><a href="#section-6">Results</a>
+<a href="#section-2">Data collection</a><a href="#section-3">Tasks description and datasets</a><a href="#section-5">Metrics</a><a href="#section-6">Results</a>
 <a href="#facts">Challenge summary</a>
-<a href="#edition-details">Event details</a>
+
 <a href="#resources">Key resources</a>
 <a href="#uploads">Attachments</a>
 <a href="#papers-section">Publications</a>
@@ -63,19 +63,6 @@ Contrary to the previous tasks, this one aims at classifying marine animals from
 This task will aim at automatically matching image pairs, over a large set  images,  of same individual whales (such as the 3 matches of Figure 1) through the analysis of their caudal fins.  Indeed, caudal fin that is most discriminant pattern for distinguishing an individual whale from another. Finding the images that correspond to the same individual whale is a crucial step for further biological analysis (e.g. for monitoring population displacement) and it is currently done manually by human operators (hence a painful, error prone and definitely unscalable process). </p>
 <p> <img alt="caudales.png" loading="lazy" src="../files/bd7c8d366d-caudales.png"/><br/>
     Figure 1: illustration of 3 individual whale matches (each line correspond to two images of the same individual)</p>
-<h3 id="section-4"> Task participation and run format </h3>
-<p>Participants are not expected to provide runs for all tasks, but can choose one (or a combination) of them. In particular<br/>
-1) Teams submitting runs for task 1 have to submit runs for task 2 as well and vice versa.<br/>
-2) Task 3 and task 4 are independent. </p>
-<p>The participants must provide a run file named as TeamName_TaskX_runY.XML where X is the identifier of the task and Y the identifier of the run (up to three runs per participant per task).<br/>
-The following XML files describe, respectively, the run formats for Task 1, Task 2 and Task 3. </p>
-<p><a href="../files/d28335e239-task_1_run_format.txt">Run Format 1</a><br/>
-<a href="../files/de7fde33d0-task_2_run_format.txt">Run Format 2</a><br/>
-<a href="../files/18c1d64620-task_3_run_format.txt">Run Format 3</a></p>
-<p>For task 4, participants must provide a run file (a raw text file) named as "TeamName_whalerun_X.txt" where X is the identifier of the run (up to three runs per participant). The run file must contain as much lines as the number of discovered matches, each match being a triplet of the form:</p>
-<p>&lt;imageX.jpg imageY.jpg  score&gt;</p>
-<p>where score is a confidence score between 0 and 1 (1 for highly confident matches). The matches have to be sorted by decreasing confidence score.  A run should not contain any duplicate match (e.g.  [imageX.jpg imageY.jpg score1] and [imageY.jpg imageX.jpg score2] should not appear in the same run file). Here is a short fake run example respecting this format and containing only 6 fake matches:<br/>
-<a href="../files/a25de57569-SEACLEForgs_whalerun_2.txt">SEACLEForgs_whalerun_2.txt</a> </p>
 <h3 id="section-5"> Metrics </h3>
 <p>As scoring functions for task 1 we will compute:</p>
 <ul>
@@ -105,10 +92,10 @@ Precision = 0.04, Recall =0.82 and F-measure = 0.07. The low performance, especi
 <p>The following chart reports the performance in terms of P@1, P@3 and P@5 of the two participant teams (HITSZ and SIATMMLAB) that submitted three runs each.</p>
 <p><img alt="banniere" loading="lazy" src="../files/550d3de3c4-task3_2017.png"/></p>
 <p><strong> Task 4 </strong><br/>
-Four research groups submitted a total of  6 runs. The following table provides the Average Precision of the 6 runs. Details of the used methods can be found in the working note of the task (to be published soon). </p>
+Four research groups submitted a total of  6 runs. The following table provides the Average Precision of the 6 runs. Details of the used methods can be found in the working note of the task. </p>
 <p><img alt="table" loading="lazy" src="../files/470253a3c2-results-whale.png"/></p></div>
 <h2>Challenge summary</h2><dl id="facts" aria-label="Challenge summary"><div><dt>Dataset</dt><dd>Training included 20 reef videos, eight turbine videos and a weakly labeled collection covering 148 marine animal species. The whale task used pairs of tail photographs.</dd></div><div><dt>Evaluation</dt><dd>Normalized counting score for reef fish, per-video F-measure for salmon, precision at 1, 3 and 5 for species ranking, and average precision for whales.</dd></div><div><dt>Results</dt><dd>SIATMMLAB achieved 0.82 recall and 0.04 precision on salmon detection, giving an F-measure of 0.07. Four teams submitted six whale runs.</dd></div></dl>
-<h2 id="edition-details">Event details</h2><div class="legacy"><p><strong> News: 21/05 Results for tasks 1, 2 and 3 are available. </strong></p></div>
+
 <h2 id="resources">Key resources</h2><div class="resource-links"><a href="../files/28f09a1da7-task1_2017.png">Reef fish scores <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/550d3de3c4-task3_2017.png">Marine species ranking scores <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/470253a3c2-results-whale.png">Whale scores <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></div>
 <h2 id="uploads">Attachments</h2><div class="resource-links"><a href="../files/16bb81e69b-seaclef2017.png">seaclef2017.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/d28335e239-task_1_run_format.txt">task_1_run_format.txt <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/de7fde33d0-task_2_run_format.txt">task_2_run_format.txt <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/18c1d64620-task_3_run_format.txt">task_3_run_format.txt <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/550d3de3c4-task3_2017.png">task3_2017.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/28f09a1da7-task1_2017.png">task1_2017.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></div>
 <h2 id="papers-section">Publications</h2>

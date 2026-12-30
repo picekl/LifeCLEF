@@ -29,7 +29,7 @@
 <a href="#record">Overview</a>
 <a href="#section-2">Data collection</a><a href="#section-3">Task description</a><a href="#section-4">Metric</a><a href="#section-5">Results</a><a href="#section-6">References</a>
 <a href="#facts">Challenge summary</a>
-<a href="#edition-details">Event details</a>
+<a href="#edition-details">Additional information</a>
 <a href="#resources">Key resources</a>
 <a href="#uploads">Attachments</a>
 <a href="#papers-section">Publications</a>
@@ -50,7 +50,7 @@
 <p>More practically, the run file to be submitted has to contain as much lines as the number of predictions, each prediction being composed of an ImageId, a ClassId and a Probability. Each line should have the following format:<br/>
 &lt;ImageId;ClassId;Probability&gt;</p>
 <p>where Probability is a scalar in [0,1] representing the confidence of the system in that recognition (Probability=1 means that the system is very confident). Test images that do not occur in the run file are considered as being rejected for all classes (i.e. Probability=0 for all ClassId's). One single test image might be associated to several predictions. </p>
-<p>Each participating group is allowed to submit up to 4 runs built from different methods. Semi-supervised, interactive or crowdsourced approaches are allowed but will be compared independently from fully automatic methods. Any human assistance in the processing of the test queries has therefore to be signaled in the submitted runs.</p>
+<p> Semi-supervised, interactive or crowdsourced approaches are allowed but will be compared independently from fully automatic methods. Any human assistance in the processing of the test queries has therefore to be signaled in the submitted runs.</p>
 <p>Participants are allowed to use external training data but at the condition that (i) the experiment is entirely re-produceable, i.e. that the used external ressource is clearly referenced and accessible to any other research group in the world, (ii) participants submit at least one run without external training data so that we can study the contribution of such ressources, (iii) the additional ressource does not contain any of the test observations. </p>
 <h3 id="section-4">Metric</h3>
 <p>The used metric will be the classification mean Average Precision (mAP), considering each class Ci of the training set as a query. This means that for each class Ci, we will extract from the run file all predictions with ClassId=Ci, rank them by decreasing probability and compute the average precision for that class (i.e. the expectation of the precision when thresholding with the Probability value of each image labeled as Ci in the ground truth). We will then take the mean across all classes. Note that the distractors associated to high Probability values (i.e. false alarms) are likely to highly degrade the mAP. </p>
@@ -68,10 +68,10 @@
 <p>[1] Scheirer, W. J., Jain, L. P., &amp; Boult, T. E. (2014). Probability models for open set recognition. Pattern Analysis and Machine Intelligence, IEEE Transactions on, 36(11), 2317-2324.<br/>
 [2] Bendale, A., &amp; Boult, T. (2014). Towards Open World Recognition. arXiv preprint arXiv:1412.5687.</p></div>
 <h2>Challenge summary</h2><dl id="facts" aria-label="Challenge summary"><div><dt>Dataset</dt><dd>The test set contained 8,000 images. Of these, 4,633 belonged to the 1,000 known species and 3,367 came from unknown classes.</dd></div><div><dt>Evaluation</dt><dd>Mean average precision across species, ranking predictions for each species by confidence.</dd></div><div><dt>Results</dt><dd>Bluefield Run 4 scored 0.742 mAP overall and 0.717 on the potentially invasive species list. Eight groups submitted 29 runs.</dd></div></dl>
-<h2 id="edition-details">Event details</h2><div class="legacy"><div class="scroll-table" tabindex="0"><table>
+<h2 id="edition-details">Additional information</h2><div class="legacy"><div class="scroll-table" tabindex="0"><table>
 <tbody>
 <tr>
-<td> News </td>
+<td>Data and publications</td>
 </tr>
 <tr>
 <td><em><strong>A direct link to the overview of the task</strong>:<br/>
@@ -79,7 +79,7 @@
 </tr>
 <tr>
 <td><em><strong>Dataset</strong>:<br/>
-The public packages containing all the data of the LifeCLEF 2016 plant retrieval task are now available (including the ground truth, a script for computing the scores, the working notes). You can download it using the following urls:<br/>
+The public packages containing all the data of the LifeCLEF 2016 plant retrieval task are available (including the ground truth, a script for computing the scores, the working notes). You can download it using the following urls:<br/>
 <a href="https://lab.plantnet.org/LifeCLEF/PlantCLEF2016/RunFilesToolAndResults.zip">https://lab.plantnet.org/LifeCLEF/PlantCLEF2016/RunFilesToolAndResults.zip</a><br/>
 <a href="https://lab.plantnet.org/LifeCLEF/PlantCLEF2016/PlantCLEF2016Test.tar.gz">https://lab.plantnet.org/LifeCLEF/PlantCLEF2016/PlantCLEF2016Test.tar.gz</a><br/>
 <a href="https://lab.plantnet.org/LifeCLEF/PlantCLEF2015/TrainingPackage/PlantCLEF2015TrainingData.tar.gz">https://lab.plantnet.org/LifeCLEF/PlantCLEF2015/TrainingPackage/PlantCLE...</a><br/>

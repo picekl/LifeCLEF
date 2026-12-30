@@ -27,9 +27,9 @@
 <div class="index-box" role="navigation" aria-labelledby="contents">
 <h2 id="contents">On this page</h2>
 <a href="#record">Overview</a>
-<a href="#section-2">Challenge</a><a href="#section-3">Data</a><a href="#section-4">Metric</a><a href="#section-5">Registration and data access</a><a href="#section-6">Results</a><a href="#section-7">References</a>
+<a href="#section-2">Challenge</a><a href="#section-3">Data</a><a href="#section-4">Metric</a><a href="#section-6">Results</a><a href="#section-7">References</a>
 <a href="#facts">Challenge summary</a>
-<a href="#edition-details">Event details</a>
+<a href="#edition-details">Additional information</a>
 <a href="#resources">Key resources</a>
 <a href="#uploads">Attachments</a>
 <a href="#papers-section">Publications</a>
@@ -52,10 +52,6 @@ Participants are allowed to use other external training data but at the conditio
 <p>The used metric will be the Mean Reciprocal Rank (MRR). The MRR is a statistic measure for evaluating any process that produces a list of possible responses to a sample of queries (spatial occurrences in our case), ordered by probability of correctness. The reciprocal rank of a query response is the multiplicative inverse of the rank of the first correct answer. The MRR is the average of the reciprocal ranks for the whole test set:<br/>
 <a href="https://wikimedia.org/api/rest_v1/media/math/render/svg/d16e3616105fd3cbad78fa61e2f60c6abb458e26">MRR formula</a><br/>
 where |Q| is the total number of query occurrences in the test set.</p>
-<h3 id="section-5">Registration and data access</h3>
-<p>Please refer to the general <a href="../2018/index.html"> LifeCLEF registration instructions </a></p>
-<p>The train and TEST datasets, as well as the ground truth of the test set can be downloaded at : <a href="http://otmedia.lirmm.fr/LifeCLEF/GeoLifeCLEF2018/">http://otmedia.lirmm.fr/LifeCLEF/GeoLifeCLEF2018/</a></p>
-<p>The ground truth file is called gt_file.csv. It contains two columns, the first is the patch_id of the occurrence, while the second is the species_glc_id.</p>
 <h3 id="section-6">Results</h3>
 <div class="scroll-table" tabindex="0"><table>
 <tr>
@@ -85,13 +81,13 @@ Vol. 122. IWMI.<br/>
 mitigation : A spatial analysis of global land suitability for clean development mechanism afforestation<br/>
 and reforestation. Agriculture, ecosystems &amp; environment, 126(1), 67–80.</p></div>
 <h2>Challenge summary</h2><dl id="facts" aria-label="Challenge summary"><div><dt>Dataset</dt><dd>291,392 observations of 3,336 plant species from 1835 to 2017. The organizers advise against reusing the dataset because coastal patches contain values copied from other locations.</dd></div><div><dt>Evaluation</dt><dd>Mean reciprocal rank (MRR).</dd></div><div><dt>Results</dt><dd>The organizers warned that the error in coastal patches may have biased the scores.</dd></div></dl>
-<h2 id="edition-details">Event details</h2><div class="legacy"><div class="scroll-table" tabindex="0"><table>
+<h2 id="edition-details">Additional information</h2><div class="legacy"><div class="scroll-table" tabindex="0"><table>
 <tr>
 <th><img alt="Location-Based Species Recommendation" loading="lazy" src="../files/13d9f11ebc-Panneau-attention.jpg"/></th>
 <th>We found a bug in the dataset of this challenge. We discourage using it anymore since it could lead to erroneous conclusions. Actually, all the environmental patches having some overlap with the sea contain information mistakenly copied from other patches instead of the undefined values of the sea pixels. In some cases, this information is directly correlated with the patches of the same species in the training set.</th>
 </tr>
 </table></div></div>
-<h2 id="resources">Key resources</h2><div class="resource-links"><a href="../files/d267aa7b97-GeolifeClef2018_Overview.pdf">GeoLifeCLEF overview <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/b0fa50bdbd-GLC18_protocol_note_0.pdf">Dataset protocol <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="https://doi.org/10.15468/dl.vqsrdc">GBIF occurrence download 1 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://doi.org/10.15468/dl.wrhgft">GBIF occurrence download 2 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+<h2 id="resources">Key resources</h2><div class="resource-links"><a href="../files/d267aa7b97-GeolifeClef2018_Overview.pdf">GeoLifeCLEF overview <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/b0fa50bdbd-GLC18_protocol_note_0.pdf">Dataset protocol <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="https://doi.org/10.15468/dl.vqsrdc">GBIF occurrence download 1 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://doi.org/10.15468/dl.wrhgft">GBIF occurrence download 2 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="http://otmedia.lirmm.fr/LifeCLEF/GeoLifeCLEF2018/">GeoLifeCLEF data <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
 <h2 id="uploads">Attachments</h2><div class="resource-links"><a href="../files/d267aa7b97-GeolifeClef2018_Overview.pdf">GeolifeClef2018_Overview.pdf <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/b0fa50bdbd-GLC18_protocol_note_0.pdf">GLC18_protocol_note.pdf <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></div>
 <h2 id="papers-section">Publications</h2>
   <ul class="related" role="list"><li class="paper"><small><svg aria-hidden="true" class="species" style="--accent:#c56630" viewBox="0 0 80 80"><path d="M40 62Q3 23 30 11C47 3 65 19 57 37Q52 49 40 62ZM46 27a6 6 0 1 1-12 0a6 6 0 1 1 12 0M20 55H18L8 72H61L71 55H63"/></svg>2018 · GeoLifeCLEF</small>

@@ -27,9 +27,9 @@
 <div class="index-box" role="navigation" aria-labelledby="contents">
 <h2 id="contents">On this page</h2>
 <a href="#record">Overview</a>
-<a href="#section-5">Task Description</a><a href="#section-6">Participation requirements</a><a href="#section-7">Publication Track</a><a href="#section-8">Context</a><a href="#section-9">Data</a><a href="#section-10">Evaluation process</a><a href="#section-11">Other Resources</a><a href="#section-12">Organizers</a><a href="#section-13">Machine Learning</a><a href="#section-14">Herpatology</a><a href="#section-15">Clinical Expert</a><a href="#section-16">Credits</a><a href="#section-17">Acknowledgement</a>
+<a href="#section-5">Task Description</a><a href="#section-8">Context</a><a href="#section-9">Data</a><a href="#section-10">Evaluation process</a><a href="#section-11">Other Resources</a><a href="#section-12">Organizers</a><a href="#section-13">Machine Learning</a><a href="#section-14">Herpatology</a><a href="#section-15">Clinical Expert</a><a href="#section-16">Credits</a><a href="#section-17">Acknowledgement</a>
 <a href="#facts">Challenge summary</a>
-<a href="#edition-details">Event details</a><a href="#section-1">Tentative Timeline</a><a href="#section-2">Results</a><a href="#section-3">Private Leaderboard Evaluation</a>
+<a href="#edition-details">Additional information</a><a href="#section-2">Results</a><a href="#section-3">Private Leaderboard Evaluation</a>
 <a href="#resources">Key resources</a>
 <a href="#uploads">Attachments</a>
 <a href="#papers-section">Publications</a>
@@ -45,28 +45,6 @@
 <h3 id="section-5">Task Description</h3>
 <p>The SnakeCLEF challenge aims to be a major benchmark for observation-based snake species identification. The goal of the task is to create a classification model that returns a ranked list of predicted species for each set of images and location (i.e., snake observation) and minimize the danger to human life and the waste of antivenom if a bite from the snake in the image were treated as coming from the top-ranked prediction.</p>
 <p><b>The classification model will have to fit limits for memory footprint and a prediction time limit within a given HuggingFace server instance (Nvidia T4 small 4vCPU, 15GB RAM, 16GB VRAM).</b></p>
-<h3 id="section-6">Participation requirements</h3>
-<ul>
-<li> 1. Subscribe to CLEF (SnakeCLEF task) by filling this <a href="https://clef2024-labs-registration.dei.unipd.it/registrationForm.php"> form</a> </li>
-<li> 2. Submit your solution before the competition deadline. <a href="https://huggingface.co/spaces/BVRA/SnakeCLEF2024"><b>More info on a HuggingFace competition platform.</b></a><br/>
-</li>
-</ul>
-<h3 id="section-7"> Publication Track</h3>
-<p>All registered participants are encouraged to submit a working-note paper to peer-reviewed LifeCLEF proceedings (CEUR-WS) after the competition ends.<br/>
-This paper must provide sufficient information to reproduce the final submitted runs.</p>
-<p><b>Only participants who submitted a working-note paper will be part of the officially published ranking used for scientific communication.</b></p>
-<p>The results of the campaign appear in the working notes proceedings published by CEUR Workshop Proceedings (<a href="https://www.CEUR-WS.org">CEUR-WS.org</a>).<br/>
-Selected contributions among the participants will be invited for publication in the following year in the Springer Lecture Notes in Computer Science (LNCS).</p>
-<p>For detailed instructions, please refer to <a href="https://drive.google.com/file/d/1EK4PHw3OpEPwRG488RQDrKqiONlUNhWH/view?usp=sharing">SUBMISSION INSTRUCTIONS</a>. </p>
-<p>A summary of the most important points:</p>
-<ul>
-<li>All participating teams with at least one graded submission, regardless of the score, should submit a CEUR working notes paper. </li>
-<li>Submission of reports is done through <a href="https://easychair.org/conferences/?conf=clef2024">EasyChair</a> – please <b>make absolutely sure</b> that the <b>author (names and order), title, and affiliation</b> information you provide in EasyChair match the submitted PDF exactly
-</li><li>Deadline for the submission of initial CEUR-WS Working Notes Papers (for the peer-review process): <b>31 May 2024</b></li>
-<li>Deadline for the submission of Camera Ready CEUR-WS Working Notes Papers:: <b>8 July 2024</b></li>
-<li>Templates are available <a href="https://drive.google.com/file/d/1KPW1f5DBqZ7kX3CnMXgEQ9gSSSAul1KG/view?usp=sharing">here</a></li>
-<li>Working Notes Papers should cite both the LifeCLEF 2024 overview paper as well as the PlantCLEF task overview paper, citation information will be added in the <b>Citations</b> section below as soon as the titles have been finalized.</li>
-</ul>
 <h3 id="section-8">Context</h3>
 <p>This competition is held jointly as part of:</p>
 <ul>
@@ -105,7 +83,7 @@ Selected contributions among the participants will be invited for publication in
 <h3 id="section-10">Evaluation process</h3>
 <p>
 This competition provides an evaluation ground for the development of methods suitable for not just snake species recognition. We want you to evaluate new bright ideas rather than finishing first on the leaderboard. Thus, same as this year, we will award an authorship / co-authorship on a Journal publication and payment for an OpenAccess fee.</p>
-<p>The evaluation process will require you to submit a code on the HuggingFace (Links will be announced.)</p>
+
 <p><b>Metrics:</b> As last year, we will calculate various metrics. First, we will calculate standard Accuracy and macro averaged F1. Besides, we will calculate venomous species confusion error, i.e., a number of samples with venomous species confused for harmless and divided by the number of venomous species in the test set.</p>
 <p>To motivate research in recognition scenarios with uneven costs for different errors, such as mistaking a venomous snake for a harmless one, this year's challenge goes beyond the 0-1 loss common in classification. We make some assumptions to reduce the complexity of the evaluation. We consider that there exists a <b>universal antivenom</b> that is applicable to all venomous snake bites. Furthermore, such antivenom is not harmful when applied to a healthy human. Hence, we will penalize the misclassification of a venomous species with a harmless one but not the other way around. Although this solution is not perfect, it is a first step into a more complex evaluation of snake bites.</p>
 <p>Let us consider a function <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi></mrow></math> such that <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo><mo>=</mo><mn>1</mn></mrow></math> if species <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>s</mi></mrow></math> is venomous, otherwise <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo><mo>=</mo><mn>0</mn></mrow></math>.<br/>
@@ -128,7 +106,7 @@ This competition provides an evaluation ground for the development of methods su
 <ul>
 <li><a href="https://ceur-ws.org/Vol-3497/paper-168.pdf">SnakeCLEF2023 Overview Paper, </a><a href="https://ceur-ws.org/Vol-3180/paper-156.pdf">SnakeCLEF2022 Overview Paper, </a><a href="https://ceur-ws.org/Vol-2936/paper-125.pdf">SnakeCLEF2021 Overview Paper</a>, and <a href="https://ceur-ws.org/Vol-2696/paper_258.pdf">SnakeCLEF2020 Overview Paper</a></li>
 <li><a href="https://sites.google.com/view/fgvc10">CVPR -- FGVC workshop</a> page for more information about the FGVC10 workshop.</li>
-<li><a href="../2024/index.html">LifeCLEF</a> page for more information about LifeCLEF challenges and working notes submission procedure.</li>
+
 </ul>
 <h3 id="section-12"> Organizers </h3>
 <ul>
@@ -146,18 +124,7 @@ This competition provides an evaluation ground for the development of methods su
 <p>This workshop was supported by the Technology Agency of the Czech Republic, project No. SS05010008 and project No. SS73020004.<br/>
 <img alt="TAČR" loading="lazy" src="../files/17e663aa23-Prost-ed-pro-ivot-Programme_red.png"/> <img alt="MAMBO" loading="lazy" src="../files/0b5bfaff99-MAMBO_logo.png"/></p></div>
 <h2>Challenge summary</h2><dl id="facts" aria-label="Challenge summary"><div><dt>Dataset</dt><dd>The 2023 development set covered 1,784 snake species. Supplementary tables related species to countries and indicated which species were venomous.</dd></div><div><dt>Evaluation</dt><dd>Accuracy, macro F1, venomous species confusion error and measures that penalize different mistakes according to their consequences.</dd></div><div><dt>Results</dt><dd>upupup placed first, followed by jack-etheredge and TZTEK.</dd></div></dl>
-<h2 id="edition-details">Event details</h2><div class="legacy"><h3 id="section-1">Tentative Timeline</h3>
-<ul>
-<li><strong>December 2023</strong>: Registration opens for all LifeCLEF challenges <a href="https://clef2024-labs-registration.dei.unipd.it/registrationForm.php">Registration is free of charge</a></li>
-<li><strong>29 February 2024</strong>: Competition Start </li>
-<li><strong>24 May 2024</strong>: Competition Deadline</li>
-<li><strong>31 May 2024</strong>: Deadline for submission of working note papers by participants [CEUR-WS proceedings]</li>
-<li><strong>21 June 2024</strong>: Notification of acceptance of working note papers [CEUR-WS proceedings]</li>
-<li><strong>8 July 2024</strong>: Camera-ready deadline for working note papers.</li>
-<li><strong>9-12 Sept 2024</strong>: CLEF 2024 Grenoble - France</li>
-</ul>
-<p><i>All deadlines are at 11:59 PM CET on a corresponding day unless otherwise noted. The competition organizers reserve the right to update the contest timeline if they deem it necessary.</i></p>
-<h3 id="section-2">Results
+<h2 id="edition-details">Additional information</h2><div class="legacy"><h3 id="section-2">Results
 </h3><p><b>All teams that provided a runnable code were scored, and their scores are available on <a href="https://huggingface.co/spaces/BVRA/SnakeCLEF2024">HuggingFace</a>.<br/>
 Official competition results are listed in the Private and Public leaderboards, respectively.</b></p>
 <ul>

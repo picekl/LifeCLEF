@@ -27,9 +27,9 @@
 <div class="index-box" role="navigation" aria-labelledby="contents">
 <h2 id="contents">On this page</h2>
 <a href="#record">Overview</a>
-<a href="#section-3">Challenge</a><a href="#section-4">Data</a><a href="#section-5">Metric</a><a href="#section-6">Submission instructions</a><a href="#section-7">Registration and data access</a><a href="#section-8">Results</a><a href="#section-9">Working Notes &lt;\h2&gt;</a><a href="#section-10">References</a>
+<a href="#section-3">Challenge</a><a href="#section-4">Data</a><a href="#section-5">Metric</a><a href="#section-8">Results</a><a href="#section-10">References</a>
 <a href="#facts">Challenge summary</a>
-<a href="#edition-details">Event details</a><a href="#section-1">Registration and data access</a>
+<a href="#edition-details">Additional information</a>
 <a href="#resources">Key resources</a>
 <a href="#uploads">Attachments</a>
 <a href="#papers-section">Publications</a>
@@ -53,23 +53,6 @@
 Participants are allowed to use other external training data but at the condition that (i) the experiment is entirely re-produceable, i.e. that the used external ressource is clearly referenced and accessible to any other research group in the world, (ii) participants submit at least one run without external training data so that we can study the contribution of such ressources, (iii) the additional ressource does not contain any of the test observations.</p>
 <h3 id="section-5">Metric</h3>
 <p>The main evaluation criteria will be the accuracy based on the 30 first answers, also called Top30. It is the mean of the function scoring 1 when the good species is in the 30 first answers, and 0 otherwise, over all test set occurrences. This metric has been carefully chosen for this challenge because it account for the known scientific fact that some tens of plant species usually coexist in the perimeter of the geolocation uncertainty of the occurrences. The Mean Reciprocal Rank was chosen as secondary metric for enabling comparison with the 2018 edition.</p>
-<h3 id="section-6">Submission instructions</h3>
-<p>Each team is allowed to submit 20 runs maximum. A run is a .csv file with 4 columns separated by “;” and containing in this order : glc19TestOccId ; glc19SpId ; Rank ; Probability <br/><br/>
-Here is an example of the 5 first lines of a run file :</p>
-<p>1 ; 10 ; 1 ; 0.5<br/><br/>
-1 ; 25 ; 2 ; 0.3<br/><br/>
-1 ; 301 ; 3 ; 0.2<br/><br/>
-2 ; 34 ; 1 ; 0.9<br/><br/>
-2 ; 41 ; 2 ; 0.1</p>
-<p>**Please watch your runs format**. The 1st, 2nd and 3rd columns (respectively glc19TestOccId, glc19SpId and Rank) should be integers, while the last column probability is a float. One can give up to 50 species (glc19SpId) for an occurrence ID (glc19TestOccId), which must be distinct and their ranks must be strictly consecutive starting from 1. Each occurrence ID in the submitted run must exist in the testSet file (glc19TestOccId). Each species ID must match be one the species (glc19SpId) marked as TRUE in the column "test" of the **Table of  species Ids and names and identification of test set species**.</p>
-<p>WARNING: Any run inducing an error is NOT counted for the limit , except above 30 faulty runs, where it will count as a valid run. Exemples: <br/></p>
-<ul><li>if a participant submits 30 faulty runs, he can still submit 20 more runs</li><li>if a participant submits 32 faulty runs, he can submit 18 more runs</li><li>if a participant submits 10 successful runs, he can submit 10 more runs</li><li>if a participant submits 7 faulty runs and 20 successful ones, he can submit 0 more runs </li></ul>
-
-
-
-<p>WARNING: There is no leaderboard while submission is open for this task. We removed it to maximize the independence between submitted algorithms and test data, and thus significance of results for future research purposes.</p>
-<h3 id="section-7">Registration and data access</h3>
-<p>Please refer to the general <a href="../2019/index.html"> LifeCLEF registration instructions </a></p>
 <h3 id="section-8"> Results </h3>
 <p>Graph of Figure 1 summarizes the Top30 (Ranking metric) per run and participant name. Graph of Figure 2 summarizes a secondary metric, the Mean Reciprocal Rank per run and participant name. This metric was the one used in the GeoLifeCLEF 2018 edition, though the test set set was very different. The correspondence between Runs IDs and run files names submitted by participant are given by Table 1.</p>
 <p><img alt="Figure 1" loading="lazy" src="../files/aec5e624b1-top30_0.png"/><br/>
@@ -78,8 +61,6 @@ Figure 1 : Top 30 accuracy per submitted run ID and participant team.</p>
 Figure 2 : MRR (Mean Reciprocal Rank) per submitted run ID and participant team.</p>
 <p><img alt="Table 1" loading="lazy" src="../files/b762e274a6-Results_table.jpg"/><br/>
 Table 1: Runs summary table.</p>
-<h3 id="section-9"> Working Notes &lt;\h2&gt;
-</h3><p>The overview of GeoLifeCLEF 2019 summarizes the whole task while each participant working note summarizes its own methods and results. All are available at <a href="http://ceur-ws.org/Vol-2380/">http://ceur-ws.org/Vol-2380/&lt;\a&gt;.</a></p>
 <h3 id="section-10">References</h3>
 <p>[1] Karger, Dirk Nikolaus, Conrad, Olaf, Böhner, Jürgen, Kawohl, Tobias, Kreft, Holger, Soria-Auza,<br/>
 Rodrigo Wilber, Zimmermann, Niklaus, Linder, H Peter, &amp; Kessler, Michael. 2016. Climatologies<br/>
@@ -98,24 +79,7 @@ Vol. 122. IWMI.<br/>
 mitigation : A spatial analysis of global land suitability for clean development mechanism afforestation<br/>
 and reforestation. Agriculture, ecosystems &amp; environment, 126(1), 67–80.</p></div>
 <h2>Challenge summary</h2><dl id="facts" aria-label="Challenge summary"><div><dt>Dataset</dt><dd>The test set covered 844 plant species. Training resources included over 2.3 million Pl@ntNet observations with uncertain labels and over 10 million non-plant observations.</dd></div><div><dt>Evaluation</dt><dd>Top-30 accuracy, with MRR as a secondary metric.</dd></div><div><dt>Results</dt><dd>LIRMM ranked first among 44 runs with a top-30 accuracy of 17.69%.</dd></div></dl>
-<h2 id="edition-details">Event details</h2><div class="legacy"><p>This evaluation campaign is now over, but the train data stays freely accessible and usable for non commercial purposes, while the perenial evaluation of runs on the test set ground truth will be soon opened on AIcrowd (<a href="https://www.aicrowd.com/">https://www.aicrowd.com/</a>).</p>
-<h3 id="section-1">Registration and data access</h3>
-<ul><li>Each participant has to register on (<a href="https://www.aicrowd.com">https://www.aicrowd.com</a>) with username, email and password. A representative team name should be used<br/>
-as username.
-</li><li>
-In order to be compliant with the CLEF requirements, participants also have to fill in the following additional fields on their profile:
-<ul>
-<li>First name</li>
-<li>Last name</li>
-<li>Affiliation</li>
-<li>Address</li>
-<li>City</li>
-<li>Country</li>
-</ul>
-</li><li>Once set up, participants will have access to the <a href="https://www.aicrowd.com/challenges/lifeclef-2019-geo"> AIcrowd GeoLifeCLEF challenge's page </a></li></ul>
-
-
-<p><br/></p></div>
+<h2 id="edition-details">Additional information</h2><div class="legacy"><p>This evaluation campaign is now over, but the train data stays freely accessible and usable for non commercial purposes, while the perenial evaluation of runs on the test set ground truth will be soon opened on AIcrowd (<a href="https://www.aicrowd.com/">https://www.aicrowd.com/</a>).</p></div>
 <h2 id="resources">Key resources</h2><div class="resource-links"><a href="../files/b762e274a6-Results_table.jpg">Official results table <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="https://doi.org/10.5281/zenodo.2635501">Environmental rasters <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://github.com/maximiliense/GLC19">Data preparation scripts <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://www.aicrowd.com/challenges/lifeclef-2019-geo">AIcrowd challenge <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
 <h2 id="uploads">Attachments</h2><div class="resource-links"><a href="../files/b762e274a6-Results_table.jpg">Results_table.jpg <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/aec5e624b1-top30_0.png">top30.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/c5608b2df4-mrr_1.png">mrr.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></div>
 <h2 id="papers-section">Publications</h2>

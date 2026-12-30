@@ -27,9 +27,9 @@
 <div class="index-box" role="navigation" aria-labelledby="contents">
 <h2 id="contents">On this page</h2>
 <a href="#record">Overview</a>
-<a href="#section-3">Data collection</a><a href="#section-4">Task description</a><a href="#section-5">How to participate ?</a><a href="#section-6">Results</a><a href="#section-7">CEUR Working Notes</a><a href="#section-8">Schedule</a>
+<a href="#section-3">Data collection</a><a href="#section-4">Task description</a><a href="#section-6">Results</a>
 <a href="#facts">Challenge summary</a>
-<a href="#edition-details">Event details</a>
+<a href="#edition-details">Additional information</a>
 <a href="#resources">Key resources</a>
 <a href="#uploads">Attachments</a>
 <a href="#papers-section">Publications</a>
@@ -47,33 +47,10 @@
 <p>In contrast, the second data set is based on a collection of web images provided by search engines Google and Bing. This initial collection of several million images suffers however from a significant rate of species identification errors and a massive presence of duplicates and images less adapted for visual identification of plants (herbariums, landscapes, microscopic views...), or even off-topic (portrait photos of botanists, maps, graphs, other kingdoms of the living, manufactured objects, ...). The initial collection has been then semi-automatically revised to drastically reduce the number of these irrelevant pictures and to maximise, as for the trusted dataset, close-ups of flowers, fruits, leaves, trunks, etc. The "web" dataset finally contains about 1.1 million images covering around 57k species.   </p>
 <p>Lastly, the test set will be a set of tens of thousands pictures verified by world class experts related to various regions of the world and taxonomic groups.</p>
 <h3 id="section-4">Task description</h3>
-<p>The task will be evaluated as a plant species retrieval task based on multi-image plant observations from the test set. The goal will be to retrieve the correct plant species among the top results of a ranked list of species returned by the evaluated system. The participants will first have access to the training set and a few months later, they will be provided with the whole test set.<br/>
+<p>The task will be evaluated as a plant species retrieval task based on multi-image plant observations from the test set. The goal will be to retrieve the correct plant species among the top results of a ranked list of species returned by the evaluated system. <br/>
 The primary metrics used for the evaluation of the task will be the Macro Averaged Mean Reciprocal Rank (MA-MRR). The MRR is a statistic measure for evaluating any process that produces a list of possible responses to a sample of queries ordered by probability of correctness. The reciprocal rank of a query response is the multiplicative inverse of the rank of the first correct answer. The MRR is the average of the reciprocal ranks for the whole test set:<br/>
 <img alt="plantclef2022results" loading="lazy" src="../files/ebe5d188ec-MRR.png"/><br/>
 where |Q| is the total number of query occurrences in the test set. However, given the long tail of the data distribution, in order to compensate for species that would be underrepresented in the test set, we will use a Macro-Averaged version of the MRR (average MRR per species). </p>
-<h3 id="section-5">How to participate ?</h3>
-<p>1. Subscribe to CLEF (PlantCLEF task) by filling this <a href="https://clef2023-labs-registration.dei.unipd.it/registrationForm.php"> form</a><br/>
-2. Go to the AIcrowd PlantCLEF challenge page : <a href="https://www.aicrowd.com/challenges/lifeclef-2022-23-plant">https://www.aicrowd.com/challenges/lifeclef-2022-23-plant</a></p>
-<p>On AIcrowd: </p>
-<ol>
-<li>Each participant has to register on AIcrowd (<a href="https://www.aicrowd.com/">https://www.aicrowd.com/</a>) with username, email and password. A representative team name should be used<br/>
-as username.
-</li>
-<li>
-In order to be compliant with the CLEF requirements, participants also have to fill in the following additional fields on their profile:
-<ul>
-<li>First name</li>
-<li>Last name</li>
-<li>Affiliation</li>
-<li>Address</li>
-<li>City</li>
-<li>Country</li>
-</ul>
-</li>
-<li>
-<p>This information will not be publicly visible and will be exclusively used to contact you and to send the registration data to CLEF, which is the main organizer of all CLEF labs. Once set up, participants will have access to the dataset tab on the challenge's page. A LifeCLEF participant will be considered as registered for a task as soon as he/she has downloaded a file of the task's dataset via the dataset tab of the challenge. </p>
-</li>
-</ol>
 <h3 id="section-6">Results</h3>
 <p>A total of 3 participants submitted 22 runs. The results are encouraging despite the great difficulty of the challenge! Thanks again for all your efforts and your investment on this problem of great importance for a better knowledge of the biodiversity of plants.</p>
 <div class="scroll-table" tabindex="0"><table>
@@ -217,36 +194,14 @@ In order to be compliant with the CLEF requirements, participants also have to f
 </td></tr>
 </table></div>
 <p><img alt="banniere" loading="lazy" src="../files/26d5f91e30-PlantCLEF2023results.png"/></p>
-<h3 id="section-7">CEUR Working Notes</h3>
-<p>For detailed instructions, please refer to <a href="https://clef2023.clef-initiative.eu/index.php?page=Pages%2Fpublications.html">https://clef2023.clef-initiative.eu/index.php?page=Pages/publications.html</a>.<br/>
-A summary of the most important points:</p>
-<ul>
-<li>All participating teams with at least one graded submission, regardless of the score, should submit a CEUR working notes paper. </li>
-<li>Submission of reports is done through <a href="https://easychair.org/conferences/?conf=clef2023">EasyChair</a> – please <b>make absolutely sure</b> that the <b>author (names and order), title, and affiliation</b> information you provide in EasyChair match the submitted PDF exactly
-</li><li>Strict deadline for Working Notes Papers: <b>7 June 2023</b></li>
-<li>Strict deadline for CEUR-WS Camera Ready Working Notes Papers: <b>7 July 2023</b></li>
-<li>Templates are available <a href="https://drive.google.com/drive/folders/1atq0bC9hSDMicqm79Jeu6TWOR-q_BCRQ?usp=sharing">here</a></li>
-<li>Working Notes Papers should cite both the LifeCLEF 2023 overview paper as well as the PlantCLEF task overview paper, citation information will be added in the <b>Citations</b> section below as soon as the titles have been finalized.</li>
-</ul>
-<h3 id="section-8">Schedule</h3>
-<ul>
-<li>Jan 2023: registration opens for all LifeCLEF challenges</li>
-<li>Jan-March 2023: training and test data release</li>
-<li><b>22 May 2023: deadline for submission of runs by participants </b></li>
-<li>26 May 2023: release of processed results by the task organizers</li>
-<li><b>7 June 2023: deadline for submission of working note papers by participants [CEUR-WS proceedings]</b></li>
-<li>30 June 2023: notification of acceptance of participant's working note papers [CEUR-WS proceedings]</li>
-<li>7 July 2023: camera ready copy of participant's working note papers and extended lab overviews by organizers</li>
-<li>18-21 Sept 2023: <a href="https://clef2023.clef-initiative.eu/">CLEF 2023</a> Thessaloniki</li>
-</ul></div>
+</div>
 <h2>Challenge summary</h2><dl id="facts" aria-label="Challenge summary"><div><dt>Dataset</dt><dd>The shared 2022–2023 collection included about four million images across 80,000 species, with both expert-checked and web-sourced training examples.</dd></div><div><dt>Evaluation</dt><dd>Macro-averaged mean reciprocal rank (MA-MRR), which gives each species equal weight.</dd></div><div><dt>Results</dt><dd>Mingle Xu led with 0.67395 MA-MRR. Three participants submitted 22 runs.</dd></div></dl>
-<h2 id="edition-details">Event details</h2><div class="legacy">
-<p></p>
+<h2 id="edition-details">Additional information</h2><div class="legacy"><p></p>
 <p><br/></p>
 <div class="scroll-table" tabindex="0"><table>
 <tbody>
 <tr>
-<td> News </td>
+<td>Data and publications</td>
 </tr>
 <tr>
 <td><em><strong>A direct link to the overview of the task</strong>:<br/>
@@ -262,7 +217,7 @@ A summary of the most important points:</p>
 </tr>
 </tbody>
 </table></div></div>
-<h2 id="resources">Key resources</h2><div class="resource-links"><a href="https://ceur-ws.org/Vol-3497/paper-167.pdf">Task overview paper <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../files/509b140ab0-PlantCLEF-2022-Training-data-description-and-links.txt">Training data guide <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/197c22938c-PlantCLEF-2022-Test-data-description-and-links.txt">Test data guide <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></div>
+<h2 id="resources">Key resources</h2><div class="resource-links"><a href="https://ceur-ws.org/Vol-3497/paper-167.pdf">Task overview paper <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="../files/509b140ab0-PlantCLEF-2022-Training-data-description-and-links.txt">Training data guide <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/197c22938c-PlantCLEF-2022-Test-data-description-and-links.txt">Test data guide <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="https://www.aicrowd.com/challenges/lifeclef-2022-23-plant">AIcrowd challenge <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
 <h2 id="uploads">Attachments</h2><div class="resource-links"><a href="../files/26d5f91e30-PlantCLEF2023results.png">PlantCLEF2023results.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></div>
 <h2 id="papers-section">Publications</h2>
   <ul class="related" role="list"><li class="paper"><small><svg aria-hidden="true" class="species" style="--accent:#96b349" viewBox="0 0 80 80"><path d="M21 66C14 14 47 28 60 7C78 41 58 72 21 66ZM10 73Q38 59 54 28"/></svg>2023 · PlantCLEF</small>

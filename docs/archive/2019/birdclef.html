@@ -29,7 +29,7 @@
 <a href="#record">Overview</a>
 <a href="#section-3">Dataset</a><a href="#section-4">Goal</a><a href="#section-5">Metric</a><a href="#section-6">Results</a><a href="#section-7">Cancelled subtask 2: Bird Counting</a>
 <a href="#facts">Challenge summary</a>
-<a href="#edition-details">Event details</a><a href="#section-1">Registration and data access</a>
+
 <a href="#resources">Key resources</a>
 
 <a href="#papers-section">Publications</a>
@@ -47,7 +47,7 @@
 <p>The goal of the task is to localize and identify all audible birds within the provided soundscape recordings. Each soundscape will have to be divided into segments of 5 seconds, and a list of species associated to probability scores will have to be returned for each segment. Each prediction item (i.e. each line of the file) has to respect the following format:<br/>
 &lt; MediaId;TC1-TC2;ClassId;Probability&gt;<br/>
 where probability is a real value in [0;1] decreasing with the confidence in the prediction, and where TC1-TC2 is a timecode interval with the format of hh:mm:ss with a length of 5 seconds (e.g.: 00:00:00-00:00:05, then 00:00:05-00:00:10).</p>
-<p>Each participating group is allowed to submit up to 4 runs built from different methods. Semi-supervised, interactive or crowdsourced approaches are allowed but will be compared independently from fully automatic methods. Any human assistance in the processing of the test queries has therefore to be signaled in the submitted runs.</p>
+<p> Semi-supervised, interactive or crowdsourced approaches are allowed but will be compared independently from fully automatic methods. Any human assistance in the processing of the test queries has therefore to be signaled in the submitted runs.</p>
 <p>Participants are allowed to use any of the provided metadata complementary to the audio content (.wav 44.1, 48 kHz or 96 kHz sampling rate), and will also be allowed to use any external training data but at the condition that (i) the experiment is entirely re-producible, i.e. that the used external resource is clearly referenced and accessible to any other research group in the world, (ii) participants submit at least one run without external training data so that we can study the contribution of such resources, (iii) the additional resource does not contain any of the test observations. It is in particular strictly forbidden to crawl training data from: <a href="http://www.xeno-canto.org">www.xeno-canto.org</a></p>
 <h3 id="section-5">Metric</h3>
 <p>The used metric will be the classification mean Average Precision (c-mAP), considering each class c of the ground truth as a query. This means that for each class c, we will extract from the run file all predictions with ClassId=c, rank them by decreasing probability and compute the average precision for that class. We will then take the mean across all classes. More formally:<br/>
@@ -65,24 +65,8 @@ where k is the rank of an item in the list of the predicted segments containing 
 </tr>
 </table></div></div>
 <h2>Challenge summary</h2><dl id="facts" aria-label="Challenge summary"><div><dt>Dataset</dt><dd>About 350 hours of annotated soundscapes, mostly recorded by 30 field recorders in Ithaca, New York. Evaluation included North American and Colombian recordings.</dd></div><div><dt>Evaluation</dt><dd>Class-wise mean average precision (c-mAP).</dd></div><div><dt>Results</dt><dd>MfN Run 5 achieved the highest c-mAP at 0.356.</dd></div></dl>
-<h2 id="edition-details">Event details</h2><div class="legacy"><h3 id="section-1">Registration and data access</h3>
-<ul><li>Each participant has to register on (<a href="https://www.aicrowd.com">https://www.crowdai.org</a>) with username, email and password. A representative team name should be used<br/>
-as username.
-</li><li>
-In order to be compliant with the CLEF requirements, participants also have to fill in the following additional fields on their profile:
-<ul>
-<li>First name</li>
-<li>Last name</li>
-<li>Affiliation</li>
-<li>Address</li>
-<li>City</li>
-<li>Country</li>
-</ul>
-</li><li>Participants will then have access to the CrowdAI BirdCLEF challenge's page: <a href="https://www.aicrowd.com/challenges/lifeclef-2019-bird-recognition"> Soundscape detection challenge </a> </li></ul>
 
-
-<p><br/></p></div>
-<h2 id="resources">Key resources</h2><div class="resource-links"><a href="http://ceur-ws.org/Vol-2380/paper_256.pdf">BirdCLEF overview and results <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="http://www.xeno-canto.org/">Xeno-canto recordings <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+<h2 id="resources">Key resources</h2><div class="resource-links"><a href="http://ceur-ws.org/Vol-2380/paper_256.pdf">BirdCLEF overview and results <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="http://www.xeno-canto.org/">Xeno-canto recordings <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://www.aicrowd.com/challenges/lifeclef-2019-bird-recognition">AIcrowd challenge <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
 
 <h2 id="papers-section">Publications</h2>
   <ul class="related" role="list"><li class="paper"><small><svg aria-hidden="true" class="species" style="--accent:#d9bf44" viewBox="0 0 80 80"><path d="M6 73Q22 45 62 19M13 64Q20 40 27 35L29 41V31C41 19 64 4 72 13Q79 19 58 35Q20 71 13 64Z"/></svg>2019 · BirdCLEF</small>

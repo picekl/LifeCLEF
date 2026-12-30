@@ -27,9 +27,9 @@
 <div class="index-box" role="navigation" aria-labelledby="contents">
 <h2 id="contents">On this page</h2>
 <a href="#record">Overview</a>
-<a href="#section-4">Task Description</a><a href="#section-5">Data Collection</a><a href="#section-6">Evaluation process</a><a href="#section-7">Rules</a><a href="#section-8">Participation requirements</a><a href="#section-9">Publication Track</a><a href="#section-10">Organizers</a><a href="#section-11">Credits</a>
+<a href="#section-4">Task Description</a><a href="#section-5">Data Collection</a><a href="#section-6">Evaluation process</a><a href="#section-10">Organizers</a><a href="#section-11">Credits</a>
 <a href="#facts">Challenge summary</a>
-<a href="#edition-details">Event details</a><a href="#section-2">Tentative Schedule</a>
+
 <a href="#resources">Key resources</a>
 
 <a href="#papers-section">Publications</a>
@@ -50,21 +50,6 @@
 <p><a href="https://www.kaggle.com/competitions/animal-clef-2026"><b>More info on a Kaggle competition platform.<b></b></b></a></p>
 <h3 id="section-6">Evaluation process</h3>
 <p>Performance will be evaluated using the <a href="https://scikit-learn.org/stable/modules/generated/sklearn.metrics.adjusted_rand_score.html">Adjusted Rand Index</a> (ARI), which measures pairwise consistency between the predicted and true clusters. This metric penalizes both over-clustering (splitting one individual into multiple) and under-clustering (merging different individuals into a single one). The provided dataset is small, with a size of less than 1 GB. Optionally, participants may choose to use the WildlifeReID-10k dataset, which is approximately 25 GB in size, to enhance their training or evaluation protocol.</p>
-<h3 id="section-7">Rules</h3>
-<p>Using additional data or metadata is permitted on condition that for each run with external data, you submit an equivalent run with only the data supplied, to enable more accurate comparisons. </p>
-<p>Self-supervised, semi-supervised or unsupervised approaches are strongly encouraged. Pre-trained models are provided.</p>
-<h3 id="section-8">Participation requirements</h3>
-<ul>
-<li> 1. Subscribe to CLEF (AnimalCLEF task) by filling this <a href="https://clef-labs-registration.dipintra.it/registrationForm.php"> form</a>. </li>
-<li> 2. Go to the <a href="https://www.kaggle.com/competitions/animal-clef-2026">Kaggle's AnimalCLEF 2026 challenge page</a> and compete.
-</li>
-</ul>
-<h3 id="section-9"> Publication Track</h3>
-<p>All registered participants are encouraged to submit a working-note paper to peer-reviewed LifeCLEF proceedings (CEUR-WS) after the competition ends.<br/>
-This paper must provide sufficient information to reproduce the final submitted runs.</p>
-<p><b>Only participants who submitted a working-note paper will be part of the officially published ranking used for scientific communication.</b></p>
-<p>The results of the campaign appear in the working notes proceedings published by CEUR Workshop Proceedings (<a href="https://www.CEUR-WS.org">CEUR-WS.org</a>).<br/>
-Selected contributions among the participants will be invited for publication in the Springer Lecture Notes in Computer Science (LNCS) the following year.</p>
 <h3 id="section-10"> Organizers </h3>
 <ul>
 <li><a href="https://www.sites.google.com/view/lukasadam">Lukáš Adam</a>, Research and Innovation Centre for Electrical Engineering, FEE, University of West Bohemia, Czechia, <a href="mailto:lukas.adam.cr@gmail.com">lukas.adam.cr@gmail.com</a></li>
@@ -76,19 +61,7 @@ Selected contributions among the participants will be invited for publication in
 <h3 id="section-11">Credits</h3>
 <p></p><a href="https://www.fel.zcu.cz/en/index.html"> <img alt="University of West Bohemia" loading="lazy" src="../files/3c87401544-fel-en-logo.png"/></a>      <a href="https://www.fav.zcu.cz/en/index.html">ZCU-FAV</a>      <a href="https://www.qmul.ac.uk/"> <img alt="Queen Mary University of London" loading="lazy" src="../files/efd777bba4-Queen_Mary_University_of_London_logo.png"/>     </a><a href="https://www.inria.fr/en/"> <img alt="Inria" loading="lazy" src="../files/b380563d44-INRIA_LOGO.jpg"/> </a></div>
 <h2>Challenge summary</h2><dl id="facts" aria-label="Challenge summary"><div><dt>Dataset</dt><dd>The published test sets comprised 946 lynx, 689 salamander, 500 sea turtle and 274 lizard photographs. WildlifeReID-10k provided additional training data.</dd></div><div><dt>Evaluation</dt><dd>Adjusted Rand index (ARI) penalized both splitting and merging identities.</dd></div><div><dt>Results</dt><dd>M.I.A placed first among 230 teams. Three teams perfectly grouped the lizard images in at least one submission.</dd></div></dl>
-<h2 id="edition-details">Event details</h2><div class="legacy">
-<h3 id="section-2">Tentative Schedule</h3>
-<ul>
-<li><strong>17 November 2025</strong>: Registration opens for all LifeCLEF challenges <a href="https://clef-labs-registration.dipintra.it/registrationForm.php">(registration is free of charge)</a></li>
-<li><strong>1 February 2026</strong>: Competition Start </li>
-<li><strong>23 April 2026</strong>: Registration closes for all LifeCLEF challenges</li>
-<li><strong>7 May 2026</strong>: Competition Deadline</li>
-<li><strong>21 May 2026</strong>: Deadline for submission of working note papers by participants [CEUR-WS proceedings]</li>
-<li><strong>30 June 2026</strong>: Notification of acceptance of working note papers [CEUR-WS proceedings]</li>
-<li><strong>6 July 2026</strong>: Camera-ready deadline for working note papers.</li>
-<li><strong>21-24 Sept 2026</strong>: CLEF 2026 Jena - Germany</li>
-</ul>
-<p><i>All deadlines are at 11:59 PM CET on a corresponding day unless otherwise noted. The competition organizers reserve the right to update the contest timeline if they deem it necessary.</i></p></div>
+
 <h2 id="resources">Key resources</h2><div class="resource-links"><a href="https://ceur-ws.org/Vol-4283/paper316.pdf">Results and task overview (PDF) <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://www.kaggle.com/competitions/animal-clef-2026">Kaggle competition <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://www.kaggle.com/datasets/wildlifedatasets/wildlifereid-10k">WildlifeReID-10k <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
 
 <h2 id="papers-section">Publications</h2>

@@ -29,7 +29,7 @@
 <a href="#record">Overview</a>
 <a href="#section-2">Data Collection</a><a href="#section-3">Task overview</a><a href="#section-4">Metric</a><a href="#section-5">Results</a>
 <a href="#facts">Challenge summary</a>
-<a href="#edition-details">Event details</a>
+<a href="#edition-details">Additional information</a>
 <a href="#resources">Key resources</a>
 <a href="#uploads">Attachments</a>
 <a href="#papers-section">Publications</a>
@@ -50,14 +50,10 @@
 <p>The goal of the task is to identify all audible birds within the test recordings. The run file has to contain as much lines as the total number of predictions, with at least one prediction and a maximum of 999 predictions per test audio record (999 being the total number of species). Each prediction item (i.e. each line of the file) has to respect the following format:<br/>
 &lt; MediaId;ClassId;probability&gt;<br/>
 where probability is a real value in [0;1] decreasing with the confidence in the prediction.</p>
-<p>Each participating group is allowed to submit up to 4 runs built from different methods. Semi-supervised, interactive or crowdsourced approaches are allowed but will be compared independently from fully automatic methods. Any human assistance in the processing of the test queries has therefore to be signaled in the submitted runs.</p>
+<p> Semi-supervised, interactive or crowdsourced approaches are allowed but will be compared independently from fully automatic methods. Any human assistance in the processing of the test queries has therefore to be signaled in the submitted runs.</p>
 <p>As a novelty this year, participants are allowed to use external training data but at the condition that (i) the experiment is entirely re-produceable, i.e. that the used external resource is clearly referenced and accessible to any other research group in the world, (ii) participants submit at least one run without external training data so that we can study the contribution of such resources, (iii) the additional ressource does not contain any of the test observations. It is in particular strictly forbidden to crawl training data from:<br/>
 <a href="http://www.xeno-canto.org">www.xeno-canto.org</a></p>
-<p>For each submitted run, please give in the submission system a description of the run. A combobox will specify wether the run was performed fully automatically or with a human assistance in the processing of the queries. Then, a text area should contain a short description of the used method, for helping differentiating the different runs submitted by the same group. Optionally, you can add one or several bibtex reference(s) to publication(s) describing the method more in details. Participants have to indicate if they used a method based on<br/>
- - only AUDIO<br/>
- - only METADATA<br/>
- - both AUDIO x METADA<br/>
-The use of external training data or not also has to be mentioned for each run with a clear reference to the used data.</p>
+
 <h3 id="section-4">Metric</h3>
 <p>The used metric will be the mean Average Precision (mAP), considering each audio file of the test set as a query and computed as:<br/>
 <img alt="equation1" loading="lazy" src="../files/929a51ddec-Capture-d-e-cran-2016-04-19-a-10.19.25.png"/><br/>
@@ -77,7 +73,7 @@ where k is the rank in the sequence of returned species, n is the total number o
 <p><a href="../files/8f2fd02b09-MAPSoundscape.png"> <img alt="BirdMAPSoundscape2016" loading="lazy" src="../files/8f2fd02b09-MAPSoundscape.png"/> </a></p>
 <p><a href="../files/b97cf00026-BirdCLEF2016AllInOne.png"> <img alt="BirdCLEF2016AllInOne" loading="lazy" src="../files/b97cf00026-BirdCLEF2016AllInOne.png"/> </a></p></div>
 <h2>Challenge summary</h2><dl id="facts" aria-label="Challenge summary"><div><dt>Dataset</dt><dd>Xeno-canto supplied 24,607 training recordings of 999 species. New soundscapes supplemented 8,596 test recordings from 2015.</dd></div><div><dt>Evaluation</dt><dd>Mean average precision across recordings, including species in the background.</dd></div><div><dt>Results</dt><dd>Cube Run 4 led with 0.555 mAP overall. It scored 0.072 on the new soundscapes.</dd></div></dl>
-<h2 id="edition-details">Event details</h2><div class="legacy"><div class="scroll-table" tabindex="0"><table>
+<h2 id="edition-details">Additional information</h2><div class="legacy"><div class="scroll-table" tabindex="0"><table>
 <tbody>
 <tr>
 <td> In a nutshell </td>

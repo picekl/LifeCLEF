@@ -27,9 +27,9 @@
 <div class="index-box" role="navigation" aria-labelledby="contents">
 <h2 id="contents">On this page</h2>
 <a href="#record">Overview</a>
-<a href="#section-7">Task Description</a><a href="#section-8">Participation requirements</a><a href="#section-9">Data</a><a href="#section-10">Other resources</a><a href="#section-11">Publication Track</a><a href="#section-12">Context</a><a href="#section-13">Organizers</a><a href="#section-14">Machine Learning</a><a href="#section-15">Mycology</a><a href="#section-16">Credits</a><a href="#section-17">Acknowledgement</a>
+<a href="#section-7">Task Description</a><a href="#section-9">Data</a><a href="#section-10">Other resources</a><a href="#section-12">Context</a><a href="#section-13">Organizers</a><a href="#section-14">Machine Learning</a><a href="#section-15">Mycology</a><a href="#section-16">Credits</a><a href="#section-17">Acknowledgement</a>
 <a href="#facts">Challenge summary</a>
-<a href="#edition-details">Event details</a><a href="#section-2">Schedule</a><a href="#section-3">Results</a><a href="#section-4">Public Leaderboard Evaluation</a><a href="#section-5">Private Leaderboard Evaluation</a>
+<a href="#edition-details">Additional information</a><a href="#section-3">Results</a><a href="#section-4">Public Leaderboard Evaluation</a><a href="#section-5">Private Leaderboard Evaluation</a>
 <a href="#resources">Key resources</a>
 
 <a href="#papers-section">Publications</a>
@@ -42,13 +42,7 @@
 <div class="legacy">
 <p>Automatic recognition of fungi species assists mycologists, citizen scientists and nature enthusiasts in species identification in the wild. Its availability supports the collection of valuable biodiversity data. In practice, species identification typically does not depend solely on the visual observation of the specimen but also on other information available to the observer - such as habitat, substrate, location and time. Thanks to rich metadata, precise annotations, and baselines available to all competitors, the challenge provides a benchmark for image recognition with the use of additional information. Moreover, the toxicity of a mushroom can be crucial for the decision of a mushroom picker. We will explore the decision process within the competition beyond the commonly assumed 0/1 cost function.</p>
 <h3 id="section-7">Task Description</h3>
-<p>Given the set of real fungi species observations and corresponding metadata, the goal of the task is to create a classification model that, for each observation (multiple photographs of the same individual + geographical location), returns a ranked list of predicted species. The classification model will have to fit limits for memory footprint (ONNX model with max size of 1GB) and prediction time limit (will be announced later) measured on the submission server. The model should have to consider and minimize the danger to human life, i.e., the confusion between poisonous and edible species.</p>
-<h3 id="section-8">Participation requirements</h3>
-<ul>
-<li> 1. Subscribe to CLEF (LifeCLEF – SnakeCLEF2023 task) by filling out this <a href="https://clef2023-labs-registration.dei.unipd.it/">form.</a></li>
-<li> 2. Submit your solution before the competition deadline. <a href="https://huggingface.co/spaces/competitions/FungiCLEF2023"><b>More info on a HuggingFace competition platform.</b></a><br/>
-</li>
-</ul>
+<p>Given the set of real fungi species observations and corresponding metadata, the goal of the task is to create a classification model that, for each observation (multiple photographs of the same individual + geographical location), returns a ranked list of predicted species. The classification model will have to fit limits for memory footprint (ONNX model with max size of 1GB) and prediction time limit measured on the submission server. The model should have to consider and minimize the danger to human life, i.e., the confusion between poisonous and edible species.</p>
 <h3 id="section-9">Data</h3>
 <p>The challenge dataset is primarily based on the data from the Danish Fungi 2020 dataset, which contains 295,938 training images belonging to 1,604 species observed mostly in Denmark.<br/>
 All training samples passed an expert validation process, guaranteeing high-quality labels. Rich observation metadata about habitat, substrate, time, location, EXIF etc. are provided.</p>
@@ -78,25 +72,14 @@ All training samples passed an expert validation process, guaranteeing high-qual
 <li>Papers describing the <a href="https://openaccess.thecvf.com/content/WACV2022/html/Picek_Danish_Fungi_2020_-_Not_Just_Another_Image_Recognition_Dataset_WACV_2022_paper.html">Danish Fungi dataset</a> and our <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8779018/">Fungi Recognition App.</a></li>
 <li>CVPR - FGVC workshop</li>
 <li><p> page for more information about the FGVC10 workshop.</p></li>
-<li>LifeCLEF</li>
-<li><p> page for more information about LifeCLEF challenges and working notes submission procedure.
-</p></li></ul>
-<h3 id="section-11"> Publication Track</h3>
-<p>LifeCLEF 2023 is an evaluation campaign that is being organized as part of the <a href="http://clef2023.clef-initiative.eu">CLEF initiative labs</a>. The campaign offers several research tasks that welcome team participation worldwide. </p>
-<p>The results of the campaign appear in the working notes proceedings published by CEUR Workshop Proceedings (<a href="https://www.CEUR-WS.org">CEUR-WS.org</a>).<br/>
-Selected contributions among the participants will be invited for publication in the following year in the Springer Lecture Notes in Computer Science (LNCS), together with the annual lab overviews.</p>
+</ul>
 <h3 id="section-12">Context
 </h3><p>This competition is held jointly as part of:</p>
 <ul>
 <li>the <a href="../2023/index.html">LifeCLEF 2023 lab</a> of the <a href="https://clef2023.clef-initiative.eu/">CLEF 2023 conference</a>, and of</li>
 <li>the <a href="https://sites.google.com/view/fgvc10">FGVC10 workshop</a>, organized in conjunction with <a href="https://cvpr2023.thecvf.com/">CVPR 2023</a></li>
 </ul>
-<p>The participants are required to participate in the LifeCLEF lab by registering for it using the <a href="https://clef2023-labs-registration.dei.unipd.it/">CLEF 2023 labs registration form</a> (and checking "Task 5 - SnakeCLEF" of LifeCLEF).<br/>
-Only registered participants should submit a working-note paper to peer-reviewed LifeCLEF proceedings (CEUR-WS) after the competition ends."<br/>
-<i><br/>
-    This paper should provide sufficient information to reproduce the final submitted runs.<br/>
-    Only participants who submitted a working-note paper will be part of the officially published ranking used for scientific communication.<br/>
-</i></p>
+
 <h3 id="section-13"> Organizers </h3>
 <ul>
 <li><h4 id="section-14">Machine Learning</h4></li>
@@ -112,18 +95,7 @@ Only registered participants should submit a working-note paper to peer-reviewed
 <h3 id="section-17"> Acknowledgement </h3>
 <p><img alt="TAČR" loading="lazy" src="../files/17e663aa23-Prost-ed-pro-ivot-Programme_red.png"/></p></div>
 <h2>Challenge summary</h2><dl id="facts" aria-label="Challenge summary"><div><dt>Dataset</dt><dd>Danish Fungi 2020 supplied 295,938 training images. The public test set contained 60,225 images from 30,130 observations.</dd></div><div><dt>Results</dt><dd>meng18 placed first, followed by stefanwolf and word2vector.</dd></div></dl>
-<h2 id="edition-details">Event details</h2><div class="legacy"><p></p>
-<h3 id="section-2">Schedule</h3>
-<ul>
-<li>December 2023: registration opens</li>
-<li><b>14 February 2023: training data release</b></li>
-<li><b>24 May 2023: deadline for submission of runs by participants</b></li>
-<li>27 May 2023: release of processed results by the task organizers</li>
-<li><b>7 June 2023: deadline for submission of working note papers by participants [CEUR-WS proceedings]</b></li>
-<li>30 June 2023: notification of acceptance of working note papers [CEUR-WS proceedings]</li>
-<li>7 July 2023: camera ready copy of participant's working note papers and extended lab overviews by organizers</li>
-<li>18-21 Sept 2023: <a href="https://clef2023.clef-initiative.eu/">CLEF 2023</a> Thessaloniki</li>
-</ul>
+<h2 id="edition-details">Additional information</h2><div class="legacy"><p></p>
 <h3 id="section-3">Results</h3>
 <p><b>All teams that provided a runnable code were scored, and their scores are available on <a href="https://huggingface.co/spaces/competitions/FungiCLEF2023">HuggingFace</a>.<br/>
 Official competition results and intermediate validation results are listed in the Private and Public leaderboards, respectively.</b></p>

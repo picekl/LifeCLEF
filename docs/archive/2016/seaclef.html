@@ -29,7 +29,7 @@
 <a href="#record">Overview</a>
 <a href="#section-3">Data collection</a><a href="#section-4">Tasks description</a><a href="#section-5">Task1: Coral Reef Species Recognition</a><a href="#section-6">Task2: Whale Individual Recognition</a>
 <a href="#facts">Challenge summary</a>
-<a href="#edition-details">Event details</a><a href="#section-1">News</a>
+
 <a href="#resources">Key resources</a>
 <a href="#uploads">Attachments</a>
 <a href="#papers-section">Publications</a>
@@ -47,7 +47,7 @@ However, the number of marine objects, to be considered for the task, is not lim
 <h3 id="section-4">Tasks description</h3>
 
 <h3 id="section-5">Task1: Coral Reef Species Recognition</h3>
-<p>The participants will first have access to the training set and a few months later, they will be provided with the testing set. The goal of the task will be to automatically identify and recognize coral reef species. Participants will be allowed to use any of the provided metadata as well as specific fish taxonomies that might help in the species identification process. The 15 considered fish species for this task are:</p>
+<p>The goal of the task will be to automatically identify and recognize coral reef species. Participants will be allowed to use any of the provided metadata as well as specific fish taxonomies that might help in the species identification process. The 15 considered fish species for this task are:</p>
 <p>Abudefduf Vaigiensis	<a href="https://www.fishbase.se/summary/6630">http://www.fishbase.us/summary/6630</a><br/>
 Acanthurus Nigrofuscus	<a href="https://www.fishbase.se/summary/4739">http://fishbase.sinica.edu.tw/summary/4739</a><br/>
 Amphiprion Clarkii	<a href="https://www.fishbase.se/summary/5448">http://www.fishbase.org/summary/5448</a><br/>
@@ -72,8 +72,8 @@ The dataset is unbalanced in the number of instances of fish species: for instan
 <p><img alt="banniere" loading="lazy" src="../files/91825116c6-occurences_0.png"/></p>
 <p>Please note that for three fish species there were no occurrences in the test set. Also in some video segments there were no fish.  This was done to test the methods'  capability to reject false positives.  </p>
 <p><strong> Run Format </strong></p>
-<p>The participants must provide a run file named as TeamName_runX.XML where X is the identifier of the run (up to three runs per participant). The run file must must contain all the videos included in the set and for each video the frame where fish have been detected together with the bounding box, contours (optional) and species name (only the most confident species) for each detected fish.  The videos may also contain fish not belonging to one of the 15 considered species, and in that case the run XML file should report "Unknown" in the fish_species field.</p>
-<p>Ax example of XML run file is <a href="../files/8f007389f1-Team_run1.txt"> here </a>.</p>
+<p>The XML output included all the videos included in the set and for each video the frame where fish have been detected together with the bounding box, contours (optional) and species name (only the most confident species) for each detected fish.  The videos may also contain fish not belonging to one of the 15 considered species, and in that case the run XML file should report "Unknown" in the fish_species field.</p>
+<p>An example XML file is <a href="../files/8f007389f1-Team_run1.txt"> here </a>.</p>
 <p><strong> Metrics </strong></p>
 <p>As scoring functions, we computed:</p>
 <ul>
@@ -105,19 +105,18 @@ The dataset consists of 2005 images of whales caudals such as the one of Figure 
 <figcaption>Figure 1: illustration of 3 individual whale matches (each line correspond to two images of the same individual)</figcaption><br/>
 </figure></p>
 <p><strong> Run Format </strong><br/>
-The participants must provide a run file (i.e. a raw text file) named as "TeamName_whalerun_X.txt" where X is the identifier of the run (up to three runs per participant). The run file must contain as much lines as the number of discovered matches, each match being a triplet of the form:</p>
+The whale identification output listed one match per line in this format:</p>
 <p>&lt;imageX.jpg imageY.jpg  score&gt;</p>
 <p>where score is a confidence score between 0 and 1 (1 for highly confident matches). The matches have to be sorted by decreasing confidence score.  A run should not contain any duplicate match (e.g.  [imageX.jpg imageY.jpg score1] and [imageY.jpg imageX.jpg score2] should not appear in the same run file). Here is a short fake run example respecting this format and containing only 6 fake matches:<br/>
 <a href="../files/a25de57569-SEACLEForgs_whalerun_2.txt">SEACLEForgs_whalerun_2.txt</a> </p>
 <p><strong> Metrics </strong><br/>
 The metric used to evaluate each run will be the Average Precision (i.e. the precision averaged across all good matches of the groundtruth). </p>
 <p><strong> Results </strong><br/>
-Two research groups submitted a total of  6 runs. The following graphic and table provides the Average Precision of the 6 runs. Details of the used methods can be found in the working note of the subtask (to be published soon). </p>
+Two research groups submitted a total of  6 runs. The following graphic and table provides the Average Precision of the 6 runs. Details of the used methods can be found in the working note of the subtask. </p>
 <p><img alt="table" loading="lazy" src="../files/311811e2cd-results-2-june.png"/><br/>
 <img alt="figure" loading="lazy" src="../files/2ba0af229f-results-2-june-graph.png"/></p></div>
 <h2>Challenge summary</h2><dl id="facts" aria-label="Challenge summary"><div><dt>Dataset</dt><dd>The fish task used 20 training and 73 test videos for 15 target species. Cetamada supplied 2,005 tail photographs taken near Madagascar from 2009 to 2014.</dd></div><div><dt>Evaluation</dt><dd>Normalized counting score for fish and average precision for ranked whale image pairs.</dd></div><div><dt>Results</dt><dd>Two teams entered the fish task. ZenithINRIA_SiftGeo scored 0.49 average precision, the highest of six whale runs.</dd></div></dl>
-<h2 id="edition-details">Event details</h2><div class="legacy"><h3 id="section-1">News</h3>
-<p>The training and test datasets for coral fish species recognition task have been released on Feb, 1st. </p></div>
+
 <h2 id="resources">Key resources</h2><div class="resource-links"><a href="../files/a5098ca4ac-SeaCLEF2016-detailed_values.xls">Fish results spreadsheet <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/dda968721b-sea_clef_results_correct_2016.png">Fish scores <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/311811e2cd-results-2-june.png">Whale scores <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></div>
 <h2 id="uploads">Attachments</h2><div class="resource-links"><a href="../files/11e8a6b573-sea_clef_results_2016_species.png">sea_clef_results_2016_species.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/a5098ca4ac-SeaCLEF2016-detailed_values.xls">SeaCLEF2016-detailed_values.xls <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/311811e2cd-results-2-june.png">results-2-june.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/2ba0af229f-results-2-june-graph.png">results-2-june-graph.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/dda968721b-sea_clef_results_correct_2016.png">sea_clef_results_correct_2016.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></div>
 <h2 id="papers-section">Publications</h2>

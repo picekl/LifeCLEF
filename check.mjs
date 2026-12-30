@@ -1,6 +1,7 @@
 import {repairLinks} from './link-repairs.mjs'
 import {readFileSync, existsSync, readdirSync,statSync} from 'node:fs'
 import {resolve,dirname,relative} from 'node:path'
+import {archiveContent} from './archive-content.mjs'
 import {taskPath} from './history.mjs'
 import {createHash} from 'node:crypto'
 import assert from 'node:assert/strict'
@@ -40,6 +41,8 @@ for (const [,file] of read('docs/style.css').matchAll(/url\(([^)]+)\)/g)) assert
 const all = readdirSync('docs',{recursive:true}).filter(x=>x.endsWith('.html'))
 assert.equal(visited.size,all.length,'Unreachable HTML')
 assert.equal(visited.size,78)
+const omittedLinks = new Set()
+const omittedImages = new Set()
 const records=all.filter(p=>p.startsWith('archive/')).map(p=>{
   const r=JSON.parse(read('content/records/'+p.slice(8,-5)+'.json'))
   const page=read('docs/'+p)
@@ -48,8 +51,17 @@ const records=all.filter(p=>p.startsWith('archive/')).map(p=>{
   assert(article.includes('id="record"') && !page.includes('Original description'),p)
   assert(article.indexOf('class="edition-art') < article.indexOf('class="legacy"'),p)
   assert(article.lastIndexOf('<h2')===article.indexOf('<h2 id="papers-section">') && article.includes('id="papers-section"'),p)
-  for(const [id] of r.sections) assert(article.includes('id="'+id+'"'),p+' '+id)
-  for(const [,url] of repairLinks(r.html).matchAll(/(?:href|src)="([^"]+)"/g)) assert(article.includes('"'+url+'"'),p+' '+url)
+  const {html,removed} = archiveContent(r)
+  assert(!/how to participate|how to register|participation requirements|submission deadline|tentative timeline|registration opens|>\s*(tentative )?schedule\s*</i.test(article),p)
+  for(const [id,title] of r.sections) {
+    const anchor='id="'+id+'"'
+    const retained=html.includes(anchor)
+    if (/^(results|organizers|evaluation|motivation|dataset|acknowledg|credits|task description|metric)/i.test(title)) assert(retained,p+' '+title)
+    assert.equal(article.includes(anchor),retained,p+' '+id)
+  }
+  for(const [,url] of removed.matchAll(/href="([^"]+)"/g)) omittedLinks.add(url.split('#')[0].replaceAll('&amp;','&'))
+  for(const [,file] of removed.matchAll(/src="\.\.\/files\/([^"]+)"/g)) omittedImages.add(file)
+  for(const [,url] of repairLinks(html).matchAll(/(?:href|src)="([^"]+)"/g)) assert(article.includes('"'+url+'"'),p+' '+url)
   return r
 })
 const urls=new Set(records.map(r=>r.source))
@@ -61,7 +73,7 @@ assert.equal(assets.size,Object.keys(hashes).length)
 for(const file of assets) {
   const path = resolve('docs/archive/files',file)
   assert.equal(createHash('sha256').update(readFileSync(path)).digest('hex'),hashes[file],file)
-  assert(statSync(path).size>0 && files.has(path),file)
+  assert(statSync(path).size>0 && (files.has(path) || omittedImages.has(file)),file)
 }
 console.log(visited.size,'reachable pages,',urls.size,'historical sources,',assets.size,'local files. All internal links and fragments passed.')
 const publications = JSON.parse(read('docs/publications.json'))
@@ -87,6 +99,6 @@ for(const path of visited){
 }
 for(const [from,to] of Object.entries(repairs)){
   assert(!rendered.has(from),'Old URL retained: '+from)
-  assert(rendered.has(to.split('#')[0]),'Missing destination: '+to)
+  assert(rendered.has(to.split('#')[0]) || omittedLinks.has(from),'Missing destination: '+to)
 }
 console.log(Object.keys(repairs).length,'repaired URL mappings checked.')

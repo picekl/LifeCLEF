@@ -27,9 +27,9 @@
 <div class="index-box" role="navigation" aria-labelledby="contents">
 <h2 id="contents">On this page</h2>
 <a href="#record">Overview</a>
-<a href="#section-5">Task Description</a><a href="#section-6">Participation requirements</a><a href="#section-7">Publication Track</a><a href="#section-8">Context</a><a href="#section-9">Data</a><a href="#section-10">Evaluation process</a><a href="#section-11">Other resources</a><a href="#section-12">Organizers</a><a href="#section-13">Machine Learning</a><a href="#section-14">Mycology</a><a href="#section-15">Credits</a><a href="#section-16">Acknowledgement</a>
+<a href="#section-5">Task Description</a><a href="#section-8">Context</a><a href="#section-9">Data</a><a href="#section-10">Evaluation process</a><a href="#section-11">Other resources</a><a href="#section-12">Organizers</a><a href="#section-13">Machine Learning</a><a href="#section-14">Mycology</a><a href="#section-15">Credits</a><a href="#section-16">Acknowledgement</a>
 <a href="#facts">Challenge summary</a>
-<a href="#edition-details">Event details</a><a href="#section-1">Schedule</a><a href="#section-2">Results</a><a href="#section-3">Private Leaderboard Evaluation</a>
+<a href="#edition-details">Additional information</a><a href="#section-2">Results</a><a href="#section-3">Private Leaderboard Evaluation</a>
 <a href="#resources">Key resources</a>
 
 <a href="#papers-section">Publications</a>
@@ -45,28 +45,6 @@
 <p>Given the set of real fungi species observations and corresponding metadata, the goal of the task is to create a classification model that returns a ranked list of predicted species for each observation (multiple photographs of the same individual + geographical location). </p>
 <p><b>The classification model must fit limits for memory footprint and a prediction time limit (120 minutes) within a given HuggingFace server instance (Nvidia T4 small 4vCPU, 15GB RAM, 16GB VRAM).</b></p>
 <p><b>Note</b>: <i>Since the test set contains multiple out-of-the-scope classes. The solution has to handle such classes.</i></p>
-<h3 id="section-6">Participation requirements</h3>
-<ul>
-<li> 1. Subscribe to CLEF (LifeCLEF – FungiCLEF2024 task) by filling out this <a href="https://clef2024-labs-registration.dei.unipd.it/">form.</a></li>
-<li> 2. Submit your solution before the competition deadline. <a href="https://huggingface.co/spaces/BVRA/FungiCLEF2024"><b>More info on a HuggingFace competition platform.</b></a><br/>
-</li>
-</ul>
-<h3 id="section-7"> Publication Track</h3>
-<p>All registered participants are encouraged to submit a working-note paper to peer-reviewed LifeCLEF proceedings (CEUR-WS) after the competition ends.<br/>
-This paper must provide sufficient information to reproduce the final submitted runs.</p>
-<p><b>Only participants who submitted a working-note paper will be part of the officially published ranking used for scientific communication.</b></p>
-<p>The results of the campaign appear in the working notes proceedings published by CEUR Workshop Proceedings (<a href="https://www.CEUR-WS.org">CEUR-WS.org</a>).<br/>
-Selected contributions among the participants will be invited for publication in the Springer Lecture Notes in Computer Science (LNCS) the following year.</p>
-<p>For detailed instructions, please refer to <a href="https://drive.google.com/file/d/1EK4PHw3OpEPwRG488RQDrKqiONlUNhWH/view?usp=sharing">SUBMISSION INSTRUCTIONS</a>. </p>
-<p>A summary of the most important points:</p>
-<ul>
-<li>All participating teams with at least one graded submission, regardless of the score, should submit a CEUR working notes paper. </li>
-<li>Submission of reports is done through <a href="https://easychair.org/conferences/?conf=clef2024">EasyChair</a> – please <b>make absolutely sure</b> that the <b>author (names and order), title, and affiliation</b> information you provide in EasyChair match the submitted PDF exactly
-</li><li>Deadline for the submission of initial CEUR-WS Working Notes Papers (for the peer-review process): <b>31 May 2024</b></li>
-<li>Deadline for the submission of Camera Ready CEUR-WS Working Notes Papers:: <b>8 July 2024</b></li>
-<li>Templates are available <a href="https://drive.google.com/file/d/1KPW1f5DBqZ7kX3CnMXgEQ9gSSSAul1KG/view?usp=sharing">here</a></li>
-<li>Working Notes Papers should cite both the LifeCLEF 2024 overview paper as well as the PlantCLEF task overview paper, citation information will be added in the <b>Citations</b> section below as soon as the titles have been finalized.</li>
-</ul>
 <h3 id="section-8">Context</h3>
 <p>This competition is held jointly as part of:</p>
 <ul>
@@ -116,7 +94,7 @@ For the benchmark, we set <math display="inline" xmlns="http://www.w3.org/1998/M
 <li>Papers describing the <a href="https://openaccess.thecvf.com/content/WACV2022/html/Picek_Danish_Fungi_2020_-_Not_Just_Another_Image_Recognition_Dataset_WACV_2022_paper.html">Danish Fungi dataset</a> and our <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8779018/">Fungi Recognition App.</a></li>
 <li><a href="https://ceur-ws.org/Vol-3497/paper-165.pdf">FungiCLEF2023 Overview Paper</a>, and <a href="https://ceur-ws.org/Vol-3180/paper-157.pdf">FungiCLEF2022 Overview Paper</a></li>
 <li><a href="https://sites.google.com/view/fgvc11">CVPR - FGVC workshop</a> page for more information about the FGVC11 workshop.</li>
-<li><a href="../2024/index.html">LifeCLEF</a> page for more information about LifeCLEF challenges and working notes submission procedure. </li>
+
 </ul>
 <h3 id="section-12"> Organizers </h3>
 <ul>
@@ -133,18 +111,7 @@ For the benchmark, we set <math display="inline" xmlns="http://www.w3.org/1998/M
 <p><b>This workshop was supported by the Technology Agency of the Czech Republic, project No. SS05010008 and project No. SS73020004.</b><br/>
 <img alt="TAČR" loading="lazy" src="../files/17e663aa23-Prost-ed-pro-ivot-Programme_red.png"/><img alt="MAMBO" loading="lazy" src="../files/0b5bfaff99-MAMBO_logo.png"/></p></div>
 <h2>Challenge summary</h2><dl id="facts" aria-label="Challenge summary"><div><dt>Dataset</dt><dd>Danish Fungi 2020 provided 295,938 training images across 1,604 species. The validation set covered 2,713 species.</dd></div><div><dt>Evaluation</dt><dd>Accuracy, macro F1 and four custom measures, including penalties for mistakes involving unknown or poisonous species.</dd></div><div><dt>Results</dt><dd>IES placed first, followed by jack-etheredge and upupup.</dd></div></dl>
-<h2 id="edition-details">Event details</h2><div class="legacy"><h3 id="section-1">Schedule</h3>
-<ul>
-<li><strong>December 2023</strong>: Registration opens for all LifeCLEF challenges <a href="https://clef2024-labs-registration.dei.unipd.it/registrationForm.php">Registration is free of charge</a></li>
-<li><strong>13 March 2024</strong>: Competition Start </li>
-<li><strong>24 May 2024</strong>: Competition Deadline</li>
-<li><strong>31 May 2024</strong>: Deadline for submission of working note papers by participants [CEUR-WS proceedings]</li>
-<li><strong>21 June 2024</strong>: Notification of acceptance of working note papers [CEUR-WS proceedings]</li>
-<li><strong>8 July 2024</strong>: Camera-ready deadline for working note papers.</li>
-<li><strong>9-12 Sept 2024</strong>: CLEF 2024 Grenoble - France</li>
-</ul>
-<p><i>All deadlines are at 11:59 PM CET on a corresponding day unless otherwise noted. The competition organizers reserve the right to update the contest timeline if they deem it necessary.</i></p>
-<h3 id="section-2">Results
+<h2 id="edition-details">Additional information</h2><div class="legacy"><h3 id="section-2">Results
 </h3><p><b>All teams that provided a runnable code were scored, and their scores are available on <a href="https://huggingface.co/spaces/BVRA/FungiCLEF2024">HuggingFace</a>.<br/>
 Official competition results are listed in the Private and Public leaderboards, respectively.</b></p>
 <ul>

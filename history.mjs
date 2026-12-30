@@ -1,3 +1,4 @@
+import {archiveContent,researchLinks} from './archive-content.mjs'
 import {badge,theme} from './identity.mjs'
 import {related} from './bibliography.mjs'
 import {readFileSync, mkdirSync, readdirSync} from 'node:fs'
@@ -13,7 +14,8 @@ export const taskPath = (year,task) => 'archive/'+year+'/'+(task ? slug(task.nam
 // Keep section anchors intact when moving that material behind the science.
 function reader(record, file, year) {
   const overview = file === 'index'
-  let html = record.html.replace(/<h2>\s*<\/h2>/g,'')
+  let {html,removed} = archiveContent(record)
+  html = html.replace(/<h2>\s*<\/h2>/g,'')
   let banner, logo
   if (overview) {
     html = html.replace(/<p><img alt="logolifeclef" loading="lazy" src="([^"]+)"\/><\/p>/, (_,src)=>{
@@ -53,9 +55,11 @@ function reader(record, file, year) {
   })
   const targets = anchors.map(id=>`<span id="${id}"></span>`).join('')
   extra = extra.replace(/>banniere<\/a>/i,'>Challenge banner</a>')
+  extra = extra.trim()
+  if (!extra.replace(/<[^>]+>/g,'').trim() && !extra.includes('<img')) extra = ''
   const sections = part => record.sections.filter(([id])=>part.includes('id="'+id+'"'))
-    .map(([id,text])=>`<a href="#${id}">${escape(text)}</a>`).join('')
-  return {image,logo,heading,targets,description,extra,first:sections(description),last:sections(extra)}
+    .map(([id,text])=>`<a href="#${id}">${escape(text.startsWith('Late submission') ? 'Unofficial CMP results' : text)}</a>`).join('')
+  return {removed,image,logo,heading,targets,description,extra,first:sections(description),last:sections(extra)}
 }
 
 export function buildHistory(archive, page, icon) {
@@ -89,8 +93,12 @@ export function buildHistory(archive, page, icon) {
     const intro = isYear ? edition.summary : task?.summary || (file.endsWith('stereo') ? 'Can stereo recordings improve the identification of birds in natural soundscapes?' : 'Identify bird species by their calls and songs in recordings of natural soundscapes.')
     const nav = [{name:'Overview',id:'index'},...edition.tasks.map(t=>({name:t.name,id:slug(t.name)}))]
     const facts = task ? [['Dataset',task.dataset],['Evaluation',task.metric],['Results',task.results]].filter(([,v])=>v) : []
-    const resources = task?.resources || []
-    const {image,logo,heading,targets,description,extra,first,last} = reader(record,file,year)
+    const {removed,image,logo,heading,targets,description,extra,first,last} = reader(record,file,year)
+    const resources = [...(task?.resources || [])]
+    for (const link of researchLinks(removed)) {
+      if (![description,extra].some(part=>part.includes(link.url)) &&
+          !resources.some(r=>r.url.replace(/\/$/,'')===link.url.replace(/\/$/,'') || r.label===link.label)) resources.push(link)
+    }
     const uploads = record.uploads.map(u=>resource(u.href,u.label)).join('') + (logo?resource(logo,'LifeCLEF logo'):'')
     const current = file.startsWith('birdclef-') ? 'birdclef' : file
     const hasWarning = year===2018 && file==='geolifeclef'
@@ -113,7 +121,7 @@ ${current!==file?'<span aria-hidden="true">/</span><a href="birdclef.html">BirdC
 <a href="#record">Overview</a>
 ${first}
 ${facts.length?'<a href="#facts">Challenge summary</a>':''}
-${extra?'<a href="#edition-details">Event details</a>'+last:''}
+${extra?'<a href="#edition-details">Additional information</a>'+last:''}
 ${resources.length?'<a href="#resources">Key resources</a>':''}
 ${uploads?'<a href="#uploads">Attachments</a>':''}
 <a href="#papers-section">Publications</a>
@@ -125,7 +133,7 @@ ${uploads?'<a href="#uploads">Attachments</a>':''}
 ${hasWarning?'<p class="warning">The organizers advise against reusing this dataset because of errors in coastal patches.</p>':''}
 <div class="legacy">${description}</div>
 ${facts.length?`<h2>Challenge summary</h2><dl id="facts" aria-label="Challenge summary">${facts.map(([k,v])=>`<div><dt>${k}</dt><dd>${escape(v)}</dd></div>`).join('')}</dl>`:''}
-${extra?`<h2 id="edition-details">Event details</h2><div class="legacy">${extra}</div>`:''}
+${extra?`<h2 id="edition-details">Additional information</h2><div class="legacy">${extra}</div>`:''}
 ${resources.length?`<h2 id="resources">Key resources</h2><div class="resource-links">${resources.map(r=>resource(r.url,r.label)).join('')}</div>`:''}
 ${uploads?`<h2 id="uploads">Attachments</h2><div class="resource-links">${uploads}</div>`:''}
 ${related(year,isYear?null:current,icon).replace(/ +\n/g,'\n')}

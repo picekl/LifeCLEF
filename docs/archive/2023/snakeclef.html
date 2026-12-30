@@ -27,9 +27,9 @@
 <div class="index-box" role="navigation" aria-labelledby="contents">
 <h2 id="contents">On this page</h2>
 <a href="#record">Overview</a>
-<a href="#section-7">Task Description</a><a href="#section-8">Participation requirements</a><a href="#section-9">Data</a><a href="#section-10">Evaluation process</a><a href="#section-11">Other Resources</a><a href="#section-12">Publication Track</a><a href="#section-13">Context</a><a href="#section-14">Organizers</a><a href="#section-15">Machine Learning</a><a href="#section-16">Herpatology</a><a href="#section-17">Clinical Expert</a><a href="#section-18">Credits</a><a href="#section-19">Acknowledgement</a>
+<a href="#section-7">Task Description</a><a href="#section-9">Data</a><a href="#section-10">Evaluation process</a><a href="#section-11">Other Resources</a><a href="#section-13">Context</a><a href="#section-14">Organizers</a><a href="#section-15">Machine Learning</a><a href="#section-16">Herpatology</a><a href="#section-17">Clinical Expert</a><a href="#section-18">Credits</a><a href="#section-19">Acknowledgement</a>
 <a href="#facts">Challenge summary</a>
-<a href="#edition-details">Event details</a><a href="#section-2">Tentative Schedule</a><a href="#section-3">Results</a><a href="#section-4">Public Leaderboard Evaluation</a><a href="#section-5">Private Leaderboard Evaluation</a>
+<a href="#edition-details">Additional information</a><a href="#section-3">Results</a><a href="#section-4">Public Leaderboard Evaluation</a><a href="#section-5">Private Leaderboard Evaluation</a>
 <a href="#resources">Key resources</a>
 
 <a href="#papers-section">Publications</a>
@@ -44,13 +44,7 @@
 <p>The difficulty of snake species identification – from both a human and a machine perspective – lies in the high intra-class and low inter-class variance in appearance, which may depend on geographic location, colour morph, sex, or age. At the same time, many species are visually similar to other species (e.g. mimicry).</p>
 <p>Our knowledge of which snake species occur in which countries is incomplete, and it is common that most or all images of a given snake species might originate from a small handful of countries or even a single country. Furthermore, many snake species resemble species found on other continents, with which they are entirely allopatric. Knowing the geographic origin of an unidentified snake can narrow down the possible correct identifications considerably. In no location on Earth do more than 126 of the approximately 4,000 snake species co-occur. Thus, regularization to all countries is a critical component of any snake identification method.</p>
 <h3 id="section-7">Task Description</h3>
-<p>Given the set of authentic snake species observations – multiple photographs of the same individual – and corresponding geographical locations, the goal of the task is to create a classification model that returns a ranked list of species. The classification model will have to fit limits for memory footprint (ONNX model with max size of 1GB) and prediction time limit (will be announced later) measured on the submission server. The model should have to consider and minimize the danger to human life and the waste of antivenom if a bite from the snake in the image were treated as coming from the top-ranked prediction.</p>
-<h3 id="section-8">Participation requirements</h3>
-<ul>
-<li> 1. Subscribe to CLEF (LifeCLEF – SnakeCLEF2023 task) by filling out this <a href="https://clef2023-labs-registration.dei.unipd.it/">form.</a></li>
-<li> 2. Submit your solution before the competition deadlinel. <a href="https://huggingface.co/spaces/competitions/SnakeCLEF2023"><b>More info on a HuggingFace competition platform.</b></a><br/>
-</li>
-</ul>
+<p>Given the set of authentic snake species observations – multiple photographs of the same individual – and corresponding geographical locations, the goal of the task is to create a classification model that returns a ranked list of species. The classification model will have to fit limits for memory footprint (ONNX model with max size of 1GB) and prediction time limit measured on the submission server. The model should have to consider and minimize the danger to human life and the waste of antivenom if a bite from the snake in the image were treated as coming from the top-ranked prediction.</p>
 <h3 id="section-9">Data</h3>
 <p>For this year's challenge, we prepared a development dataset based on 103,404 snake observations with 182,261 photographs belonging to 1,784 snake species and observed in 214 countries. The data were gathered from the online biodiversity platforms -- iNaturalist and Herpmapper. The provided dataset has a heavy long-tailed class distribution, where the most frequent species (Natrix natrix) is represented by 1,262 observations (2,079 images) and the least frequent species by just 3 observations.</p>
 <p><b>Using additional data or metadata is permitted!</b></p>
@@ -86,11 +80,10 @@
 <p>
 This competition provides an evaluation ground for the development of methods suitable for not just snake species recognition. We want you to evaluate new bright ideas rather than finishing first on the leaderboard. Thus, we this year we will award an authorship / co-authorship on a Journal publication and payment for an OpenAccess fee.</p>
 <p>The whole evaluation process will be divided into two parts (i) CSV-based evaluation on EvalAI, and (ii) ONNX model evaluation on our private data.<br/>
-<b>The final performance will be provided only on the LifeCLEF web.</b><br/>
+
 The test set (private data) will consider different medically important scenarios and overlooked regions.</p>
-<p><b>Evaluation Platforms:</b> EvalAI, Kaggle (Links will be announced.)<br/>
-<b>Test Platform:</b> TBA</p>
-<p><b>The final evaluation will be conducted on provided ONNX models.</b> The ONNX model will have to have &lt;1 GB and will have to be uploaded together with a script for running the inference (run.py). The final evaluation will use secret test data. We want to encourage the teams to upload compact models with fast runtimes, aiming at real-world applications. We discourage the usage of complex ensembles that do not have a significant impact on the results. This way, we hope that participants will focus on novel approaches rather than combining all known architectures. Also, this setup is suitable for the experimental reproduction of your final systems and as such will help the whole community the most.</p>
+<p><b>Evaluation Platforms:</b> EvalAI, Kaggle</p>
+<p><b>The final evaluation will be conducted on provided ONNX models.</b> The ONNX model size limit was 1 GB. The final evaluation will use secret test data. We want to encourage the teams to upload compact models with fast runtimes, aiming at real-world applications. We discourage the usage of complex ensembles that do not have a significant impact on the results. This way, we hope that participants will focus on novel approaches rather than combining all known architectures. Also, this setup is suitable for the experimental reproduction of your final systems and as such will help the whole community the most.</p>
 <p><b>Metrics:</b> This year we will calculate various metrics. First, we will calculate standard Acc and macro averaged F1. Besides, we will calculate venomous species confusion error, i.e., a number of samples with venomous species confused for harmless and divided by the number of venomous species in the test set.</p>
 <p>To motivate research in recognition scenarios with uneven costs for different errors, such as mistaking a venomous snake for a harmless one, this year's challenge goes beyond the 0-1 loss common in classification. We make some assumptions to reduce the complexity of the evaluation. We consider that there exists a <b>universal antivenom</b> that is applicable to all venomous snake bites. Furthermore, such antivenom is not harmful when applied to a healthy human. Hence, we will penalize the misclassification of a venomous species with a harmless one but not the other way around. Although this solution is not perfect, it is a first step into a more complex evaluation of snake bites.</p>
 <p>Let us consider a function <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi></mrow></math> such that <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo><mo>=</mo><mn>1</mn></mrow></math> if species <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>s</mi></mrow></math> is venomous, otherwise <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo><mo>=</mo><mn>0</mn></mrow></math>.<br/>
@@ -116,24 +109,15 @@ The test set (private data) will consider different medically important scenario
 <ul>
 <li><a href="https://ceur-ws.org/Vol-3180/paper-156.pdf">SnakeCLEF2022 Overview Paper, </a><a href="https://ceur-ws.org/Vol-2936/paper-125.pdf">SnakeCLEF2021 Overview Paper</a>, and <a href="https://ceur-ws.org/Vol-2696/paper_258.pdf">SnakeCLEF2020 Overview Paper</a></li>
 <li><a href="https://sites.google.com/view/fgvc10">CVPR - FGVC workshop</a> page for more information about the FGVC10 workshop.</li>
-<li><a href="../2023/index.html">LifeCLEF</a> page for more information about LifeCLEF challenges and working notes submission procedure.</li>
+
 </ul>
-<h3 id="section-12"> Publication Track</h3>
-<p>LifeCLEF 2023 is an evaluation campaign that is being organized as part of the <a href="http://clef2023.clef-initiative.eu">CLEF initiative labs</a>. The campaign offers several research tasks that welcome team participation worldwide. </p>
-<p>The results of the campaign appear in the working notes proceedings published by CEUR Workshop Proceedings (<a href="https://www.CEUR-WS.org">CEUR-WS.org</a>).<br/>
-Selected contributions among the participants will be invited for publication in the following year in the Springer Lecture Notes in Computer Science (LNCS), together with the annual lab overviews.</p>
 <h3 id="section-13">Context</h3>
 <p>This competition is held jointly as part of:</p>
 <ul>
 <li>the <a href="../2023/index.html">LifeCLEF 2023 lab</a> of the <a href="https://clef2023.clef-initiative.eu/">CLEF 2023 conference</a>, and of</li>
 <li>the <a href="https://sites.google.com/view/fgvc10">FGVC10 workshop</a>, organized in conjunction with <a href="https://cvpr2023.thecvf.com/">CVPR 2023</a></li>
 </ul>
-<p>The participants are required to participate in the LifeCLEF lab by registering for it using the <a href="https://clef2023-labs-registration.dei.unipd.it/">CLEF 2023 labs registration form</a> (and checking "Task 5 - SnakeCLEF" of LifeCLEF).<br/>
-Only registered participants should submit a working-note paper to peer-reviewed LifeCLEF proceedings (CEUR-WS) after the competition ends."<br/>
-<i><br/>
-    This paper should provide sufficient information to reproduce the final submitted runs.<br/>
-    Only participants who submitted a working-note paper will be part of the officially published ranking used for scientific communication.<br/>
-</i></p>
+
 <h3 id="section-14"> Organizers </h3>
 <ul>
 <li><h4 id="section-15">Machine Learning</h4></li>
@@ -150,19 +134,7 @@ Only registered participants should submit a working-note paper to peer-reviewed
 <h3 id="section-19"> Acknowledgement </h3>
 <p><img alt="TAČR" loading="lazy" src="../files/17e663aa23-Prost-ed-pro-ivot-Programme_red.png"/></p></div>
 <h2>Challenge summary</h2><dl id="facts" aria-label="Challenge summary"><div><dt>Dataset</dt><dd>The development set combined 182,261 iNaturalist and HerpMapper photographs from 103,404 observations of 1,784 species across 214 countries.</dd></div><div><dt>Evaluation</dt><dd>Accuracy, macro F1, venomous species confusion error and measures that assign different costs to different mistakes.</dd></div><div><dt>Results</dt><dd>word2vector placed first, followed by BBracke and BAOfanting.</dd></div></dl>
-<h2 id="edition-details">Event details</h2><div class="legacy">
-<p></p>
-<h3 id="section-2">Tentative Schedule</h3>
-<ul>
-<li>December 2023: Registration opens</li>
-<li><b>14 February 2023: training data release</b></li>
-<li><b>24 May 2023: deadline for submission of runs by participants</b></li>
-<li>27 May 2023: release of processed results by the task organizers</li>
-<li><b>7 June 2023: deadline for submission of working note papers by participants [CEUR-WS proceedings]</b></li>
-<li>30 June 2023: notification of acceptance of working note papers [CEUR-WS proceedings]</li>
-<li>7 July 2023: camera-ready copy of participant's working note papers and extended lab overviews by organizers</li>
-<li>18-21 Sept 2023: <a href="https://clef2023.clef-initiative.eu/">CLEF 2023</a> Thessaloniki</li>
-</ul>
+<h2 id="edition-details">Additional information</h2><div class="legacy"><p></p>
 <h3 id="section-3">Results</h3>
 <p><b>All teams that provided a runnable code were scored, and their scores are available on <a href="https://huggingface.co/spaces/competitions/SnakeCLEF2023">HuggingFace</a>.<br/>
 Official competition results and intermediate validation results are listed in the Private and Public leaderboards, respectively.</b></p>

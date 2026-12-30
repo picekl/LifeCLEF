@@ -29,7 +29,7 @@
 <a href="#record">Overview</a>
 <a href="#section-2">Data collection and evaluated challenge</a><a href="#section-3">Task description</a><a href="#section-4">Metric</a><a href="#section-5">Results</a>
 <a href="#facts">Challenge summary</a>
-<a href="#edition-details">Event details</a>
+<a href="#edition-details">Additional information</a>
 <a href="#resources">Key resources</a>
 <a href="#uploads">Attachments</a>
 <a href="#papers-section">Publications</a>
@@ -55,7 +55,7 @@
 <p>where Probability is a scalar in [0,1] representing the confidence of the system in that recognition (Probability=1 means that the system is very confident) and Rank is an integer between in [1:100] (i.e. one single test ObservationId might be associated to at most 100 species predictions). </p>
 <p>Here is a short fake run example respecting this format for only 3 observations:<br/>
 <a href="../files/d270feb073-myTeam_PlantCLEF2017_run2.txt">myTeam_PlantCLEF2017_run2.txt</a></p>
-<p>Each participating group is allowed to submit up to 4 runs built from different methods. Semi-supervised, interactive or crowdsourced approaches are allowed but will be compared independently from fully automatic methods. Any human assistance in the processing of the test queries has therefore to be signaled in the submitted runs.</p>
+<p> Semi-supervised, interactive or crowdsourced approaches are allowed but will be compared independently from fully automatic methods. Any human assistance in the processing of the test queries has therefore to be signaled in the submitted runs.</p>
 <p>We encourage participants to compare the use of the noisy and the trusted training setswithin their runs and it will be required to mention which training set were used in each run (EOL, WEB or EOL+WEB). Please note that the two training sets can have some common pictures (even if we excluded EOL domain from the web crawl). </p>
 <p>Participants are allowed to use complementary training data (e.g. for pre-training purposes) but at the condition that (i) the experiment is entirely re-produceable, i.e. that the used external resource is clearly referenced and accessible to any other research group in the world, (ii) the use of external training data or not is mentioned for each run, and (iii) the additional resource does not contain any of the test observations. </p>
 <h3 id="section-4">Metric</h3>
@@ -519,17 +519,17 @@ The following table and figure give the results and report with more details whi
 </table></div>
 <p><img alt="plantclef2017resultsdetailed" loading="lazy" src="../files/ec8418edef-PlantCLEF2017_results_3.png"/></p></div>
 <h2>Challenge summary</h2><dl id="facts" aria-label="Challenge summary"><div><dt>Dataset</dt><dd>Both training collections targeted the same 10,000 plant species. The test observations came from Pl@ntNet mobile users.</dd></div><div><dt>Evaluation</dt><dd>Mean reciprocal rank of the correct species across observations.</dd></div><div><dt>Results</dt><dd>MarioTsaBerlin Run 4 scored 0.92 mean reciprocal rank. Eight groups submitted 29 runs.</dd></div></dl>
-<h2 id="edition-details">Event details</h2><div class="legacy"><div class="scroll-table" tabindex="0"><table>
+<h2 id="edition-details">Additional information</h2><div class="legacy"><div class="scroll-table" tabindex="0"><table>
 <tbody>
 <tr>
-<td> News </td>
+<td>Data and publications</td>
 </tr>
 <tr>
 <td><em><strong>A direct link to the overview of the task</strong>:<br/>
 <a href="http://ceur-ws.org/Vol-1866/invited_paper_9.pdf">Plant Identification Based on Noisy Web Data: the Amazing Performance of Deep Learning, Hervé Goëau, Pierre Bonnet, Alexis Joly, LifeCLEF 2017 working notes, Dublin, Ireland</a></em></td>
 </tr>
 <tr>
-<td><em><strong>Packages containing all the data of the LifeCLEF 2017 plant retrieval task are now available:</strong><br/>
+<td><em><strong>Packages containing all the data of the LifeCLEF 2017 plant retrieval task are available:</strong><br/>
     The training datasets are here: <a href="https://lab.plantnet.org/LifeCLEF/PlantCLEF2017/TrainPackages/">https://lab.plantnet.org/LifeCLEF/PlantCLEF2017/TrainPackages/</a><br/>
         - "trusted": <a href="https://lab.plantnet.org/LifeCLEF/PlantCLEF2017/TrainPackages/PlantCLEF2017Train1EOL/PlantCLEF2017Train1EOL.tar.gz">https://lab.plantnet.org/LifeCLEF/PlantCLEF2017/TrainPackages/PlantCLEF2...</a><br/>
         - "noisy": <a href="https://lab.plantnet.org/LifeCLEF/PlantCLEF2017/TrainPackages/PlantCLEF2017Train2Web/">https://lab.plantnet.org/LifeCLEF/PlantCLEF2017/TrainPackages/PlantCLEF2...</a> (split tar archive, use the command 'cat plantclef2017trainweb2000.tar.part-a* &gt; plantclef2017trainweb2000.tar' to concatenate the archive before decompressing it)<br/>

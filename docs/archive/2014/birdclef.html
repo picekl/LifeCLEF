@@ -27,7 +27,7 @@
 <div class="index-box" role="navigation" aria-labelledby="contents">
 <h2 id="contents">On this page</h2>
 <a href="#record">Overview</a>
-<a href="#section-2">Task overview</a><a href="#section-3">Dataset</a><a href="#section-4">Audio recordings pre-processing and features extraction</a><a href="#section-5">Task description</a><a href="#section-6">Training and test data</a><a href="#section-7">Run format</a><a href="#section-8">Metric</a><a href="#section-9">How to register for the task</a><a href="#section-10">Schedule</a><a href="#section-11">Frequently Asked Questions</a><a href="#section-12">Results</a><a href="#section-13">Contacts</a>
+<a href="#section-2">Task overview</a><a href="#section-3">Dataset</a><a href="#section-4">Audio recordings pre-processing and features extraction</a><a href="#section-5">Task description</a><a href="#section-6">Training and test data</a><a href="#section-8">Metric</a><a href="#section-12">Results</a><a href="#section-13">Contacts</a>
 <a href="#facts">Challenge summary</a>
 
 <a href="#resources">Key resources</a>
@@ -93,49 +93,12 @@ The test datatest will contain the same type of audio records but with purged ba
 -	<strong>AuthorID</strong>: id of the author of the record</p>
 <p>The training data finally results in 9688 audio records with complete xml files associated to them.Download link of training data will be sent to participants on 05/02/2014.<br/>
 The test data results in 4339 audio records with purged xml files.</p>
-<h3 id="section-7">Run format</h3>
-<p>The run file must be named as "teamname_runX.run" where X is the identifier of the run (i.e. 1, 2, 3 or 4). The run file has to contain as much lines as the total number of predictions, with at least one prediction and a maximum of 501 predictions per test audio record (501 being the total number of species). Each prediction item (i.e. each line of the file) has to respect the following format:<br/>
-&lt; MediaId;ClassId;rank;probability&gt;</p>
-<p>Here is a short fake run example respecting this format on only 8 test MediaId:<br/>
-<a href="../files/d7db393c13-myTeam_run2_0.txt">myTeam_run2.txt</a></p>
-<p>For each submitted run, please give in the submission system a description of the run. A combobox will specify wether the run was performed fully automatically or with a human assistance in the processing of the queries. Then, a textarea should contain a short description of the used method, for helping differentiating the different runs submitted by the same group, and where we ask to the participants to indicate if they used a method based on<br/>
- - only AUDIO<br/>
- - only METADATA<br/>
- - both AUDIO x METADA<br/>
-For instance:<br/>
-<em>Only AUDIO, using provided MFFC features, multiple multi-class Support Vector Machines with probabilistic outputs</em></p>
-<p>Optionally, you can add one or several bibtex reference(s) to publication(s) describing the method more in details.</p>
 <h3 id="section-8">Metric</h3>
 <p>The used metric is the mean Average Precision (mAP), considering each audio file of the test set as a query and computed as:<br/>
 <img alt="equation1" loading="lazy" src="../files/929a51ddec-Capture-d-e-cran-2016-04-19-a-10.19.25.png"/><br/>
 where Q is the number of test audio files and AveP(q) for a given test file q is computed as:<br/>
 <img alt="equation1" loading="lazy" src="../files/2527660c67-Capture-d-e-cran-2016-04-19-a-10.19.35.png"/><br/>
 where k is the rank in the sequence of returned species, n is the total number of returned species, P(k) is the precision at cut-off k in the list and rel(k) is an indicator function equaling 1 if the item at rank k is a relevant species (i.e. one of the species in the ground truth). </p>
-<h3 id="section-9">How to register for the task</h3>
-<p>LifeCLEF will use the ImageCLEF <a href="http://medgift.hevs.ch:8080/CLEF2014/faces/Login.jsp">registration interface</a>. Here you can choose a user name and a password. This registration interface is for example used for the submission of runs.  If you already have a login from the former ImageCLEF benchmarks you can migrate it to LifeCLEF 2014 <a href="http://medgift.hevs.ch:8080/ImageClefEvents/">here</a> </p>
-<h3 id="section-10">Schedule</h3>
-<ul>
-<li>01.12.2013:  Registration opens (<a href="http://lifeclef.org/2014">register here</a>) </li>
-<li>05.02.2014:  training data release</li>
-<li>15.04.2014:  test data release</li>
-<li><strike>08.05.2014</strike><strong>15.05.2014:</strong> deadline for submission of runs</li>
-<li><strike>15.05.2014</strike><strong>22.05.2014:</strong>release of results</li>
-<li>07.06.2014: deadline for submission of working notes</li>
-<li>09.2014:  CLEF 2014 Conference (Sheffield, UK)</li>
-</ul>
-<h3 id="section-11">Frequently Asked Questions</h3>
-<p><strong>Quality tag in XML </strong><br/>
-It ranges from 1-5, with 1 being best quality and 5 being worst quality, correct? 0 means unknown rating.<br/>
-Yes.</p>
-<p><strong>What is the maximum allowed number of submissions?</strong><br/>
-The number of submissions is 4.</p>
-<p><strong>How is the classID field created? Can we relate genus and species information with class ID?</strong><br/>
-There is no obvious rule for relating the genus and species information in the class ID.</p>
-<p><strong>Run format : What is the rank field in the submission format? </strong><br/>
-<strong>The  field is the most important field since it will be used as the main key to sort species and compute the final metric </strong> which is based on the Mean Average Precision. The scenario expressed in this challenge is more related to a species retrieval system, where a user browse a result list of relevant species, than a "pure" classification problem where a system have to predict the correct species. Then the challenge for each query is to put as much as possible the correct species at the top of the result list.</p>
-<p><strong>Does every participant have to submit working notes for the conference?</strong><br/>
-We warmly encourage participants to submit working notes in order to make more credible the results obtained within the bioacoustic community.</p>
-
 <h3 id="section-12">Results</h3>
 <p>A total of 10 participating groups submitted 29 runs. Thanks to all of you for your efforts and your constructive feedbacks regarding the organization. </p>
 <p><a href="../files/136cb4f491-BirdCLEF2014OfficialScores2.png"> <img alt="BirdMAPs" loading="lazy" src="../files/136cb4f491-BirdCLEF2014OfficialScores2.png"/> </a></p>

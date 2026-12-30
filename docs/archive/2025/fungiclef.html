@@ -27,9 +27,9 @@
 <div class="index-box" role="navigation" aria-labelledby="contents">
 <h2 id="contents">On this page</h2>
 <a href="#record">Overview</a>
-<a href="#section-3">Task Description</a><a href="#section-4">Participation requirements</a><a href="#section-5">Publication Track</a><a href="#section-6">Data</a><a href="#section-7">Evaluation process</a><a href="#section-8">Organizers</a><a href="#section-9">Machine Learning</a><a href="#section-10">Mycology</a><a href="#section-11">Credits</a><a href="#section-12">Acknowledgement</a>
+<a href="#section-3">Task Description</a><a href="#section-6">Data</a><a href="#section-7">Evaluation process</a><a href="#section-8">Organizers</a><a href="#section-9">Machine Learning</a><a href="#section-10">Mycology</a><a href="#section-11">Credits</a><a href="#section-12">Acknowledgement</a>
 <a href="#facts">Challenge summary</a>
-<a href="#edition-details">Event details</a><a href="#section-1">Schedule</a>
+
 <a href="#resources">Key resources</a>
 
 <a href="#papers-section">Publications</a>
@@ -46,18 +46,6 @@
 <p>The goal of the challenge is to develop a classification model capable of returning a ranked list of predicted species for each observation. A key challenge lies in handling a large number of species consisting of rare and under-recorded taxa with very few training examples.</p>
 <p><b>Input</b>: A list of fungi observations.<br/>
 <b>Output</b>: A list of Top-k predicted fungi species from a predefined set of classes.</p>
-<h3 id="section-4">Participation requirements</h3>
-<ul>
-<li> 1. Subscribe to CLEF (AnimalCLEF task) by filling this <a href="https://clef2025-labs-registration.dei.unipd.it/registrationForm.php"> form</a> </li>
-<li> 2. Submit your solution before the competition deadline. <a href="https://www.kaggle.com/competitions/fungi-clef-2025/"><b>More info on a Kaggle competition platform.</b></a><br/>
-</li>
-</ul>
-<h3 id="section-5"> Publication Track</h3>
-<p>All registered participants are encouraged to submit a working-note paper to peer-reviewed LifeCLEF proceedings (CEUR-WS) after the competition ends.<br/>
-This paper must provide sufficient information to reproduce the final submitted runs.</p>
-<p><b>Only participants who submitted a working-note paper will be part of the officially published ranking used for scientific communication.</b></p>
-<p>The results of the campaign appear in the working notes proceedings published by CEUR Workshop Proceedings (<a href="https://www.CEUR-WS.org">CEUR-WS.org</a>).<br/>
-Selected contributions among the participants will be invited for publication in the Springer Lecture Notes in Computer Science (LNCS) the following year.</p>
 <h3 id="section-6">Data</h3>
 <p>The training and validation dataset is built from fungi observations (i.e., multiple photographs of the same specimen and additional observation metadata) submitted to the Atlas of Danish Fungi before the end of 2023, which were labeled by mycologists. Beyond photographs, the dataset includes a wealth of supplementary data, such as satellite imagery, meteorological records, and structured metadata (e.g., timestamps, GPS coordinates, substrate details, habitat information, and toxicity status). The vast majority of observations have been annotated with most of these attributes.</p>
 <p><a href="https://arxiv.org/pdf/2408.13632"><strong>FungiTastic Dataset Paper</strong></a> describing used data.</p>
@@ -83,17 +71,7 @@ Selected contributions among the participants will be invited for publication in
 <h3 id="section-12"> Acknowledgement </h3>
 <p><img alt="TAČR" loading="lazy" src="../files/17e663aa23-Prost-ed-pro-ivot-Programme_red.png"/><img alt="MAMBO" loading="lazy" src="../files/0b5bfaff99-MAMBO_logo.png"/></p></div>
 <h2>Challenge summary</h2><dl id="facts" aria-label="Challenge summary"><div><dt>Dataset</dt><dd>Mycologists labeled observations submitted to the Atlas of Danish Fungi through 2023. FungiTastic pairs images with habitat, substrate and environmental data.</dd></div><div><dt>Evaluation</dt><dd>Recall@5, the proportion of observations with the correct species among the five highest-ranked predictions.</dd></div><div><dt>Results</dt><dd>Jack Etheredge led with 78.9% top-five accuracy on the private test set, ahead of hard_work at 78.1%.</dd></div></dl>
-<h2 id="edition-details">Event details</h2><div class="legacy"><h3 id="section-1">Schedule</h3>
-<ul>
-<li><strong>December 2024</strong>: Registration opens for all LifeCLEF challenges <a href="https://clef2025-labs-registration.dei.unipd.it/registrationForm.php">Registration is free of charge</a></li>
-<li><strong>7 March 2025</strong>: Competition Start </li>
-<li><strong>19 May 2025</strong>: Competition Deadline</li>
-<li><strong>7 June 2025</strong>: Deadline for submission of working note papers by participants [CEUR-WS proceedings]</li>
-<li><strong>23 June 2025</strong>: Notification of acceptance of working note papers [CEUR-WS proceedings]</li>
-<li><strong>30 June 2025</strong>: Camera-ready deadline for working note papers.</li>
-<li><strong>9-12 Sept 2025</strong>: CLEF 2025 Madrid - Spain</li>
-</ul>
-<p><i>All deadlines are at 11:59 PM CET on a corresponding day unless otherwise noted. The competition organizers reserve the right to update the contest timeline if they deem it necessary.</i></p></div>
+
 <h2 id="resources">Key resources</h2><div class="resource-links"><a href="https://ceur-ws.org/Vol-4038/paper_233.pdf">Results and task overview (PDF) <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://www.kaggle.com/competitions/fungi-clef-2025/">Kaggle competition <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://arxiv.org/pdf/2408.13632">FungiTastic dataset paper <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
 
 <h2 id="papers-section">Publications</h2>
