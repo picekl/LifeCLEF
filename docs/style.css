@@ -25,7 +25,7 @@ nav a:hover,.actions a:not(.button):hover{color:var(--brand-light);text-decorati
 .conference{gap:10px;padding:10px 19px;border-radius:28px;border:1px solid #ffffffac;font-size:15px}
 .conference:hover{background:white;color:var(--ink);text-decoration:none}
 #menu{display:none}
-.hero{background:linear-gradient(90deg,#031914b0,#03191463 43%,transparent 65%),linear-gradient(#02140f9c,transparent 32%,transparent 72%,#04160875),url(assets/toucan.webp) 60% center/cover;color:white}
+.hero{background:linear-gradient(90deg,#031914e0,#031914ab 40%,transparent 66%),linear-gradient(#02140f9c,transparent 32%,transparent 72%,#04160875),url(assets/toucan.webp) 60% center/cover;color:white}
 .hero .wrap{position:relative;padding:clamp(164px,13vw,211px) 0 clamp(80px,7vw,125px)}
 .eyebrow{gap:14px;color:var(--brand-light);font-size:13px;font-weight:700;letter-spacing:.17em;text-transform:uppercase}
 .eyebrow:before{content:'';width:36px;height:2px;background:currentColor}
@@ -119,6 +119,7 @@ nav.open{display:flex;flex-direction:column}
 .hero p{max-width:55%}
 .hero .wrap{padding:145px 0 90px}
 .hero{background-position:55% center}
+.hero .actions a:not(.button){text-shadow:0 1px 4px #031914,0 0 8px #031914}
 }
 @media(max-width:640px){
 .wrap{width:89%}
@@ -126,7 +127,7 @@ nav.open{display:flex;flex-direction:column}
 .brand img{width:31px;height:31px}
 .conference{font-size:13px;padding:7px 12px;gap:6px}
 #menu{margin-left:3px;padding:6px 0 6px 8px}
-.hero{background:linear-gradient(#03150fd4,transparent 100px,#051b120f 195px,#071f18 374px),url(assets/toucan.webp) 80% top/auto clamp(374px,111vw,450px) no-repeat,#071f18}
+.hero{background:linear-gradient(#03150fd4,transparent 100px,#051b120f 195px,#071f18 374px),url(assets/toucan.webp) 95% top/auto clamp(374px,111vw,450px) no-repeat,#071f18}
 .hero .wrap{padding:315px 0 42px}
 aside{display:none}
 .eyebrow{font-size:11px}

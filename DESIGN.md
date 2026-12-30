@@ -30,6 +30,6 @@ The [2027 overview](https://www.imageclef.org/LifeCLEF2027) supplies names, date
 
 The [archive index](content/archive.json) maps 13 years and 52 task links to ImageCLEF. Each local record retains its original URL. See [migration notes](MIGRATION.md). For SnakeCLEF 2022 the annual menu resolves to the correct year while the old body pointed to 2021. BirdCLEF+ follows the 2026 overview despite a different title on its task page.
 
-The WebP images are AI-generated illustrations for this concept. Replace with approved, attributed field photographs if available. DM Sans is bundled with its [OFL license](docs/assets/OFL.txt).
+See the [photography credits and crop details](review/media.md) for the seven Pexels photographs. DM Sans is bundled with its [OFL license](docs/assets/OFL.txt).
 
 The [LifeCLEF / FGVC Figma board](https://www.figma.com/design/GeaZ4sETFTARkAxEEnXLjs/LifeCLEF---FGVC?node-id=0-1) supplies the visual reference. The SVGs were redrawn from the public viewer and use sampled colors. The MarineCLEF squid also identifies FathomNetCLEF and older marine events. The plant icon identifies ExperLifeCLEF in the archive.

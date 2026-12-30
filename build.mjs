@@ -68,7 +68,7 @@ page('index','Biodiversity challenges 2027',`
 <p>Advancing automated species identification and biodiversity monitoring through international machine learning challenges.</p>
 <div class="actions"><a class="button" href="#challenges">Explore challenges ${icon('down')}</a>
 <a href="#schedule">${icon('calendar')} View schedule</a></div>
-<aside aria-label="Illustration of a keel-billed toucan">${icon('focus')} <i lang="la">Ramphastos sulfuratus</i></aside>
+<aside aria-label="Keel-billed toucan">${icon('focus')} <i lang="la">Ramphastos sulfuratus</i></aside>
 </div></div>
 <section class="wrap" id="challenges">
 <div class="row"><h2>2027 challenges</h2>
@@ -101,7 +101,7 @@ ${years}
 <p>LifeCLEF is part of the ${link('https://www.clef-initiative.eu/','CLEF initiative')}.</p>
 <img src="assets/forest.webp" width="618" height="410" loading="lazy" alt=""></div>
 <div><h3>Organizing team</h3>${Object.keys(teams).map(k=>details(k,people(k))).join('')}
-${details('Partners & credits','<div class="credits">'+credits.map(c=>link(c.url,c.name)).join('')+'</div><p>Wildlife and landscape images are AI-generated illustrations, independent of the competition datasets.</p>')}
+${details('Partners & credits','<div class="credits">'+credits.map(c=>link(c.url,c.name)).join('')+'</div><p>Photography from Pexels. These photos are independent of the competition datasets.</p><div class="credits">'+load("photos").map(p=>link(p.url,p.subject+" by "+p.name)).join("")+'</div>')}
 </div></div></section>`)
 
 for(const c of challenges){
