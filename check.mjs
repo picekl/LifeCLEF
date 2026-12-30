@@ -8,14 +8,29 @@ import assert from 'node:assert/strict'
 const read = file => readFileSync(file, 'utf8')
 const history = JSON.parse(read('content/archive.json'))
 const tasks = JSON.parse(read('content/challenges.json'))
-const sources = history.flatMap(y => [y.url, ...y.tasks.map(t => t.url)])
-assert.deepEqual(history.map(y=>y.year), Array.from({length:13},(_,i)=>2026-i))
-assert.equal(sources.length,65)
-assert.equal(new Set(sources).size,65)
+const sources = history.flatMap(y => [...(y.lab==="ImageCLEF"?[]:[y.url]), ...y.tasks.map(t => t.url)])
+assert.deepEqual(history.map(y=>y.year), Array.from({length:16},(_,i)=>2026-i))
+assert.equal(sources.length,68)
+assert.equal(new Set(sources).size,68)
 const home = read('docs/index.html')
 assert.equal(new Set(tasks.map(t=>t.id)).size,5)
 for (const {year,tasks} of history) {
   for(const t of [null,...tasks]) assert(home.includes('href="'+taskPath(year,t)+'"'))
+}
+for (const [year,count] of [[2011,21],[2012,30],[2013,33]]) {
+  const page = read('docs/'+taskPath(year))
+  assert(page.includes('ImageCLEF Plant Identification'))
+  const tables = [...page.matchAll(/<tbody>(.*?)<\/tbody>/gs)]
+  assert.equal(tables.length,year===2013?3:1)
+  for(const [,body] of tables) assert.equal(body.match(/<tr>/g).length,count)
+  assert.equal(page.match(/href="https:\/\/lab.plantnet.org[^"]+zip"/g).length,year===2013?3:1)
+}
+const registration = 'href="https://clef-labs-registration.dipintra.it/registrationForm.php"'
+assert(home.includes(registration))
+assert.deepEqual(tasks.map(t=>t.number).sort(),[1,2,3,4,5])
+for (const task of tasks) {
+  const page = read('docs/'+task.id+'.html')
+  assert(page.includes(registration) && page.includes('Task '+task.number+' · '+task.name),task.id)
 }
 const visited = new Set()
 const files = new Set()
@@ -40,7 +55,7 @@ checkPage(resolve('docs/index.html'))
 for (const [,file] of read('docs/style.css').matchAll(/url\(([^)]+)\)/g)) assert(existsSync('docs/'+file),file)
 const all = readdirSync('docs',{recursive:true}).filter(x=>x.endsWith('.html'))
 assert.equal(visited.size,all.length,'Unreachable HTML')
-assert.equal(visited.size,78)
+assert.equal(visited.size,81)
 const omittedLinks = new Set()
 const omittedImages = new Set()
 const records=all.filter(p=>p.startsWith('archive/')).map(p=>{
@@ -51,6 +66,42 @@ const records=all.filter(p=>p.startsWith('archive/')).map(p=>{
   assert(article.includes('id="record"') && !page.includes('Original description'),p)
   assert(article.indexOf('class="edition-art') < article.indexOf('class="legacy"'),p)
   assert(article.lastIndexOf('<h2')===article.indexOf('<h2 id="papers-section">') && article.includes('id="papers-section"'),p)
+  assert(page.includes('class="quick-links"') && page.includes('href="#papers-section"'),p)
+  if (article.includes('id="facts"')) {
+    assert(article.indexOf('id="facts"') < article.indexOf('class="legacy"'),p)
+    for (const id of ['fact-results','fact-dataset']) {
+      if (article.includes('id="'+id+'"')) assert(page.includes('href="#'+id+'"'),p)
+    }
+  }
+  const menu = page.slice(page.indexOf('class="contents-list"'),page.indexOf('<article'))
+  const groups = [...menu.matchAll(/<details class="section-group"[^>]*><summary>([^<]+)<\/summary>(.*?)<\/details>/gs)]
+  const order = [p.endsWith('/index.html') ? 'Edition' : 'Challenge','Data','Evaluation &amp; results','People &amp; credits','Papers &amp; resources']
+  const names = groups.map(([,name])=>name)
+  assert.deepEqual(names,order.filter(name=>names.includes(name)),p+' menu order')
+  assert.equal(names[0],order[0],p)
+  assert.equal(names.at(-1),order.at(-1),p)
+  const links = [...menu.matchAll(/href="#([^"]+)"/g)].map(([,id])=>id)
+  assert.equal(new Set(links).size,links.length,p+' repeated section')
+  const articleIds = [...article.matchAll(/\bid="([^"]+)"/g)].map(([,id])=>id)
+  const shortcuts = [...page.split('class="quick-links">')[1].split('</div>')[0].matchAll(/href="#([^"]+)"/g)].map(([,id])=>id)
+  for (const ids of [links,shortcuts]) {
+    assert.deepEqual(articleIds.filter(id=>ids.includes(id)),ids,p+' navigation and reading order')
+  }
+  for (const [,id] of article.matchAll(/<(?:h[34]|td|p) id="([^"]+)">/g)) {
+    assert(links.includes(id),p+' menu '+id)
+  }
+  if (names[0]==='Edition') {
+    assert(groups[0][2].includes('>Challenges</a>'),p+' challenges')
+    const people = groups.find(([,name])=>name==='People &amp; credits')
+    assert(people?.[2].includes('>Organizers</a><ul>'),p+' organizer hierarchy')
+    assert(!people[2].includes('LifeCLEF '),p+' misplaced lab report')
+  }
+  for (const [,name,list] of groups) {
+    if (list.includes('>Private leaderboard</a>')) {
+      assert.equal(name,'Evaluation &amp; results',p)
+      assert(list.includes('>Results</a><ul>'),p+' leaderboard hierarchy')
+    }
+  }
   const {html,removed} = archiveContent(r)
   assert(!/how to participate|how to register|participation requirements|submission deadline|tentative timeline|registration opens|>\s*(tentative )?schedule\s*</i.test(article),p)
   for(const [id,title] of r.sections) {
@@ -65,7 +116,7 @@ const records=all.filter(p=>p.startsWith('archive/')).map(p=>{
   return r
 })
 const urls=new Set(records.map(r=>r.source))
-assert.equal(urls.size,71)
+assert.equal(urls.size,74)
 for (const url of sources) assert(urls.has(url),url)
 const assets = new Set(Object.values(JSON.parse(read('content/attachments.json'))))
 const hashes=JSON.parse(read('content/file-hashes.json'))

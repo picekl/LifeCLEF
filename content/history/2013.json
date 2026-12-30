@@ -1,0 +1,29 @@
+{
+  "year": 2013,
+  "source": "https://www.imageclef.org/2013/plant",
+  "summary": "ImageCLEF expanded the task from tree leaves to multiple views of trees and herbs.",
+  "tasks": [
+    {
+      "name": "PlantCLEF",
+      "source": "https://www.imageclef.org/2013/plant",
+      "summary": "Rank species separately for each photograph. Organizers reported separate scores for leaves on plain backgrounds and plants photographed in the field.",
+      "dataset": "The collection covered 250 species in France. Teams trained on 20,985 images and tested on 5,092, including 1,250 leaf images on plain backgrounds and 3,842 field photographs.",
+      "metric": "Score each image by the reciprocal rank of its correct species. Average first by plant, then by contributor, giving each contributor equal weight.",
+      "results": "Twelve groups submitted 33 runs. Sabanci Okan Run 1 led on plain backgrounds (0.607). NlabUTokyo Run 3 led on natural backgrounds (0.393).",
+      "resources": [
+        {
+          "label": "Test data and task files (ZIP)",
+          "url": "https://lab.plantnet.org/LifeCLEF/PlantCLEF2013/ImageCLEF2013PlantTaskTestAndTaskPackage.zip"
+        },
+        {
+          "label": "Training data, part 1 (ZIP)",
+          "url": "https://lab.plantnet.org/LifeCLEF/PlantCLEF2013/ImageCLEF2013PlantTaskTrainPackage-PART-1.zip"
+        },
+        {
+          "label": "Training data, part 2 (ZIP)",
+          "url": "https://lab.plantnet.org/LifeCLEF/PlantCLEF2013/ImageCLEF2013PlantTaskTrainPackage-PART-2.zip"
+        }
+      ]
+    }
+  ]
+}

@@ -1,32 +1,47 @@
 [
   {
-    "id": "animal", "name": "AnimalCLEF", "type": "Images",
-    "summary": "Recognize individual animals across photographs.",
-    "question": "Can a model tell when two photographs show the same animal?",
-    "description": "Tracking individuals helps ecologists estimate population sizes and study movement. The discovery task groups photographs by individual, including animals that have never appeared in a reference catalogue. Changes in pose, lighting and age can make two images of the same animal look very different."
+    "id": "animal",
+    "name": "AnimalCLEF",
+    "type": "Images",
+    "number": 1,
+    "summary": "Recognize individual animals and flag uncertain matches.",
+    "question": "Can a model recognize the same animal in different photos?",
+    "description": "Changes in pose or lighting can make a match uncertain. Models must decide when to identify an animal and when to withhold a prediction."
   },
   {
-    "id": "bird", "name": "BirdCLEF+", "type": "Audio",
-    "summary": "Identify species in natural soundscape recordings.",
-    "question": "Which species can you hear in a soundscape?",
-    "description": "Recorders can monitor a habitat for weeks, capturing far more sound than people can review by ear. Models must pick out calls from multiple species, even when they overlap or are partly masked by rain, wind and distant noise."
+    "id": "bird",
+    "name": "BirdCLEF+",
+    "type": "Audio",
+    "number": 2,
+    "summary": "Study South American wildlife through sound recordings.",
+    "question": "What can we learn from the sounds of South American wildlife?",
+    "description": "Field recorders capture overlapping calls, wind and rain. BirdCLEF+ explores what these recordings reveal beyond which species are present."
   },
   {
-    "id": "marine", "name": "FathomNetCLEF", "type": "Images",
-    "summary": "Detect marine life in partially labeled underwater images.",
-    "question": "How do you find marine organisms when only some have labels?",
-    "description": "Underwater photographs often contain more organisms than experts have annotated. A blank region might contain an animal or just open water. The positive–unlabeled detection task asks models to locate and classify marine life while accounting for these missing labels."
+    "id": "marine",
+    "name": "FathomNetCLEF",
+    "type": "Images",
+    "number": 3,
+    "summary": "Identify marine species at different depths.",
+    "question": "Can a model recognize marine species at different depths?",
+    "description": "Light and visibility change as a camera descends. Teams test how well models trained at one depth identify species at another."
   },
   {
-    "id": "pest", "name": "PestCLEF", "type": "Text",
-    "summary": "Extract information about plant pests from news articles.",
-    "question": "Can news reports help track plant pests?",
-    "description": "Reports of crop damage can reveal where pests are spreading and which plants they affect. The task turns unstructured text into a knowledge graph by identifying entities such as pests, hosts and locations and extracting the relationships between them."
+    "id": "pest",
+    "name": "PestCLEF",
+    "type": "Text",
+    "number": 4,
+    "summary": "Link pests to host plants in plant health reports.",
+    "question": "Which plants does each pest affect?",
+    "description": "Teams extract links between pests, host plants and locations from plant health reports and organize them into a searchable knowledge graph."
   },
   {
-    "id": "plant", "name": "PlantCLEF", "type": "Images",
-    "summary": "Identify plant species growing together in vegetation plots.",
-    "question": "How many species can you recognize in one vegetation plot?",
-    "description": "A photograph of a survey plot can show dozens of plants at once. Leaves overlap, flowers may be absent and some species occupy just a few pixels. The task is to predict the set of species present in each plot image."
+    "id": "plant",
+    "name": "PlantCLEF",
+    "type": "Multimodal",
+    "number": 5,
+    "summary": "Combine data sources to identify plants in survey plots.",
+    "question": "Which plant species share a survey plot?",
+    "description": "Ecologists survey small plots called quadrats. Teams combine several types of data to identify the species growing together in each plot."
   }
 ]

@@ -1,6 +1,6 @@
 # LifeCLEF
 
-The static website brings together the provisional 2027 challenges, [past editions](docs/index.html#archive) from 2014 through 2026 and a [searchable bibliography](docs/publications.html). The historical pages and their ImageCLEF attachments are part of the site. Third-party datasets and papers generally stay with their publishers.
+The static website brings together the provisional 2027 challenges, [past editions](docs/index.html#archive) from 2014 through 2026, the ImageCLEF plant tasks from 2011 through 2013 and a [searchable bibliography](docs/publications.html). The historical pages and their ImageCLEF attachments are part of the site. Third-party datasets and papers generally stay with their publishers.
 
 ## Preview and check
 

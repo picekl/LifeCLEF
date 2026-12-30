@@ -1,0 +1,21 @@
+{
+  "year": 2012,
+  "source": "https://www.imageclef.org/2012/plant",
+  "summary": "ImageCLEF expanded the leaf collection to 126 tree species and began scoring ranked predictions.",
+  "tasks": [
+    {
+      "name": "PlantCLEF",
+      "source": "https://www.imageclef.org/2012/plant",
+      "summary": "Rank candidate tree species from a leaf scan, a photograph against a plain background or a photograph taken in the field.",
+      "dataset": "Pl@ntLeaves II contained 11,572 images of Mediterranean trees in France. The split included 8,422 training images and 3,150 test images.",
+      "metric": "Score each image by the reciprocal rank of its correct species. Average first by plant, then by contributor, giving each contributor equal weight.",
+      "results": "Eleven groups submitted 30 runs. SABANCI OKAN run 2, a human-assisted entry, had the highest reported mean (0.45).",
+      "resources": [
+        {
+          "label": "Final dataset, ground truth and scoring tool (ZIP)",
+          "url": "https://lab.plantnet.org/LifeCLEF/PlantCLEF2012/ImageCLEF2012PlantIdentificationTaskFinalPackage.zip"
+        }
+      ]
+    }
+  ]
+}

@@ -5,11 +5,11 @@
 <meta name="description" content="Identify birds in South American field recordings, including calls from species audible in the background.">
 <link rel="icon" href="../../assets/mark.svg"><link rel="stylesheet" href="../../style.css">
 <script defer src="../../site.js"></script></head>
-<body class="inner">
+<body id="top" class="inner">
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/lifeclef-white.svg" width="86" height="55" alt="LifeCLEF home"></a>
 <nav id="nav" aria-label="Main"><a href="../../index.html#challenges">Challenges</a><a href="../../index.html#schedule">Schedule</a><a href="../../index.html#archive">Archive</a><a href="../../index.html#about">About</a></nav>
-<a class="conference" href="https://clef2027.clef-initiative.eu/">CLEF 2027 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a class="conference" href="https://clef2027.clef-initiative.eu/">CLEF conference <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
 <button id="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 7h20M2 17h20"/></svg></button>
 </div></header>
 <main id="main" tabindex="-1">
@@ -19,54 +19,61 @@
 <span aria-hidden="true">/</span><a href="index.html">LifeCLEF 2014</a>
 </div>
 <h1><svg aria-hidden="true" class="species" style="--accent:#d9bf44" viewBox="0 0 80 80"><path d="M6 73Q22 45 62 19M13 64Q20 40 27 35L29 41V31C41 19 64 4 72 13Q79 19 58 35Q20 71 13 64Z"/></svg>BirdCLEF <span>2014</span></h1>
-<div class="mobile-art"><img class="edition-art" src="../files/571000db68-BirdBrazilMini.jpg" alt="BirdCLEF 2014"/></div>
 <p>Identify birds in South American field recordings, including calls from species audible in the background.</p>
-<div class="siblings" role="navigation" aria-label="LifeCLEF 2014 challenges"><a href="index.html"  >Overview</a><a href="plantclef.html"  ><svg aria-hidden="true" class="species" style="--accent:#96b349" viewBox="0 0 80 80"><path d="M21 66C14 14 47 28 60 7C78 41 58 72 21 66ZM10 73Q38 59 54 28"/></svg>PlantCLEF</a><a href="birdclef.html" class="selected" aria-current="page"><svg aria-hidden="true" class="species" style="--accent:#d9bf44" viewBox="0 0 80 80"><path d="M6 73Q22 45 62 19M13 64Q20 40 27 35L29 41V31C41 19 64 4 72 13Q79 19 58 35Q20 71 13 64Z"/></svg>BirdCLEF</a><a href="fishclef.html"  ><svg aria-hidden="true" class="species" style="--accent:#768ee6" viewBox="0 0 80 80"><path d="M40 9L28 15L35 17Q28 28 32 38H48Q52 28 45 17L52 15ZM32 38Q37 50 21 53Q6 56 6 69Q10 57 29 58Q22 62 23 70Q25 62 40 59Q55 62 57 70Q58 62 51 58Q70 57 74 69Q74 56 59 53Q43 50 48 38M36 43h.2M44 43h.2"/></svg>FishCLEF</a></div>
+<div class="mobile-art"><img class="edition-art" src="../files/571000db68-BirdBrazilMini.jpg" alt="BirdCLEF 2014"/></div>
+<div class="siblings" role="navigation" aria-label="LifeCLEF 2014 challenges"><a href="index.html"  >2014 overview</a><a href="plantclef.html"  ><svg aria-hidden="true" class="species" style="--accent:#96b349" viewBox="0 0 80 80"><path d="M21 66C14 14 47 28 60 7C78 41 58 72 21 66ZM10 73Q38 59 54 28"/></svg>PlantCLEF</a><a href="birdclef.html" class="selected" aria-current="page"><svg aria-hidden="true" class="species" style="--accent:#d9bf44" viewBox="0 0 80 80"><path d="M6 73Q22 45 62 19M13 64Q20 40 27 35L29 41V31C41 19 64 4 72 13Q79 19 58 35Q20 71 13 64Z"/></svg>BirdCLEF</a><a href="fishclef.html"  ><svg aria-hidden="true" class="species" style="--accent:#768ee6" viewBox="0 0 80 80"><path d="M40 9L28 15L35 17Q28 28 32 38H48Q52 28 45 17L52 15ZM32 38Q37 50 21 53Q6 56 6 69Q10 57 29 58Q22 62 23 70Q25 62 40 59Q55 62 57 70Q58 62 51 58Q70 57 74 69Q74 56 59 53Q43 50 48 38M36 43h.2M44 43h.2"/></svg>FishCLEF</a></div>
 </div></div>
 <div class="wrap reading">
-<div class="index-box" role="navigation" aria-labelledby="contents">
-<h2 id="contents">On this page</h2>
-<a href="#record">Overview</a>
-<a href="#section-2">Task overview</a><a href="#section-3">Dataset</a><a href="#section-4">Audio recordings pre-processing and features extraction</a><a href="#section-5">Task description</a><a href="#section-6">Training and test data</a><a href="#section-8">Metric</a><a href="#section-12">Results</a><a href="#section-13">Contacts</a>
-<a href="#facts">Challenge summary</a>
-
-<a href="#resources">Key resources</a>
-<a href="#uploads">Attachments</a>
-<a href="#papers-section">Publications</a>
-<a class="origin" href="https://www.imageclef.org/2014/lifeclef/bird">View on ImageCLEF <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<div class="index-box" role="navigation" aria-label="Page sections">
+<div class="quick-links">
+<a href="#fact-dataset">Data</a>
+<a href="#fact-results">Results</a>
+<a href="#resources">Resources</a>
+<a href="#papers-section">Papers</a></div>
+<details open class="contents-list"><summary id="contents">On this page</summary>
+<details class="section-group" open><summary>Challenge</summary><ul><li><a href="#facts">Summary</a></li><li><a href="#description">Background</a></li><li><a href="#section-2">Task overview</a></li><li><a href="#section-5">Task description</a></li></ul></details>
+<details class="section-group" open><summary>Data</summary><ul><li><a href="#section-3">Dataset</a><ul><li><a href="#section-4">Audio preprocessing and features</a></li><li><a href="#section-6">Training and test data</a></li></ul></li></ul></details>
+<details class="section-group" open><summary>Evaluation &amp; results</summary><ul><li><a href="#section-8">Metric</a></li><li><a href="#section-12">Results</a></li></ul></details>
+<details class="section-group"><summary>People &amp; credits</summary><ul><li><a href="#section-13">Contact</a></li></ul></details>
+<details class="section-group"><summary>Papers &amp; resources</summary><ul><li><a href="#resources">Key resources</a></li><li><a href="#uploads">Attachments</a></li><li><a href="#papers-section">Publications</a></li></ul></details>
+<a class="origin" href="https://www.imageclef.org/2014/lifeclef/bird">View on ImageCLEF <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></details>
 </div>
 <article aria-label="BirdCLEF 2014">
 <div id="record"><img class="edition-art" src="../files/571000db68-BirdBrazilMini.jpg" alt="BirdCLEF 2014"/></div>
-<h2><span id="section-1"></span>About the challenge</h2>
 
+
+<h2 id="facts">Challenge summary</h2><dl aria-label="Challenge summary"><div id="fact-dataset"><dt>Dataset</dt><dd>Xeno-canto supplied 9,688 training and 4,339 test recordings covering 501 species, with a focus on Brazil.</dd></div><div id="fact-evaluation"><dt>Evaluation</dt><dd>Mean average precision (mAP) across recordings, reported with and without background species.</dd></div><div id="fact-results"><dt>Results</dt><dd>MNB TSA Run 3 achieved 0.453 mAP with background species and 0.511 without. Ten groups submitted 29 runs.</dd></div></dl>
+<h2 id="description"><span id="section-1"></span>About the challenge</h2>
 <div class="legacy">
-<p>The general public as well as professionals like park rangers, ecology consultants, fishers or, of course, the ornithologists themselves might actually be users of an automated bird identifying system, typically in the context of wider initiatives related to ecological surveillance or biodiversity conservation. Using audio records rather than bird pictures is justified by current practices. Birds are actually not easy to photograph as they are most of the time hidden, perched high in a tree or frightened by human presence, whereas audio calls and songs have proved to be easier to collect and much more discriminant. The organization of this task is supported by <a href="http://www.xeno-canto.org/">Xeno-Canto </a> foundation for nature sounds and the French projects <a href="https://plantnet.org/en/">Pl@ntNet </a>(INRIA, CIRAD, Tela Botanica) and <a href="https://web.archive.org/web/20170601132738/http://sabiod.univ-tln.fr/">SABIOD Mastodons</a>.</p>
-<p><a href="http://www.xeno-canto.org/"> <img alt="Chorus" loading="lazy" src="../files/863856d9a9-LogoXenoCanto.png"/> </a>     <a href="https://plantnet.org/"> <img alt="PlantNet" loading="lazy" src="../files/46a446184c-plantnet_logo.png"/></a>     <a href="https://web.archive.org/web/20170601132738/http://sabiod.univ-tln.fr/"> <img alt="SABIOD Mastodons" loading="lazy" src="../files/f89fd0b101-sabiod_logo_vf.png"/></a></p>
+<p>Park rangers, ecological consultants, fishers, ornithologists and volunteers can use automated bird identification to monitor ecosystems. Birds may hide, perch high in trees or flee when people approach. Calls and songs are often easier to record and can distinguish species more reliably than photographs. The task received support from <a href="http://www.xeno-canto.org/">Xeno-Canto </a> foundation for nature sounds and the French projects <a href="https://plantnet.org/en/">Pl@ntNet </a>(INRIA, CIRAD, Tela Botanica) and <a href="https://web.archive.org/web/20170601132738/http://sabiod.univ-tln.fr/">SABIOD Mastodons</a>.</p>
+<p><span class="partner-row"><a href="http://www.xeno-canto.org/"> <img class="partner-logo" alt="Chorus" loading="lazy" src="../files/863856d9a9-LogoXenoCanto.png"/> </a>     <a href="https://plantnet.org/"> <img class="partner-logo" alt="PlantNet" loading="lazy" src="../files/46a446184c-plantnet_logo.png"/></a>     <a href="https://web.archive.org/web/20170601132738/http://sabiod.univ-tln.fr/"> <img class="partner-logo" alt="SABIOD Mastodons" loading="lazy" src="../files/f89fd0b101-sabiod_logo_vf.png"/></a></span></p>
 <h3 id="section-2">Task overview</h3>
-<p>The task will be focused on bird identification based on different types of audio records over 501 species from South America centered on Brazil. Additional information includes contextual meta-data (author, date, locality name, comment, quality rates). The main originality of this data is that it was specifically built through a citizen sciences initiative conducted by Xeno-canto, an international social network of amateur and expert ornithologists. This makes the task closer to the conditions of a real-world application: (i) audio records of the same species are coming from distinct birds living in distinct areas (ii) audio records by different users that might not used the same combination of microphones and portable recorders (iii) audio records are taken at different periods in the year and different hours of a day involving different background noise (other bird species, insect chirping, etc).</p>
+<p>Teams identified 501 South American bird species in recordings, with a focus on Brazil. The metadata included the recordist, date, locality, comments and quality ratings. Xeno-canto contributors recorded different individuals of the same species across locations, seasons and times of day. Their microphones, recorders and background sounds, including insects and other birds, varied as they would in field use.</p>
+<h3 id="section-5">Task description</h3>
+<p>For each test recording, teams tried to place the singing species among their top-k predictions. The training collection was scheduled for release about two months before the test set. Teams could use all supplied metadata alongside the audio.</p>
 <h3 id="section-3">Dataset </h3>
-<p>The dataset will be built from the outstanding Xeno-canto collaborative database (<a href="http://www.xeno-canto.org/">http://www.xeno-canto.org/</a>) involving at the time of writing more than 140k audio records covering 8700 bird species observed all around the world thanks to the active work of more than 1400 contributors. </p>
-<p>The subset of Xeno-canto data that will be used for the first year of the task will contain <strong>14027 audio recordings</strong> belonging to <strong>501 bird species in Brazil area</strong>, i.e. the ones having the more recordings in Xeno-canto database. The amount of 501 classes will clearly go one step further current benchmarks (80 species max) and foster brave new techniques. On the other side, the task will remain feasible with current approaches in terms of the number of records per species and the required hardware to process that data. Detailed statistics are the following:<br/>
-- minimally 15 recordings per species (maximum 91)<br/>
-- minimally 10 different recordists, maximally 42, per species. </p>
+<p>The recordings came from the Xeno-canto community archive (<a href="http://www.xeno-canto.org/">http://www.xeno-canto.org/</a>) which then held more than 140k recordings of 8700 species worldwide from over 1400 contributors. </p>
+<p>The Xeno-canto subset contained <strong>14027 audio recordings</strong> belonging to <strong>501 bird species in and around Brazil</strong>, selected for the number of available recordings. The 501 classes expanded earlier benchmarks of at most 80 species while keeping hardware requirements manageable.<br/>
+- At least 15 and at most 91 recordings per species<br/>
+- Between 10 and 42 recordists per species </p>
 <p><img alt="" loading="lazy" src="../files/1e8f7b9f8c-BrazilXenoCantoFull13112013.png"/><br/>
 <em>Audio records of the Xeno-canto dataset centered on Brazil (13/11/2013).</em></p>
-<p>Before we release this BirdCLEF2014 dataset, sample records can be easily found on Xeno-canto website:<br/>
+<p>Xeno-canto provided examples ahead of the BirdCLEF2014 release.<br/>
 <a href="http://www.xeno-canto.org/">http://www.xeno-canto.org/</a></p>
-<p><strong>Please DO NOT</strong> download the whole Xeno-canto data yourself by using their API. Their system is actually not calibrated to support such massive access and they will provide us specific links to download the training data. Please also notice that, to allow a fair evaluation, it will be strictly forbidden to use the online resources of Xeno-canto as training data because some of them might be used as queries in the official test set of the task. More generally, it will be forbidden to use any external training data to enrich the provided one. Many Xeno-canto contents are actually circulating freely on the web and we could not guaranty that the data crawled by some participants does not include some of the records we will use in the test set.</p>
+<p>The organizers asked teams <strong>not to download</strong> the full Xeno-canto archive through the API. The service could not support bulk requests, so the organizers arranged separate downloads. Teams could train only on the supplied data. External sources, including Xeno-canto itself, could contain recordings from the test set.</p>
 <p>Audio records are associated to various metadata such as the type of sound (call, song, alarm, flight, etc.), the date and localization of the observations (from which rich statistics on species distribution can be derived), some textual comments of the authors, multilingual common names and collaborative quality ratings. The available metadata for each recording includes:</p>
 <p>-	<strong>MediaId</strong>: the audio record ID<br/>
 -	<strong>FileName</strong>: the (normalized) audio record filename<br/>
 -	<strong>ClassId</strong>: the class ID that must be used as ground-truth<br/>
 -	<strong>Species</strong> the species name<br/>
--	<strong>Genus</strong>: the name of the Genus, one level above the Species in the taxonomical hierarchy used by Xeno-canto<br/>
--	<strong>Family</strong>: the name of the Family, two levels above the Species in the taxonomical hierarchy used by Xeno-canto<br/>
--	<strong>Sub-species</strong>: (if available) the name of the sub-species, one level under the Species in the taxonomical hierarchy used by Xeno-canto<br/>
--	<strong>VernacularNames</strong>: (if available) english common name(s)<br/>
--	<strong>BackgroundSpecies</strong>: latin (Genus species) names of other audible species eventually mentioned by the recordist<br/>
+-	<strong>Genus</strong>: genus, one level above species in the Xeno-canto taxonomy<br/>
+-	<strong>Family</strong>: family, two levels above species in the Xeno-canto taxonomy<br/>
+-	<strong>Sub-species</strong>: subspecies, one level below species in the Xeno-canto taxonomy (if available)<br/>
+-	<strong>VernacularNames</strong>: English common names (if available)<br/>
+-	<strong>BackgroundSpecies</strong>: scientific names of other audible species identified by the recordist<br/>
 -	<strong>Date</strong>: (if available) the date when the bird was observed<br/>
 -	<strong>Time</strong>: (if available) the time when the bird was observed<br/>
--	<strong>Quality</strong>: the (round up) average of the user ratings on audio record quality<br/>
+-	<strong>Quality</strong>: mean recording quality rating, rounded up<br/>
 -	<strong>Locality</strong>: (if available) the locality name, most of the time a town<br/>
 -	<strong>Latitude &amp; Longitude</strong><br/>
 -	<strong>Elevation</strong> (altitude in meters)<br/>
@@ -74,14 +81,12 @@
 -	<strong>AuthorID</strong>: id of the author of the record,<br/>
 -	Audio <strong>Content</strong>: comma-separated list of sound types such as 'call' or 'song', free-form<br/>
 -	<strong>Comments</strong>: free comments from the recordists</p>
-<h3 id="section-4">Audio recordings pre-processing and features extraction </h3>
-<p>In order to avoid any bias in the evaluation related to the used recording devices, the whole audio data has been normalized by Univ. Toulon Dyni team: normalization of the bandwith / frequency sample to 44.1 kHz, .wav format (16 bits). They also <strong>provide audio features for both training and test recordings that could be used by any participant</strong>, based on <a href="https://web.archive.org/web/20201021014751/http://sabiod.univ-tln.fr/ICML4B2013_book.pdf">Mel Filter Cepstral Coefficients features optimized for bird calls</a>. They are similar than in the previous bird classification challenges <a href="https://web.archive.org/web/20240330134540/http://sabiod.univ-tln.fr/icml2013/challenge_description.html">ICML4B 2013</a> and <a href="https://web.archive.org/web/20240719053120/http://sabiod.univ-tln.fr/nips4b/challenge1.html">NIPS4B 2013</a>, allowing interesting comparisons. Therefore, 16 MFCC (first coeff = log energy) are computed on windows of 11.6 ms, each 3.9 ms. We derive their speed and acceleration, yielding to one line of 16*3 features per frame. Scripts are detailed at <a href="https://web.archive.org/web/20170613004003/http://sabiod.univ-tln.fr:80/nips4b/">http://sabiod.org/nips4b/</a> .</p>
-<h3 id="section-5">Task description</h3>
-<p>The task will be evaluated as a bird species retrieval task. A part of the collection will be delivered as a training set available a couple of months before the remaining data is delivered. The goal will be to retrieve the singing species among the top-k returned for each of the undetermined observation of the test set. Participants will be allowed to use any of the provided metadata complementary to the audio content.</p>
-<h3 id="section-6">Training and test data</h3>
-<p>As it was mentioned below above-said, the "Background" field in the Metadata may indicate if there are some other species identified in the background like for this <a href="http://www.xeno-canto.org/152737">observation</a> or <a href="http://www.xeno-canto.org/100737">not</a> even if Xeno-canto encourage to identify them. Some audio records may also not contain at all a dominant bird species like in this <a href="http://www.xeno-canto.org/152741">example</a>.<br/>
-The training dataset will contain only audio records with a dominant bird species, with or without other identified bird species in the background. Participants are free to use these background informations or not.<br/>
-The test datatest will contain the same type of audio records but with purged background informations and comments which can potentially also include some species names. More precisely, the purged test xml files will only include:<br/>
+<h4 id="section-4">Audio preprocessing and feature extraction </h4>
+<p>To reduce bias from recording equipment, the DYNI team at the University of Toulon standardized the audio to 44.1 kHz WAV files (16 bits). They also <strong>provided features for both the training and test recordings</strong>, based on <a href="https://web.archive.org/web/20201021014751/http://sabiod.univ-tln.fr/ICML4B2013_book.pdf">Mel Filter Cepstral Coefficients optimized for bird calls</a>. Similar features were used in <a href="https://web.archive.org/web/20240330134540/http://sabiod.univ-tln.fr/icml2013/challenge_description.html">ICML4B 2013</a> and <a href="https://web.archive.org/web/20240719053120/http://sabiod.univ-tln.fr/nips4b/challenge1.html">NIPS4B 2013</a>, allowing direct comparison. The team computed 16 MFCCs (first coefficient = log energy) on windows of 11.6 ms every 3.9 ms. Adding first and second derivatives gave 16*3 features per frame. For the scripts, see <a href="https://web.archive.org/web/20170613004003/http://sabiod.univ-tln.fr:80/nips4b/">http://sabiod.org/nips4b/</a> .</p>
+<h4 id="section-6">Training and test data</h4>
+<p>The "Background" field may list other audible species, as in this <a href="http://www.xeno-canto.org/152737">observation</a> but may be absent from <a href="http://www.xeno-canto.org/100737">other recordings</a>, even though Xeno-canto encourages recordists to identify background species. Some recordings have no dominant species, as in this <a href="http://www.xeno-canto.org/152741">example</a>.<br/>
+All training recordings had a dominant species. Teams could also use background species labels when available.<br/>
+Test recordings followed the same selection criteria. The organizers removed background labels and comments that could reveal species names. The test XML retained only the following fields.<br/>
 -	<strong>MediaId</strong>: the audio record ID<br/>
 -	<strong>FileName</strong>: the (normalized) audio record filename<br/>
 -	<strong>Date</strong>: (if available) the date when the bird was observed<br/>
@@ -91,16 +96,16 @@ The test datatest will contain the same type of audio records but with purged ba
 -	<strong>Elevation</strong> (altitude in meters)<br/>
 -	<strong>Author</strong>: name of the author of the record,<br/>
 -	<strong>AuthorID</strong>: id of the author of the record</p>
-<p>The training data finally results in 9688 audio records with complete xml files associated to them.Download link of training data will be sent to participants on 05/02/2014.<br/>
-The test data results in 4339 audio records with purged xml files.</p>
+<p>The training set contained 9688 recordings with complete XML metadata. The training download link was scheduled for distribution on 05/02/2014.<br/>
+The test set contained 4339 recordings with redacted XML files.</p>
 <h3 id="section-8">Metric</h3>
-<p>The used metric is the mean Average Precision (mAP), considering each audio file of the test set as a query and computed as:<br/>
+<p>Each test recording served as a query. The metric was mean average precision (mAP).<br/>
 <img alt="equation1" loading="lazy" src="../files/929a51ddec-Capture-d-e-cran-2016-04-19-a-10.19.25.png"/><br/>
 where Q is the number of test audio files and AveP(q) for a given test file q is computed as:<br/>
 <img alt="equation1" loading="lazy" src="../files/2527660c67-Capture-d-e-cran-2016-04-19-a-10.19.35.png"/><br/>
 where k is the rank in the sequence of returned species, n is the total number of returned species, P(k) is the precision at cut-off k in the list and rel(k) is an indicator function equaling 1 if the item at rank k is a relevant species (i.e. one of the species in the ground truth). </p>
 <h3 id="section-12">Results</h3>
-<p>A total of 10 participating groups submitted 29 runs. Thanks to all of you for your efforts and your constructive feedbacks regarding the organization. </p>
+<p>The 10 participating groups submitted 29 runs. </p>
 <p><a href="../files/136cb4f491-BirdCLEF2014OfficialScores2.png"> <img alt="BirdMAPs" loading="lazy" src="../files/136cb4f491-BirdCLEF2014OfficialScores2.png"/> </a></p>
 <div class="scroll-table" tabindex="0"><table>
 <tr>
@@ -321,8 +326,6 @@ where k is the rank in the sequence of returned species, n is the total number o
 
 
 </div>
-<h2>Challenge summary</h2><dl id="facts" aria-label="Challenge summary"><div><dt>Dataset</dt><dd>Xeno-canto supplied 9,688 training and 4,339 test recordings covering 501 species, with a focus on Brazil.</dd></div><div><dt>Evaluation</dt><dd>Mean average precision (mAP) across recordings, reported with and without background species.</dd></div><div><dt>Results</dt><dd>MNB TSA Run 3 achieved 0.453 mAP with background species and 0.511 without. Ten groups submitted 29 runs.</dd></div></dl>
-
 <h2 id="resources">Key resources</h2><div class="resource-links"><a href="../files/136cb4f491-BirdCLEF2014OfficialScores2.png">Official scores <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="http://www.xeno-canto.org/">Xeno-canto archive <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
 <h2 id="uploads">Attachments</h2><div class="resource-links"><a href="../files/14a4deb891-BirdBrazil.jpg">BirdBrazil.jpg <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/571000db68-BirdBrazilMini.jpg">BirdBrazilMini.jpg <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/d7db393c13-myTeam_run2_0.txt">myTeam_run2.txt <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/d4a2bd4f11-BirdCLEF2014OfficialScoresMix.png">BirdCLEF2014OfficialScoresMix.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../files/136cb4f491-BirdCLEF2014OfficialScores2.png">BirdCLEF2014OfficialScores2.png <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></div>
 <h2 id="papers-section">Publications</h2>
@@ -347,8 +350,8 @@ where k is the rank in the sequence of returned species, n is the total number o
 </article>
 </div>
 <div class="wrap adjacent" role="navigation" aria-label="Adjacent editions">
-
-<a href="../2015/index.html">LifeCLEF 2015 →</a>
+<a href="../../archive/2013/plantclef.html">← ImageCLEF 2013</a>
+<a href="../../archive/2015/index.html">LifeCLEF 2015 →</a>
 </div></main>
-<footer><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/lifeclef-white.svg" width="86" height="55" alt="LifeCLEF home"></a> <a href="../../publications.html">Publications</a> <a href="https://www.imageclef.org/LifeCLEF2027">Original LifeCLEF site <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="#main">Back to top ↑</a></div></footer>
+<footer><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/lifeclef-white.svg" width="86" height="55" alt="LifeCLEF home"></a> <a href="../../publications.html">Publications</a> <a href="https://www.imageclef.org/LifeCLEF2027">Original LifeCLEF site <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="#top">Back to top ↑</a></div></footer>
 </body></html>

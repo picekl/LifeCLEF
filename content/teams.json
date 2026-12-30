@@ -9,12 +9,12 @@
       "affiliation": "Inria (France) & University of West Bohemia (Czechia)"
     },
     {
-      "name": "Stefan Kahl",
-      "affiliation": "Chemnitz University of Technology (Germany) & Cornell Lab of Ornithology (USA)"
-    },
-    {
       "name": "Hervé Goëau",
       "affiliation": "CIRAD, France"
+    },
+    {
+      "name": "Stefan Kahl",
+      "affiliation": "Chemnitz University of Technology (Germany) & Cornell Lab of Ornithology (USA)"
     }
   ],
   "AnimalCLEF": [

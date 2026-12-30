@@ -2,7 +2,13 @@
 
 The [homepage archive](docs/index.html#archive) now opens local copies for every indexed edition from 2014 through 2026. Each copy links back to its original source. Historical deadlines, competition rules and event information are preserved in context. The 2027 pages remain provisional.
 
-## Coverage
+## ImageCLEF plant tasks before LifeCLEF
+
+The [2011](docs/archive/2011/plantclef.html), [2012](docs/archive/2012/plantclef.html) and [2013](docs/archive/2013/plantclef.html) pages cover only ImageCLEF Plant Identification. PlantCLEF is the search and bibliography alias. Each record links to the original task page, the official Pl@ntNet packages and a CEUR overview. The official hosts retain the images and scoring tools.
+
+The local pages contain curated summaries and scores for 21, 30 and 33 runs respectively. The 2013 tables report the same runs by background and plant part. The importer drops server filenames and converts decimal commas to points. To refresh, save the three task URLs from content/archive.json as 2011.html, 2012.html and 2013.html in a cache directory, then run `python3 scripts/plant_results.py CACHE_DIR` with Beautiful Soup installed. Check the summaries and package URLs in content/history separately.
+
+## LifeCLEF coverage
 
 | Edition | Tasks | Additional pages | Curated resources | Tasks with results notes |
 | --- | ---: | ---: | ---: | ---: |
@@ -37,7 +43,7 @@ Results notes include cautions and partial results. The 2017 GeoLifeCLEF pilot h
 
 ## Maintaining the archive
 
-Run `node build.mjs && node check.mjs` from the repository root. No network or Python dependencies are required for an ordinary rebuild. Checks cover the 78-page site, local file hashes, source identity, reachability, internal navigation and fragment destinations.
+Run `node build.mjs && node check.mjs` from the repository root. No network or Python dependencies are required for an ordinary rebuild. Checks cover the 81-page site, local file hashes, source identity, reachability, internal navigation and fragment destinations.
 
 - [archive.json](content/archive.json) sets the historical task order and original URLs.
 - [history](content/history) holds edited summaries and resource links. Null values omit unverified fields.
@@ -61,7 +67,7 @@ node check.mjs
 
 ## Publications
 
-The [bibliography](docs/publications.html) includes 307 CEUR working notes and 21 Springer records. The latter comprise 13 lab overviews and eight ECIR previews from Crossref. The CEUR volumes in annual order from 2014 through 2026 are 1180, 1391, 1609, 1866, 2125, 2380, 2696, 2936, 3180, 3497, 3740, 4038 and 4283. Two cross-task papers appear at edition level. The search covers author, year, title and task. Metadata is available as [JSON](docs/publications.json). The publishers host the linked publications.
+The [bibliography](docs/publications.html) includes 310 CEUR working notes and 21 Springer records. The latter comprise 13 lab overviews and eight ECIR previews from Crossref. The CEUR volumes in annual order from 2011 through 2026 are 1177, 1178, 1179, 1180, 1391, 1609, 1866, 2125, 2380, 2696, 2936, 3180, 3497, 3740, 4038 and 4283. Two cross-task papers appear at edition level. The search covers author, year, title and task. Metadata is available as [JSON](docs/publications.json). The publishers host the linked publications.
 
 Edit content/publications.json and content/overviews.json, then rebuild and check. Run python3 scripts/links.py to refresh the external review. Mail addresses are excluded. HTTP success does not establish that the linked content is unchanged.
 

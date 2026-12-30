@@ -10,6 +10,8 @@ const [challenges, archive, teams, credits] = ['challenges','archive','teams','c
 buildIdentity(challenges.map(c=>c.id))
 const source = 'https://www.imageclef.org/LifeCLEF2027'
 const clef = 'https://clef2027.clef-initiative.eu/'
+const registration = 'https://clef-labs-registration.dipintra.it/registrationForm.php'
+const calendar = clef+'dates/'
 const paths = {
   out: 'M5 19 19 5M6 5h13v13',
   right: 'M3 12h18m-8-8 8 8-8 8',
@@ -26,7 +28,6 @@ const paths = {
 }
 const icon = name => `<svg aria-hidden="true" viewBox="0 0 24 24"><path d="${paths[name]}"/></svg>`
 const link = (url, label) => `<a href="${url}">${label} ${icon('out')}</a>`
-const details = (title, body) => `<details><summary>${badge(title)}${title}</summary>${body}</details>`
 const people = name => teams[name].map(p=>`<p><b>${p.name}</b><br>${p.affiliation}</p>`).join('')
 const logo = '<a class="brand" href="index.html"><img src="assets/lifeclef-white.svg" width="86" height="55" alt="LifeCLEF home"></a>'
 function page(file, title, body, description) {
@@ -37,18 +38,18 @@ function page(file, title, body, description) {
 <html lang="en"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${title} · LifeCLEF</title>
-<meta name="description" content="${description || 'Explore LifeCLEF 2027 biodiversity challenges, participation information and past editions from 2014 to 2026.'}">
+<meta name="description" content="${description || 'Explore LifeCLEF 2027 biodiversity challenges, participation information and the archive including ImageCLEF plant tasks from 2011.'}">
 <link rel="icon" href="${base}assets/mark.svg"><link rel="stylesheet" href="${base}style.css">
 <script defer src="${base}site.js"></script></head>
-<body class="${home?'inner':'home'}">
+<body id="top" class="${home?'inner':'home'}">
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar">${brand}
 <nav id="nav" aria-label="Main">${['Challenges','Schedule','Archive','About'].map(n=>`<a href="${home}#${n.toLowerCase()}">${n}</a>`).join('')}</nav>
-<a class="conference" href="${clef}">CLEF 2027 ${icon('out')}</a>
+<a class="conference" href="${clef}">CLEF conference ${icon('out')}</a>
 <button id="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav">${icon('menu')}</button>
 </div></header>
 <main id="main" tabindex="-1">${repairLinks(body)}</main>
-<footer><div class="wrap bar">${brand} <a href="${base}publications.html">Publications</a> ${link(source,'Original LifeCLEF site')} <a href="#main">Back to top ↑</a></div></footer>
+<footer><div class="wrap bar">${brand} <a href="${base}publications.html">Publications</a> ${link(source,'Original LifeCLEF site')} <a href="#top">Back to top ↑</a></div></footer>
 </body></html>\n`)
 }
 
@@ -56,16 +57,26 @@ const cards = challenges.map(c=>`
 <a class="card" ${theme(c.name)} href="${c.id}.html">
 <img src="assets/${c.id}.webp" width="618" height="410" alt="">
 <div><span class="emblem">${badge(c.name)}</span><h3>${c.name} ${icon('right')}</h3>
-<p>${c.summary}</p><small>${icon(({Audio:'sound',Images:'photo',Text:'text'})[c.type])} ${c.type}</small></div></a>`).join('')
+<p>${c.summary}</p><small>${icon(({Audio:'sound',Images:'photo',Text:'text',Multimodal:'grid'})[c.type])} ${c.type}</small></div></a>`).join('')
 
-const years = archive.map(y=>`
-<div class="year"><h3><a href="${taskPath(y.year)}" aria-label="LifeCLEF ${y.year} overview">${y.year} ${icon('right')}</a></h3>
-<div>${y.tasks.map(t=>`<a href="${taskPath(y.year,t)}" aria-label="${t.name} ${y.year}">${badge(t.name)}${t.name}</a>`).join('')}</div></div>`).join('')
+const yearPicker = archive.map(({year})=>`<button type="button" aria-pressed="false" aria-controls="archive-results">${year}</button>`).join('')
+const years = archive.map(({year,tasks,lab="LifeCLEF"})=>{
+ const highlight = load('history/'+year).summary.split('. ')[0].replace(/\.$/, '')
+ return `
+<article class="year" data-year="${year}" data-lab="${lab}">
+<a class="edition-cover" href="${taskPath(year)}${lab==="ImageCLEF"?"#fact-results":""}">
+<h3>${lab} <span>${year}</span></h3>
+<p>${highlight}.</p>
+<strong>${lab==="ImageCLEF"?"Results":"Edition overview"} ${icon('right')}</strong></a>
+<div>${tasks.map(t=>`<a href="${taskPath(year,t)}" aria-label="${lab==="ImageCLEF"?"Plant Identification · ":""}${t.name} ${year}, ${t.topic}" ${theme(t.name)}>
+${badge(t.name)}<span><b>${lab==="ImageCLEF"?"Plant Identification":t.name}</b>${t.topic}</span>${icon('right')}</a>`).join('')}</div>
+</article>`
+}).join('')
 page('index','Biodiversity challenges 2027',`
 <div class="hero"><div class="wrap">
 <div class="eyebrow">Biodiversity research lab</div>
 <h1>LifeCLEF <span>2027</span></h1>
-<p>Advancing automated species identification and biodiversity monitoring through international machine learning challenges.</p>
+<p>Study biodiversity with machine learning. Choose from five challenges using images, sound or text.</p>
 <div class="actions"><a class="button" href="#challenges">Explore challenges ${icon('down')}</a>
 <a href="#schedule">${icon('calendar')} View schedule</a></div>
 <aside aria-label="Keel-billed toucan">${icon('focus')} <i lang="la">Ramphastos sulfuratus</i></aside>
@@ -74,50 +85,63 @@ page('index','Biodiversity challenges 2027',`
 <div class="row"><h2>2027 challenges</h2>
 <div class="switch" role="group" aria-label="View challenges">
 ${['grid','list'].map(v=>`<button aria-controls="challenge-cards" data-mode="${v}" aria-label="${v} view" aria-pressed="${v==='grid'}">${icon(v)}</button>`).join('')}</div></div>
+<p class="note">Topics are provisional. Datasets, rules and deadlines will follow.</p>
 <div class="cards" id="challenge-cards">${cards}</div>
-<p class="note">Challenge descriptions are provisional. Full 2027 task specifications are coming soon.</p>
 </section>
 <section id="schedule"><div class="wrap split">
-<div><h2>Schedule &amp; participation</h2><p>Registration for the LifeCLEF lab is free. Conference registration is separate.</p>
-<a class="button" href="https://clef-labs-registration.dipintra.it/registrationForm.php">Lab registration ${icon('out')}</a></div>
+<div><h2>Schedule &amp; participation</h2>
+<p>Select your task under LifeCLEF on the registration form. Teams register once, free of charge. Conference registration is separate.</p>
+<p>Each team must submit a paper explaining how to reproduce its results. CLEF calls this a working note.</p>
+<a class="button" href="${registration}">Register your team ${icon('out')}</a>
+</div>
 <div>
-<div class="date">Challenge deadlines <b>TBD</b></div>
-<div class="date">Working notes due <b>TBD</b></div>
-<div class="date">${link(clef,'CLEF conference')}<b>14–17 September 2027<br>Bucharest, Romania</b></div>
-${details('How do I participate?',`<p>Register for the lab to receive updates. Choose a challenge and follow its instructions for dataset access and submissions once those are published.</p>`)}
-${details('What are working notes?',`<p>Each team must submit a paper describing its runs in enough detail for others to reproduce them. Working notes are published in the CEUR Workshop Proceedings.</p><p>${link(clef+'calls/','Submission instructions')}</p>`)}
+<h3>2027 dates</h3>
+<div class="date">Lab registration closes <b>16 April</b></div>
+<div class="date">Challenge submissions <b>To be announced</b></div>
+<div class="date">Working notes due <b>21 May</b></div>
+<div class="date">${link(calendar,'CLEF conference')}<b>7–10 September<br>Bucharest, Romania</b></div>
 </div></div></section>
 <section class="wrap" id="archive">
 <div class="row"><h2>Past editions</h2>
-<label>${icon('search')}<input type="search" aria-label="Search archive by year or challenge" aria-describedby="archive-status" placeholder="Search year or challenge"></label></div>
+<a class="all-papers" href="publications.html">Browse publications ${icon('right')}</a></div>
+<div class="archive-tools" hidden>
+<label>${icon('search')}<input type="search" aria-label="Search archive by year or challenge" aria-describedby="archive-status" placeholder="Search year or challenge"></label>
+<div class="year-picker" role="group" aria-label="Browse by year"><button type="button" aria-pressed="false" aria-controls="archive-results">All</button>${yearPicker}</div></div>
 <p class="note" id="archive-status" role="status">${archive.length} editions · ${archive.flatMap(y=>y.tasks).length} challenges</p>
-<a class="all-papers" href="publications.html">Browse publications ${icon('right')}</a>
-${years}
+<div id="archive-results">${years}</div>
 </section>
 <section id="about"><div class="wrap split">
-<div><div class="about-heading"><h2>About LifeCLEF</h2>
+<div class="about-intro"><div class="about-heading"><h2>About LifeCLEF</h2>
 <img src="assets/lifeclef-color.svg" width="64" height="41" alt=""></div>
-<p>Since 2014, LifeCLEF has brought researchers together to test how well computers recognize life in images, sound and text. Shared datasets and evaluation methods let teams compare their results on the same ecological questions.</p>
+<p>Since 2014, LifeCLEF has brought ecologists and machine learning researchers together to study biodiversity. Teams use shared datasets and evaluation criteria to compare their methods.</p>
 <p>LifeCLEF is part of the ${link('https://www.clef-initiative.eu/','CLEF initiative')}.</p>
 <img src="assets/forest.webp" width="618" height="410" loading="lazy" alt=""></div>
-<div><h3>Organizing team</h3>${Object.keys(teams).map(k=>details(k,people(k))).join('')}
-${details('Partners & credits','<div class="credits">'+credits.map(c=>link(c.url,c.name)).join('')+'</div><p>Photography from Pexels. These photos are independent of the competition datasets.</p><div class="credits">'+load("photos").map(p=>link(p.url,p.subject+" by "+p.name)).join("")+'</div>')}
+<div class="about-team"><h3>Organizing team</h3>${people('Overall coordination')}</div>
+<div class="about-partners">
+<h3>Partners &amp; credits</h3>
+<div class="credits">${credits.map(c=>link(c.url,c.name)).join('')}</div>
 </div></div></section>`)
 
 for(const c of challenges){
  const team=Object.keys(teams).find(k=>k.startsWith(c.name))
  const previous=archive[0].tasks.find(t=>t.name===c.name)
  assert(team && previous && /^[a-z]+$/.test(c.id))
- page(c.id,c.name+' 2027',`<section class="wrap">
- <a href="index.html#challenges">← All challenges</a>
- <div class="split task" ${theme(c.name)}><div><img class="task-logo" src="assets/${c.id}-logo.svg" alt=""><div class="eyebrow">LifeCLEF 2027 · ${c.type}</div>
- <h1>${c.name}</h1><h2 class="question">${c.question}</h2><p>${c.description}</p>
- <p class="note">Provisional overview based on <a href="${taskPath(2026,previous)}">the 2026 task</a>. The 2027 specifications are still being prepared.</p></div>
+ page(c.id,c.name+' 2027',`<section class="wrap challenge">
+ <div class="task-nav"><a href="index.html#challenges">← All challenges</a>
+ <details><summary>Switch challenge</summary><div>${challenges.filter(t=>t!==c).map(t=>`<a href="${t.id}.html">${badge(t.name)}${t.name}</a>`).join('')}</div></details></div>
+ <div class="split task" ${theme(c.name)}><div>
+ <div class="eyebrow">${badge(c.name)}LifeCLEF 2027 · Task ${c.number} · ${c.type}</div>
+ <h1>${c.name}</h1><h2 class="question">${c.question}</h2>
+ <p>${c.description}</p></div>
  <img src="assets/${c.id}.webp" width="618" height="410" alt=""></div>
- <div class="split"><div><h2>Task details</h2>
- ${['Dataset & access','Evaluation & rules','Submission deadline'].map(k=>`<div class="date">${k}<b>TBD</b></div>`).join('')}
- <a class="button" href="index.html#schedule">How to participate ${icon('right')}</a></div>
- <div><h2>Organizers</h2>${people(team)}</div></div></section>`)
+ <div class="split task-details"><div><h2>Data and evaluation</h2>
+ <p>This task is a preview. The organizers will confirm the dataset, scoring rules and deadline.</p>
+ <a href="${taskPath(2026,previous)}">Explore the 2026 task ${icon('right')}</a>
+ <h2>Registration</h2>
+ <p>Register once per team, free of charge. Under LifeCLEF, select <strong>Task ${c.number} · ${c.name}</strong>.</p>
+ <a class="button" href="${registration}">Register your team ${icon('out')}</a>
+ <p>Teams must submit a paper describing their methods. <a href="index.html#schedule">Dates and requirements</a></p></div>
+ <div><h2>Organizers</h2>${people(team)}${link(source,'Contact the organizers')}</div></div></section>`)
 }
 
 writeFileSync('docs/publications.json',bibliography(page, icon, archive))

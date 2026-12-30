@@ -5,23 +5,28 @@
     "tasks": [
       {
         "name": "AnimalCLEF",
-        "url": "https://www.imageclef.org/AnimalCLEF2026"
+        "url": "https://www.imageclef.org/AnimalCLEF2026",
+        "topic": "Grouping photos of individual animals"
       },
       {
         "name": "BirdCLEF+",
-        "url": "https://www.imageclef.org/BirdCLEF2026"
+        "url": "https://www.imageclef.org/BirdCLEF2026",
+        "topic": "Wildlife calls in the Pantanal wetlands"
       },
       {
         "name": "FathomNetCLEF",
-        "url": "https://www.imageclef.org/FathomNetCLEF2026"
+        "url": "https://www.imageclef.org/FathomNetCLEF2026",
+        "topic": "Marine life in partially labeled images"
       },
       {
         "name": "PestCLEF",
-        "url": "https://www.imageclef.org/PestCLEF2026"
+        "url": "https://www.imageclef.org/PestCLEF2026",
+        "topic": "Plant pest reports from the web"
       },
       {
         "name": "PlantCLEF",
-        "url": "https://www.imageclef.org/PlantCLEF2026"
+        "url": "https://www.imageclef.org/PlantCLEF2026",
+        "topic": "Plant species in vegetation plots"
       }
     ]
   },
@@ -31,23 +36,28 @@
     "tasks": [
       {
         "name": "AnimalCLEF",
-        "url": "https://www.imageclef.org/AnimalCLEF2025"
+        "url": "https://www.imageclef.org/AnimalCLEF2025",
+        "topic": "Matching animals to a photo database"
       },
       {
         "name": "BirdCLEF+",
-        "url": "https://www.imageclef.org/BirdCLEF2025"
+        "url": "https://www.imageclef.org/BirdCLEF2025",
+        "topic": "Wildlife calls in Colombian soundscapes"
       },
       {
         "name": "FungiCLEF",
-        "url": "https://www.imageclef.org/FungiCLEF2025"
+        "url": "https://www.imageclef.org/FungiCLEF2025",
+        "topic": "Fungi in photographs and weather data"
       },
       {
         "name": "GeoLifeCLEF",
-        "url": "https://www.imageclef.org/GeoLifeCLEF2025"
+        "url": "https://www.imageclef.org/GeoLifeCLEF2025",
+        "topic": "Plant distributions from satellite data"
       },
       {
         "name": "PlantCLEF",
-        "url": "https://www.imageclef.org/PlantCLEF2025"
+        "url": "https://www.imageclef.org/PlantCLEF2025",
+        "topic": "Plant communities in quadrat photos"
       }
     ]
   },
@@ -57,23 +67,28 @@
     "tasks": [
       {
         "name": "BirdCLEF",
-        "url": "https://www.imageclef.org/node/316"
+        "url": "https://www.imageclef.org/node/316",
+        "topic": "Birds of India’s Western Ghats"
       },
       {
         "name": "FungiCLEF",
-        "url": "https://www.imageclef.org/node/318"
+        "url": "https://www.imageclef.org/node/318",
+        "topic": "Detecting unfamiliar fungal species"
       },
       {
         "name": "GeoLifeCLEF",
-        "url": "https://www.imageclef.org/node/317"
+        "url": "https://www.imageclef.org/node/317",
+        "topic": "European plant distributions"
       },
       {
         "name": "PlantCLEF",
-        "url": "https://www.imageclef.org/PlantCLEF2024"
+        "url": "https://www.imageclef.org/PlantCLEF2024",
+        "topic": "Multiple plant species in one photograph"
       },
       {
         "name": "SnakeCLEF",
-        "url": "https://www.imageclef.org/node/319"
+        "url": "https://www.imageclef.org/node/319",
+        "topic": "The cost of misidentifying snakes"
       }
     ]
   },
@@ -83,23 +98,28 @@
     "tasks": [
       {
         "name": "BirdCLEF",
-        "url": "https://www.imageclef.org/node/304"
+        "url": "https://www.imageclef.org/node/304",
+        "topic": "East African bird calls"
       },
       {
         "name": "FungiCLEF",
-        "url": "https://www.imageclef.org/FungiCLEF2023"
+        "url": "https://www.imageclef.org/FungiCLEF2023",
+        "topic": "Fungi and the risks of misidentification"
       },
       {
         "name": "GeoLifeCLEF",
-        "url": "https://www.imageclef.org/GeoLifeCLEF2023"
+        "url": "https://www.imageclef.org/GeoLifeCLEF2023",
+        "topic": "Plant surveys across 38 countries"
       },
       {
         "name": "PlantCLEF",
-        "url": "https://www.imageclef.org/PlantCLEF2023"
+        "url": "https://www.imageclef.org/PlantCLEF2023",
+        "topic": "Global plant identification"
       },
       {
         "name": "SnakeCLEF",
-        "url": "https://www.imageclef.org/SnakeCLEF2023"
+        "url": "https://www.imageclef.org/SnakeCLEF2023",
+        "topic": "The cost of misidentifying snakes"
       }
     ]
   },
@@ -109,23 +129,28 @@
     "tasks": [
       {
         "name": "BirdCLEF",
-        "url": "https://www.imageclef.org/BirdCLEF2022"
+        "url": "https://www.imageclef.org/BirdCLEF2022",
+        "topic": "Rare Hawaiian bird calls"
       },
       {
         "name": "GeoLifeCLEF",
-        "url": "https://www.imageclef.org/GeoLifeCLEF2022"
+        "url": "https://www.imageclef.org/GeoLifeCLEF2022",
+        "topic": "Species in France and the United States"
       },
       {
         "name": "FungiCLEF",
-        "url": "https://www.imageclef.org/FungiCLEF2022"
+        "url": "https://www.imageclef.org/FungiCLEF2022",
+        "topic": "Ranking fungal species from photos"
       },
       {
         "name": "PlantCLEF",
-        "url": "https://www.imageclef.org/PlantCLEF2022"
+        "url": "https://www.imageclef.org/PlantCLEF2022",
+        "topic": "Plant identification from multiple views"
       },
       {
         "name": "SnakeCLEF",
-        "url": "https://www.imageclef.org/SnakeCLEF2022"
+        "url": "https://www.imageclef.org/SnakeCLEF2022",
+        "topic": "Snake identification by photo and location"
       }
     ]
   },
@@ -135,19 +160,23 @@
     "tasks": [
       {
         "name": "BirdCLEF",
-        "url": "https://www.imageclef.org/BirdCLEF2021"
+        "url": "https://www.imageclef.org/BirdCLEF2021",
+        "topic": "Bird calls in stereo soundscapes"
       },
       {
         "name": "GeoLifeCLEF",
-        "url": "https://www.imageclef.org/GeoLifeCLEF2021"
+        "url": "https://www.imageclef.org/GeoLifeCLEF2021",
+        "topic": "Predicting species from landscapes"
       },
       {
         "name": "PlantCLEF",
-        "url": "https://www.imageclef.org/PlantCLEF2021"
+        "url": "https://www.imageclef.org/PlantCLEF2021",
+        "topic": "Herbarium specimens and plant traits"
       },
       {
         "name": "SnakeCLEF",
-        "url": "https://www.imageclef.org/SnakeCLEF2021"
+        "url": "https://www.imageclef.org/SnakeCLEF2021",
+        "topic": "Snake identification with limited examples"
       }
     ]
   },
@@ -157,19 +186,23 @@
     "tasks": [
       {
         "name": "BirdCLEF",
-        "url": "https://www.imageclef.org/BirdCLEF2020"
+        "url": "https://www.imageclef.org/BirdCLEF2020",
+        "topic": "Bird calls in noisy soundscapes"
       },
       {
         "name": "GeoLifeCLEF",
-        "url": "https://www.imageclef.org/GeoLifeCLEF2020"
+        "url": "https://www.imageclef.org/GeoLifeCLEF2020",
+        "topic": "Species prediction from aerial imagery"
       },
       {
         "name": "PlantCLEF",
-        "url": "https://www.imageclef.org/PlantCLEF2020"
+        "url": "https://www.imageclef.org/PlantCLEF2020",
+        "topic": "From herbarium sheets to field photos"
       },
       {
         "name": "SnakeCLEF",
-        "url": "https://www.imageclef.org/SnakeCLEF2020"
+        "url": "https://www.imageclef.org/SnakeCLEF2020",
+        "topic": "Worldwide snake identification"
       }
     ]
   },
@@ -179,15 +212,18 @@
     "tasks": [
       {
         "name": "GeoLifeCLEF",
-        "url": "https://www.imageclef.org/GeoLifeCLEF2019"
+        "url": "https://www.imageclef.org/GeoLifeCLEF2019",
+        "topic": "Plant distributions in France"
       },
       {
         "name": "PlantCLEF",
-        "url": "https://www.imageclef.org/PlantCLEF2019"
+        "url": "https://www.imageclef.org/PlantCLEF2019",
+        "topic": "Tropical plants in field photographs"
       },
       {
         "name": "BirdCLEF",
-        "url": "https://www.imageclef.org/BirdCLEF2019"
+        "url": "https://www.imageclef.org/BirdCLEF2019",
+        "topic": "Bird calls in five-second intervals"
       }
     ]
   },
@@ -197,15 +233,18 @@
     "tasks": [
       {
         "name": "GeoLifeCLEF",
-        "url": "https://www.imageclef.org/node/229"
+        "url": "https://www.imageclef.org/node/229",
+        "topic": "Plant distributions in France"
       },
       {
         "name": "BirdCLEF",
-        "url": "https://www.imageclef.org/node/230"
+        "url": "https://www.imageclef.org/node/230",
+        "topic": "Birds in recordings and soundscapes"
       },
       {
         "name": "ExperLifeCLEF",
-        "url": "https://www.imageclef.org/node/231"
+        "url": "https://www.imageclef.org/node/231",
+        "topic": "Plant identification by botanists and AI"
       }
     ]
   },
@@ -215,19 +254,23 @@
     "tasks": [
       {
         "name": "PlantCLEF",
-        "url": "https://www.imageclef.org/lifeclef/2017/plant"
+        "url": "https://www.imageclef.org/lifeclef/2017/plant",
+        "topic": "Plant identification from web images"
       },
       {
         "name": "BirdCLEF",
-        "url": "https://www.imageclef.org/lifeclef/2017/bird"
+        "url": "https://www.imageclef.org/lifeclef/2017/bird",
+        "topic": "Timing bird calls in soundscapes"
       },
       {
         "name": "SeaCLEF",
-        "url": "https://www.imageclef.org/lifeclef/2017/sea"
+        "url": "https://www.imageclef.org/lifeclef/2017/sea",
+        "topic": "Reef fish, salmon and marine species"
       },
       {
         "name": "GeoLifeCLEF (pilot)",
-        "url": "https://www.imageclef.org/lifeclef/2017/GeoLifeCLEF"
+        "url": "https://www.imageclef.org/lifeclef/2017/GeoLifeCLEF",
+        "topic": "Plant distributions in France"
       }
     ]
   },
@@ -237,15 +280,18 @@
     "tasks": [
       {
         "name": "PlantCLEF",
-        "url": "https://www.imageclef.org/lifeclef/2016/plant"
+        "url": "https://www.imageclef.org/lifeclef/2016/plant",
+        "topic": "Plants in mobile phone photographs"
       },
       {
         "name": "BirdCLEF",
-        "url": "https://www.imageclef.org/lifeclef/2016/bird"
+        "url": "https://www.imageclef.org/lifeclef/2016/bird",
+        "topic": "Birds in natural soundscapes"
       },
       {
         "name": "SeaCLEF",
-        "url": "https://www.imageclef.org/lifeclef/2016/sea"
+        "url": "https://www.imageclef.org/lifeclef/2016/sea",
+        "topic": "Counting fish and matching whales"
       }
     ]
   },
@@ -255,15 +301,18 @@
     "tasks": [
       {
         "name": "PlantCLEF",
-        "url": "https://www.imageclef.org/lifeclef/2015/plant"
+        "url": "https://www.imageclef.org/lifeclef/2015/plant",
+        "topic": "Plant identification from multiple views"
       },
       {
         "name": "BirdCLEF",
-        "url": "https://www.imageclef.org/lifeclef/2015/bird"
+        "url": "https://www.imageclef.org/lifeclef/2015/bird",
+        "topic": "Bird calls and recording metadata"
       },
       {
         "name": "FishCLEF",
-        "url": "https://www.imageclef.org/lifeclef/2015/fish"
+        "url": "https://www.imageclef.org/lifeclef/2015/fish",
+        "topic": "Counting fish by species"
       }
     ]
   },
@@ -273,15 +322,54 @@
     "tasks": [
       {
         "name": "PlantCLEF",
-        "url": "https://www.imageclef.org/2014/lifeclef/plant"
+        "url": "https://www.imageclef.org/2014/lifeclef/plant",
+        "topic": "Plant identification from multiple views"
       },
       {
         "name": "BirdCLEF",
-        "url": "https://www.imageclef.org/2014/lifeclef/bird"
+        "url": "https://www.imageclef.org/2014/lifeclef/bird",
+        "topic": "South American bird calls"
       },
       {
         "name": "FishCLEF",
-        "url": "https://www.imageclef.org/2014/lifeclef/fish"
+        "url": "https://www.imageclef.org/2014/lifeclef/fish",
+        "topic": "Fish on Taiwanese coral reefs"
+      }
+    ]
+  },
+  {
+    "year": 2013,
+    "lab": "ImageCLEF",
+    "url": "https://www.imageclef.org/2013/plant",
+    "tasks": [
+      {
+        "name": "PlantCLEF",
+        "url": "https://www.imageclef.org/2013/plant",
+        "topic": "Leaves, flowers, fruits, stems and whole plants"
+      }
+    ]
+  },
+  {
+    "year": 2012,
+    "lab": "ImageCLEF",
+    "url": "https://www.imageclef.org/2012/plant",
+    "tasks": [
+      {
+        "name": "PlantCLEF",
+        "url": "https://www.imageclef.org/2012/plant",
+        "topic": "Ranking tree species from leaf images"
+      }
+    ]
+  },
+  {
+    "year": 2011,
+    "lab": "ImageCLEF",
+    "url": "https://www.imageclef.org/2011/plants",
+    "tasks": [
+      {
+        "name": "PlantCLEF",
+        "url": "https://www.imageclef.org/2011/plants",
+        "topic": "Tree identification from scans and leaf photos"
       }
     ]
   }

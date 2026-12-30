@@ -166,5 +166,29 @@
     "authors": "Alexis Joly, Hervé Goëau, Hervé Glotin, Concetto Spampinato, Pierre Bonnet, Willem-Pier Vellinga, Robert Planque, Andreas Rauber, Robert Fisher, Henning Müller",
     "task": null,
     "kind": "Lab overview"
+  },
+  {
+    "year": 2013,
+    "title": "The ImageCLEF 2013 Plant Identification Task",
+    "url": "https://ceur-ws.org/Vol-1179/CLEF2013wn-ImageCLEF-GoeauEt2013.pdf",
+    "authors": "Hervé Goëau, Pierre Bonnet, Alexis Joly, Vera Bakic, Daniel Barthelemy, Nozha Boujemaa, Jean-François Molino",
+    "task": "PlantCLEF",
+    "kind": "Task overview"
+  },
+  {
+    "year": 2012,
+    "title": "The ImageCLEF 2012 Plant Identification Task",
+    "url": "https://ceur-ws.org/Vol-1178/CLEF2012wn-ImageCLEF-GoeauEt2012.pdf",
+    "authors": "Hervé Goëau, Pierre Bonnet, Alexis Joly, Itheri Yahiaoui, Daniel Barthelemy, Nozha Boujemaa, Jean-François Molino",
+    "task": "PlantCLEF",
+    "kind": "Task overview"
+  },
+  {
+    "year": 2011,
+    "title": "The CLEF 2011 plant images classification task",
+    "url": "https://ceur-ws.org/Vol-1177/CLEF2011wn-ImageCLEF-GoeauEt2011a.pdf",
+    "authors": "Hervé Goëau, Pierre Bonnet, Alexis Joly, Nozha Boujemaa, Daniel Barthelemy, Jean-François Molino, Philippe Birnbaum, Elise Mouysset, Marie Picard",
+    "task": "PlantCLEF",
+    "kind": "Task overview"
   }
 ]

@@ -5,11 +5,11 @@
 <meta name="description" content="How often can a model identify a plant from photographs as accurately as a botanist? Organizers compared predictions from automated systems with identifications by nine human experts.">
 <link rel="icon" href="../../assets/mark.svg"><link rel="stylesheet" href="../../style.css">
 <script defer src="../../site.js"></script></head>
-<body class="inner">
+<body id="top" class="inner">
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/lifeclef-white.svg" width="86" height="55" alt="LifeCLEF home"></a>
 <nav id="nav" aria-label="Main"><a href="../../index.html#challenges">Challenges</a><a href="../../index.html#schedule">Schedule</a><a href="../../index.html#archive">Archive</a><a href="../../index.html#about">About</a></nav>
-<a class="conference" href="https://clef2027.clef-initiative.eu/">CLEF 2027 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a class="conference" href="https://clef2027.clef-initiative.eu/">CLEF conference <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
 <button id="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 7h20M2 17h20"/></svg></button>
 </div></header>
 <main id="main" tabindex="-1">
@@ -19,40 +19,44 @@
 <span aria-hidden="true">/</span><a href="index.html">LifeCLEF 2018</a>
 </div>
 <h1><svg aria-hidden="true" class="species" style="--accent:#96b349" viewBox="0 0 80 80"><path d="M21 66C14 14 47 28 60 7C78 41 58 72 21 66ZM10 73Q38 59 54 28"/></svg>ExperLifeCLEF <span>2018</span></h1>
-<div class="mobile-art"><img class="edition-art" src="../files/b74320724d-manmachine.png" alt="ExperLifeCLEF 2018"/></div>
 <p>How often can a model identify a plant from photographs as accurately as a botanist? Organizers compared predictions from automated systems with identifications by nine human experts.</p>
-<div class="siblings" role="navigation" aria-label="LifeCLEF 2018 challenges"><a href="index.html"  >Overview</a><a href="geolifeclef.html"  ><svg aria-hidden="true" class="species" style="--accent:#c56630" viewBox="0 0 80 80"><path d="M40 62Q3 23 30 11C47 3 65 19 57 37Q52 49 40 62ZM46 27a6 6 0 1 1-12 0a6 6 0 1 1 12 0M20 55H18L8 72H61L71 55H63"/></svg>GeoLifeCLEF</a><a href="birdclef.html"  ><svg aria-hidden="true" class="species" style="--accent:#d9bf44" viewBox="0 0 80 80"><path d="M6 73Q22 45 62 19M13 64Q20 40 27 35L29 41V31C41 19 64 4 72 13Q79 19 58 35Q20 71 13 64Z"/></svg>BirdCLEF</a><a href="experlifeclef.html" class="selected" aria-current="page"><svg aria-hidden="true" class="species" style="--accent:#96b349" viewBox="0 0 80 80"><path d="M21 66C14 14 47 28 60 7C78 41 58 72 21 66ZM10 73Q38 59 54 28"/></svg>ExperLifeCLEF</a></div>
+<div class="mobile-art"><img class="edition-art" src="../files/b74320724d-manmachine.png" alt="ExperLifeCLEF 2018"/></div>
+<div class="siblings" role="navigation" aria-label="LifeCLEF 2018 challenges"><a href="index.html"  >2018 overview</a><a href="geolifeclef.html"  ><svg aria-hidden="true" class="species" style="--accent:#c56630" viewBox="0 0 80 80"><path d="M40 62Q3 23 30 11C47 3 65 19 57 37Q52 49 40 62ZM46 27a6 6 0 1 1-12 0a6 6 0 1 1 12 0M20 55H18L8 72H61L71 55H63"/></svg>GeoLifeCLEF</a><a href="birdclef.html"  ><svg aria-hidden="true" class="species" style="--accent:#d9bf44" viewBox="0 0 80 80"><path d="M6 73Q22 45 62 19M13 64Q20 40 27 35L29 41V31C41 19 64 4 72 13Q79 19 58 35Q20 71 13 64Z"/></svg>BirdCLEF</a><a href="experlifeclef.html" class="selected" aria-current="page"><svg aria-hidden="true" class="species" style="--accent:#96b349" viewBox="0 0 80 80"><path d="M21 66C14 14 47 28 60 7C78 41 58 72 21 66ZM10 73Q38 59 54 28"/></svg>ExperLifeCLEF</a></div>
 </div></div>
 <div class="wrap reading">
-<div class="index-box" role="navigation" aria-labelledby="contents">
-<h2 id="contents">On this page</h2>
-<a href="#record">Overview</a>
-<a href="#section-2">Data Collection</a><a href="#section-3">Task overview</a><a href="#section-4">Metric</a><a href="#section-5">Results</a>
-<a href="#facts">Challenge summary</a>
-<a href="#edition-details">Additional information</a>
-<a href="#resources">Key resources</a>
-<a href="#uploads">Attachments</a>
-<a href="#papers-section">Publications</a>
-<a class="origin" href="https://www.imageclef.org/node/231">View on ImageCLEF <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<div class="index-box" role="navigation" aria-label="Page sections">
+<div class="quick-links">
+<a href="#fact-dataset">Data</a>
+<a href="#fact-results">Results</a>
+<a href="#resources">Resources</a>
+<a href="#papers-section">Papers</a></div>
+<details open class="contents-list"><summary id="contents">On this page</summary>
+<details class="section-group" open><summary>Challenge</summary><ul><li><a href="#facts">Summary</a></li><li><a href="#description">Background</a></li><li><a href="#section-3">Task overview</a></li></ul></details>
+<details class="section-group" open><summary>Data</summary><ul><li><a href="#section-2">Data collection</a></li></ul></details>
+<details class="section-group" open><summary>Evaluation &amp; results</summary><ul><li><a href="#section-4">Metric</a></li><li><a href="#section-5">Results</a></li></ul></details>
+<details class="section-group"><summary>Papers &amp; resources</summary><ul><li><a href="#edition-details">Task reports and resources</a></li><li><a href="#resources">Key resources</a></li><li><a href="#uploads">Attachments</a></li><li><a href="#papers-section">Publications</a></li></ul></details>
+<a class="origin" href="https://www.imageclef.org/node/231">View on ImageCLEF <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></details>
 </div>
 <article aria-label="ExperLifeCLEF 2018">
 <div id="record"><img class="edition-art" src="../files/b74320724d-manmachine.png" alt="ExperLifeCLEF 2018"/></div>
-<h2><span id="section-1"></span>About the challenge</h2>
 
+
+<h2 id="facts">Challenge summary</h2><dl aria-label="Challenge summary"><div id="fact-dataset"><dt>Dataset</dt><dd>Plant observations from the test set included a subset independently identified by experts. Earlier LifeCLEF collections supplied training material.</dd></div><div id="fact-evaluation"><dt>Evaluation</dt><dd>Top-1 accuracy on the full test set and on the expert subset.</dd></div><div id="fact-results"><dt>Results</dt><dd>On the shared subset, CMP Run 4 reached 84% accuracy and the highest-scoring human expert reached 96%. Four teams submitted 19 runs.</dd></div></dl>
+<h2 id="description"><span id="section-1"></span>About the challenge</h2>
 <div class="legacy">
 <p>Automated identification of plants and animals has improved considerably in the last few years. In the scope of LifeCLEF 2017 in particular, we measured impressive identification performance achieved thanks to recent deep learning models (e.g. up to 90%  classification accuracy over 10K species). This raises the question of how far automated systems are from the human expertise and of whether there is a upper bound that can not be exceeded. A picture actually contains only a partial information about the observed plant and it is often not sufficient to determine the right species with certainty. For instance, a decisive organ such as the flower or the fruit, might not be visible at the time a plant was observed. Or some of the discriminant patterns might be very hard or unlikely to be observed in a picture such as the presence of pills or latex, or the morphology of the root. As a consequence, even the best experts can be confused and/or disagree between each others when attempting to identify a plant from a set of pictures. Similar issues arise for most living organisms including fishes, birds, insects, etc. Quantifying this intrinsic data uncertainty and comparing it to the performance of the best automated systems is of high interest for both computer scientists and expert naturalists.</p>
-<h3 id="section-2">Data Collection</h3>
-<p>To conduct a valuable experts vs. machines experiment, we collected image-based identifications from the best experts in the plant domains. Therefore, we created sets of observations that were identified in the field by other experts (in order to have a near-perfect golden standard). These pictures will be immersed in a much larger test set that will have to be processed by the participating systems. As for training data, the datasets of the previous LifeCLEF campaigns will be made available to the participants and might be extended with new contents. It will contain between 1M and 2M pictures. </p>
 <h3 id="section-3">Task overview</h3>
-<p>The goal of the task will be to return the most likely species for each observation of the test set. The small fraction of the test set identified by the pool of experts will then be used to conduct the experts vs. machines evaluation. </p>
+<p>Teams predicted the most likely species for each test observation. The comparison with human experts used the subset that experts also identified. </p>
+<h3 id="section-2">Data Collection</h3>
+<p>Experts identified plants from images. A separate group of experts had identified the same plants in the field to establish a reliable reference. The organizers embedded these observations in a larger test set for the models. They planned to supply between 1M and 2M training images from previous LifeCLEF campaigns, with possible additions. </p>
 <h3 id="section-4">Metric</h3>
-<p>The main evaluation metric will be the top-1 accuracy.</p>
+<p>The primary metric was top-1 accuracy.</p>
 <h3 id="section-5">Results</h3>
-<p>A total of 4 participating groups submitted 19 runs. Thanks to all of you for your efforts!<br/>
+<p>The 4 participating groups submitted 19 runs.<br/>
 <br/><br/>
 <img alt="expertclef2018results" loading="lazy" src="../files/524f3a9ae4-expertclef2018_both_test_sets_3.png"/></p>
 <p><br/><br/>
-The following table reports the Top1 accuracy on the whole test set and the small fraction of the test set identified by the pool of experts. Last lines of the table report the results obtained by the human experts.</p>
+The table shows Top1 accuracy on the full test set and on the subset reviewed by experts. The final rows give the experts’ scores.</p>
 <div class="scroll-table" tabindex="0"><table>
 <tr>
 <th>Team run</th>
@@ -229,18 +233,17 @@ The following table reports the Top1 accuracy on the whole test set and the smal
 <td>-
 <tr>
 </tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></td></tr></table></div>
-<p>The following figure reports the comparison of the Top-1 accuracy between the "machines" and the human experts.<br/>
+<p>The figure compares model and expert top-1 accuracy.<br/>
 <br/><br/>
 <img alt="expertclef2018resultsmanvsmachine" loading="lazy" src="../files/c7eec8d324-expertclef2018_experts_vs_machines_3.png"/></p>
-<p><br/> </p></div>
-<h2>Challenge summary</h2><dl id="facts" aria-label="Challenge summary"><div><dt>Dataset</dt><dd>Plant observations from the test set included a subset independently identified by experts. Earlier LifeCLEF collections supplied training material.</dd></div><div><dt>Evaluation</dt><dd>Top-1 accuracy on the full test set and on the expert subset.</dd></div><div><dt>Results</dt><dd>On the shared subset, CMP Run 4 reached 84% accuracy and the highest-scoring human expert reached 96%. Four teams submitted 19 runs.</dd></div></dl>
-<h2 id="edition-details">Additional information</h2><div class="legacy"><div class="scroll-table" tabindex="0"><table>
+<p><br/> </p>
+<h3 id="edition-details">Task reports and resources</h3><div class="scroll-table" tabindex="0"><table>
 <tbody>
 <tr>
 <td>Data and publications</td>
 </tr>
 <tr>
-<td><em><strong>A direct link to the overview of the task</strong>:<br/>
+<td><em><strong>Task overview</strong>:<br/>
 <a href="http://ceur-ws.org/Vol-2125/invited_paper_10.pdf">Overview of ExpertLifeCLEF 2018: how far Automated Identification Systems are from the Best Experts?, Hervé Goëau, Pierre Bonnet, Alexis Joly, LifeCLEF 2018 working notes, Avignon, France</a></em></td>
 </tr>
 <tr>
@@ -250,7 +253,7 @@ The following table reports the Top1 accuracy on the whole test set and the smal
 </tr>
 <tr>
 <td><em><strong>Best performing models made available by CVUT:</strong><br/>
-In order to support research in fine-grained plant classification, CVUT share the trained Inception-v4 and Inception-ResNet-v2 CNN models from their winning submission to ExpertLifeCLEF 2018: <a href="http://ptak.felk.cvut.cz/personal/sulcmila/models/LifeCLEF2018/">Access models</a><br/>
+CVUT shared the Inception-v4 and Inception-ResNet-v2 CNN models from its winning ExpertLifeCLEF 2018 submission to support fine-grained plant classification. <a href="http://ptak.felk.cvut.cz/personal/sulcmila/models/LifeCLEF2018/">Access models</a><br/>
 </em></td>
 </tr>
 </tbody>
@@ -273,8 +276,8 @@ In order to support research in fine-grained plant classification, CVUT share th
 </article>
 </div>
 <div class="wrap adjacent" role="navigation" aria-label="Adjacent editions">
-<a href="../2017/index.html">← LifeCLEF 2017</a>
-<a href="../2019/index.html">LifeCLEF 2019 →</a>
+<a href="../../archive/2017/index.html">← LifeCLEF 2017</a>
+<a href="../../archive/2019/index.html">LifeCLEF 2019 →</a>
 </div></main>
-<footer><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/lifeclef-white.svg" width="86" height="55" alt="LifeCLEF home"></a> <a href="../../publications.html">Publications</a> <a href="https://www.imageclef.org/LifeCLEF2027">Original LifeCLEF site <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="#main">Back to top ↑</a></div></footer>
+<footer><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/lifeclef-white.svg" width="86" height="55" alt="LifeCLEF home"></a> <a href="../../publications.html">Publications</a> <a href="https://www.imageclef.org/LifeCLEF2027">Original LifeCLEF site <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="#top">Back to top ↑</a></div></footer>
 </body></html>

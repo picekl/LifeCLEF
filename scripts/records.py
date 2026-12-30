@@ -23,6 +23,8 @@ def add(file, source, year, slug, name):
     pages[key] = (doc, source, name)
 
 for edition in inventory:
+    if edition.get('lab') == 'ImageCLEF':
+        continue  # Imported separately by plant_results.py
     y = edition['year']
     add(str(y), edition['url'], y, 'index', 'LifeCLEF')
     for i, t in enumerate(edition['tasks']):

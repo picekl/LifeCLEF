@@ -26,9 +26,13 @@ Use a natural history field guide as the reference. The stacked LifeCLEF mark, D
 
 ## Editorial boundaries
 
-The [2027 overview](https://www.imageclef.org/LifeCLEF2027) supplies names, dates, organizer affiliations, partner links and registration guidance. The five research summaries adapt the corresponding [2026 challenges](https://www.imageclef.org/LifeCLEF2026). Specific species, datasets, scoring and dates need organizer confirmation. Preserve TBD until verified. Contacts currently link back to the original site through the footer.
+The [2027 overview](https://www.imageclef.org/LifeCLEF2027) supplies affiliations, contacts and the working note requirement. Use the [CLEF lab registration form](https://clef-labs-registration.dipintra.it/registrationForm.php) for task numbers and preliminary topics. The [conference calendar](https://clef2027.clef-initiative.eu/dates/) lists 7–10 September in Bucharest, while the LifeCLEF overview still lists 14–17 September. The site follows the conference calendar for conference and lab dates. Checked 30 December 2026. Challenge deadlines, datasets and scoring remain pending. Link the working note instructions only once CLEF publishes participant guidance.
 
-The [archive index](content/archive.json) maps 13 years and 52 task links to ImageCLEF. Each local record retains its original URL. See [migration notes](MIGRATION.md). For SnakeCLEF 2022 the annual menu resolves to the correct year while the old body pointed to 2021. BirdCLEF+ follows the 2026 overview despite a different title on its task page.
+Phones default to the compact list through 640px. The view selection lasts for the tab session, separately for narrow and wide layouts. Historical pages lead with research summaries and expose shortcuts on narrow screens.
+
+The historical reader applies [reviewed wording changes](content/archive-copy.json) to matching text fragments at build time. Keep the imported records intact. The build flags unused edits and changes to numeric values. Review the rendered sentences around links and emphasis, since those elements split a sentence into separate fragments.
+
+The [archive index](content/archive.json) maps 16 years and 55 task links to ImageCLEF. Each local record retains its original URL. See [migration notes](MIGRATION.md). For SnakeCLEF 2022 the annual menu resolves to the correct year while the old body pointed to 2021. BirdCLEF+ follows the 2026 overview despite a different title on its task page.
 
 See the [photography credits and crop details](review/media.md) for the seven Pexels photographs. DM Sans is bundled with its [OFL license](docs/assets/OFL.txt).
 

@@ -5,11 +5,11 @@
 <meta name="description" content="Identify every audible bird in recordings focused on a single species and in soundscapes recorded without a target species.">
 <link rel="icon" href="../../assets/mark.svg"><link rel="stylesheet" href="../../style.css">
 <script defer src="../../site.js"></script></head>
-<body class="inner">
+<body id="top" class="inner">
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/lifeclef-white.svg" width="86" height="55" alt="LifeCLEF home"></a>
 <nav id="nav" aria-label="Main"><a href="../../index.html#challenges">Challenges</a><a href="../../index.html#schedule">Schedule</a><a href="../../index.html#archive">Archive</a><a href="../../index.html#about">About</a></nav>
-<a class="conference" href="https://clef2027.clef-initiative.eu/">CLEF 2027 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<a class="conference" href="https://clef2027.clef-initiative.eu/">CLEF conference <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
 <button id="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 7h20M2 17h20"/></svg></button>
 </div></header>
 <main id="main" tabindex="-1">
@@ -19,67 +19,70 @@
 <span aria-hidden="true">/</span><a href="index.html">LifeCLEF 2016</a>
 </div>
 <h1><svg aria-hidden="true" class="species" style="--accent:#d9bf44" viewBox="0 0 80 80"><path d="M6 73Q22 45 62 19M13 64Q20 40 27 35L29 41V31C41 19 64 4 72 13Q79 19 58 35Q20 71 13 64Z"/></svg>BirdCLEF <span>2016</span></h1>
-<div class="mobile-art"><img class="edition-art" src="../files/571000db68-BirdBrazilMini.jpg" alt="BirdCLEF 2016"/></div>
 <p>Identify every audible bird in recordings focused on a single species and in soundscapes recorded without a target species.</p>
-<div class="siblings" role="navigation" aria-label="LifeCLEF 2016 challenges"><a href="index.html"  >Overview</a><a href="plantclef.html"  ><svg aria-hidden="true" class="species" style="--accent:#96b349" viewBox="0 0 80 80"><path d="M21 66C14 14 47 28 60 7C78 41 58 72 21 66ZM10 73Q38 59 54 28"/></svg>PlantCLEF</a><a href="birdclef.html" class="selected" aria-current="page"><svg aria-hidden="true" class="species" style="--accent:#d9bf44" viewBox="0 0 80 80"><path d="M6 73Q22 45 62 19M13 64Q20 40 27 35L29 41V31C41 19 64 4 72 13Q79 19 58 35Q20 71 13 64Z"/></svg>BirdCLEF</a><a href="seaclef.html"  ><svg aria-hidden="true" class="species" style="--accent:#768ee6" viewBox="0 0 80 80"><path d="M40 9L28 15L35 17Q28 28 32 38H48Q52 28 45 17L52 15ZM32 38Q37 50 21 53Q6 56 6 69Q10 57 29 58Q22 62 23 70Q25 62 40 59Q55 62 57 70Q58 62 51 58Q70 57 74 69Q74 56 59 53Q43 50 48 38M36 43h.2M44 43h.2"/></svg>SeaCLEF</a></div>
+<div class="mobile-art"><img class="edition-art" src="../files/571000db68-BirdBrazilMini.jpg" alt="BirdCLEF 2016"/></div>
+<div class="siblings" role="navigation" aria-label="LifeCLEF 2016 challenges"><a href="index.html"  >2016 overview</a><a href="plantclef.html"  ><svg aria-hidden="true" class="species" style="--accent:#96b349" viewBox="0 0 80 80"><path d="M21 66C14 14 47 28 60 7C78 41 58 72 21 66ZM10 73Q38 59 54 28"/></svg>PlantCLEF</a><a href="birdclef.html" class="selected" aria-current="page"><svg aria-hidden="true" class="species" style="--accent:#d9bf44" viewBox="0 0 80 80"><path d="M6 73Q22 45 62 19M13 64Q20 40 27 35L29 41V31C41 19 64 4 72 13Q79 19 58 35Q20 71 13 64Z"/></svg>BirdCLEF</a><a href="seaclef.html"  ><svg aria-hidden="true" class="species" style="--accent:#768ee6" viewBox="0 0 80 80"><path d="M40 9L28 15L35 17Q28 28 32 38H48Q52 28 45 17L52 15ZM32 38Q37 50 21 53Q6 56 6 69Q10 57 29 58Q22 62 23 70Q25 62 40 59Q55 62 57 70Q58 62 51 58Q70 57 74 69Q74 56 59 53Q43 50 48 38M36 43h.2M44 43h.2"/></svg>SeaCLEF</a></div>
 </div></div>
 <div class="wrap reading">
-<div class="index-box" role="navigation" aria-labelledby="contents">
-<h2 id="contents">On this page</h2>
-<a href="#record">Overview</a>
-<a href="#section-2">Data Collection</a><a href="#section-3">Task overview</a><a href="#section-4">Metric</a><a href="#section-5">Results</a>
-<a href="#facts">Challenge summary</a>
-<a href="#edition-details">Additional information</a>
-<a href="#resources">Key resources</a>
-<a href="#uploads">Attachments</a>
-<a href="#papers-section">Publications</a>
-<a class="origin" href="https://www.imageclef.org/lifeclef/2016/bird">View on ImageCLEF <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<div class="index-box" role="navigation" aria-label="Page sections">
+<div class="quick-links">
+<a href="#fact-dataset">Data</a>
+<a href="#fact-results">Results</a>
+<a href="#resources">Resources</a>
+<a href="#papers-section">Papers</a></div>
+<details open class="contents-list"><summary id="contents">On this page</summary>
+<details class="section-group" open><summary>Challenge</summary><ul><li><a href="#facts">Summary</a></li><li><a href="#description">Background</a></li><li><a href="#section-3">Task overview</a></li></ul></details>
+<details class="section-group" open><summary>Data</summary><ul><li><a href="#section-2">Data collection</a></li></ul></details>
+<details class="section-group" open><summary>Evaluation &amp; results</summary><ul><li><a href="#section-4">Metric</a></li><li><a href="#section-5">Results</a></li></ul></details>
+<details class="section-group"><summary>Papers &amp; resources</summary><ul><li><a href="#edition-details">Task reports and resources</a></li><li><a href="#resources">Key resources</a></li><li><a href="#uploads">Attachments</a></li><li><a href="#papers-section">Publications</a></li></ul></details>
+<a class="origin" href="https://www.imageclef.org/lifeclef/2016/bird">View on ImageCLEF <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></details>
 </div>
 <article aria-label="BirdCLEF 2016">
 <div id="record"><img class="edition-art" src="../files/571000db68-BirdBrazilMini.jpg" alt="BirdCLEF 2016"/></div>
-<h2><span id="section-1"></span>About the challenge</h2>
 
+
+<h2 id="facts">Challenge summary</h2><dl aria-label="Challenge summary"><div id="fact-dataset"><dt>Dataset</dt><dd>Xeno-canto supplied 24,607 training recordings of 999 species. New soundscapes supplemented 8,596 test recordings from 2015.</dd></div><div id="fact-evaluation"><dt>Evaluation</dt><dd>Mean average precision across recordings, including species in the background.</dd></div><div id="fact-results"><dt>Results</dt><dd>Cube Run 4 led with 0.555 mAP overall. It scored 0.072 on the new soundscapes.</dd></div></dl>
+<h2 id="description"><span id="section-1"></span>About the challenge</h2>
 <div class="legacy">
-<p>The 2016 bird identification task will share similar objectives and scenarios with the previous editions: audio-based bird species identification. The general public as well as professionals like park rangers, ecology consultants and of course ornithologists might be users of an automated bird identifying system, in the context of wider initiatives related to ecological surveillance, biodiversity conservation or taxonomy. Using audio records rather than pictures is justifiable since bird calls and songs have proven to be easier to collect and to discriminate better between species. </p>
-<p>The main novelty of the task with respect to the two previous years is the inclusion of soundscape recordings in addition to the usual recordings that focus on a single foreground species. This new kind of query fits better to the (possibly crowdsourced) passive acoustic monitoring scenarios that could scale the amount of collected biodiversity records by several orders of magnitude. The organization of this task is supported by the  <a href="http://www.xeno-canto.org/">Xeno-Canto </a> foundation for nature sounds as well as the French projects <a href="https://plantnet.org/en/">Floris'Tic</a>(INRIA, CIRAD, Tela Botanica) and <a href="https://web.archive.org/web/20170601132738/http://sabiod.univ-tln.fr/">SABIOD Mastodons</a>.</p>
-<p><a href="http://www.xeno-canto.org/"> <img alt="Chorus" loading="lazy" src="../files/863856d9a9-LogoXenoCanto.png"/> </a>     <a href="https://web.archive.org/web/20170522120011/http://floristic.org/"> Floris'tic</a>     <a href="https://web.archive.org/web/20170601132738/http://sabiod.univ-tln.fr/"> <img alt="SABIOD Mastodons" loading="lazy" src="../files/f89fd0b101-sabiod_logo_vf.png"/></a></p>
-<h3 id="section-2">Data Collection</h3>
-<p>As in the previous 2 years of the BirdCLEF challenge, the collection shared with the participants is built from the outstanding Xeno-canto collaborative database (<a href="http://www.xeno-canto.org/">http://www.xeno-canto.org/</a>) that involves more than 2600 birders attempting to cover all of the acoustic diverity of the world's bird fauna (currently more than 275k audio records covering 9450 bird species recorded all around the world). The subset used for LifeCLEF 2016 is an extension of the one used in 2015. The training set will remain exactly the same, i.e. <strong>24,607 audio recordings</strong> belonging to the <strong>999 bird species</strong> most numerously represented in Xeno-canto in the union of Brazil, Colombia, Venezuela, Guyana, Suriname and French Guiana. The test set will be enriched compared to 2015. It will still contain the <strong>8,596 recordings</strong> of the 2015 test set, but it will be enriched by a new set of <b>soundscape recordings</b>, i.e. recordings for which the recorder was not targeting a specific species and that might contain an arbitrary number of singing birds (contrary to the recordings in the 2015 set that all contain a dominant/foreground singing bird and some other ones in the background).</p>
-<p>Audio records are associated to various metadata such as the type of sound (call, song, alarm, flight, etc.), the date and locality of the observations (from which rich statistics on species distribution can be derived), some textual comments of the authors, multilingual common names and collaborative quality ratings.</p>
+<p>BirdCLEF 2016 continued to test bird identification from sound. Calls and songs can be easier to record than photographs are to take, and they often distinguish species more clearly. Automated tools can support conservation, ecological monitoring and taxonomy for volunteers, rangers, consultants and ornithologists. </p>
+<p>This edition added soundscapes to recordings of a single foreground species. Soundscapes better reflect passive acoustic monitoring, where volunteers and unattended recorders could expand data collection by several orders of magnitude. The task received support from the  <a href="http://www.xeno-canto.org/">Xeno-Canto </a> foundation for nature sounds as well as the French projects <a href="https://plantnet.org/en/">Floris'Tic</a>(INRIA, CIRAD, Tela Botanica) and <a href="https://web.archive.org/web/20170601132738/http://sabiod.univ-tln.fr/">SABIOD Mastodons</a>.</p>
+<p><span class="partner-row"><a href="http://www.xeno-canto.org/"> <img class="partner-logo" alt="Chorus" loading="lazy" src="../files/863856d9a9-LogoXenoCanto.png"/> </a>     <a href="https://web.archive.org/web/20170522120011/http://floristic.org/"> Floris'tic</a>     <a href="https://web.archive.org/web/20170601132738/http://sabiod.univ-tln.fr/"> <img class="partner-logo" alt="SABIOD Mastodons" loading="lazy" src="../files/f89fd0b101-sabiod_logo_vf.png"/></a></span></p>
 <h3 id="section-3">Task overview</h3>
-<p>The goal of the task is to identify all audible birds within the test recordings. The run file has to contain as much lines as the total number of predictions, with at least one prediction and a maximum of 999 predictions per test audio record (999 being the total number of species). Each prediction item (i.e. each line of the file) has to respect the following format:<br/>
+<p>Teams identified every audible bird species in each recording. Each run required one line per prediction and between one and 999 predictions per recording, covering up to all 999 species. Each line followed this format.<br/>
 &lt; MediaId;ClassId;probability&gt;<br/>
 where probability is a real value in [0;1] decreasing with the confidence in the prediction.</p>
-<p> Semi-supervised, interactive or crowdsourced approaches are allowed but will be compared independently from fully automatic methods. Any human assistance in the processing of the test queries has therefore to be signaled in the submitted runs.</p>
-<p>As a novelty this year, participants are allowed to use external training data but at the condition that (i) the experiment is entirely re-produceable, i.e. that the used external resource is clearly referenced and accessible to any other research group in the world, (ii) participants submit at least one run without external training data so that we can study the contribution of such resources, (iii) the additional ressource does not contain any of the test observations. It is in particular strictly forbidden to crawl training data from:<br/>
+<p> The organizers evaluated semi-supervised, interactive and crowdsourced methods separately from fully automatic methods. Teams had to disclose any human assistance with test queries.</p>
+<p>Teams could use external training data if they cited sources accessible to all researchers, submitted at least one baseline run without those data and excluded all test observations. To ensure reproducibility, the organizers prohibited crawling training data from the following sources.<br/>
 <a href="http://www.xeno-canto.org">www.xeno-canto.org</a></p>
 
+<h3 id="section-2">Data Collection</h3>
+<p>As in the previous 2 years, recordings came from Xeno-canto (<a href="http://www.xeno-canto.org/">http://www.xeno-canto.org/</a>). More than 2600 birders had contributed over 275k recordings of 9450 species worldwide. LifeCLEF 2016 expanded the 2015 collection while retaining the same training set of <strong>24,607 audio recordings</strong> belonging to the <strong>999 bird species</strong> most numerously represented in Xeno-canto in the union of Brazil, Colombia, Venezuela, Guyana, Suriname and French Guiana. The test set will be enriched compared to 2015. It will still contain the <strong>8,596 recordings</strong> of the 2015 test set, but it will be enriched by a new set of <b>soundscape recordings</b>, i.e. recordings for which the recorder was not targeting a specific species and that might contain an arbitrary number of singing birds (contrary to the recordings in the 2015 set that all contain a dominant/foreground singing bird and some other ones in the background).</p>
+<p>Audio records are associated to various metadata such as the type of sound (call, song, alarm, flight, etc.), the date and locality of the observations (from which rich statistics on species distribution can be derived), some textual comments of the authors, multilingual common names and collaborative quality ratings.</p>
 <h3 id="section-4">Metric</h3>
-<p>The used metric will be the mean Average Precision (mAP), considering each audio file of the test set as a query and computed as:<br/>
+<p>Each test recording served as a query. The metric was mean average precision (mAP).<br/>
 <img alt="equation1" loading="lazy" src="../files/929a51ddec-Capture-d-e-cran-2016-04-19-a-10.19.25.png"/><br/>
 where Q is the number of test audio files and AveP(q) for a given test file q is computed as:<br/>
 <img alt="equation1" loading="lazy" src="../files/2527660c67-Capture-d-e-cran-2016-04-19-a-10.19.35.png"/><br/>
 where k is the rank in the sequence of returned species, n is the total number of returned species, P(k) is the precision at cut-off k in the list and rel(k) is an indicator function equaling 1 if the item at rank k is a relevant species (i.e. one of the species in the ground truth). </p>
 
 <h3 id="section-5">Results</h3>
-<p>A direct link to the best performing system (reference missing in the overview of the task):<br/>
+<p>Best-performing system (omitted from the task overview)<br/>
 <a href="http://ceur-ws.org/Vol-1609/16090547.pdf">Audio Based Bird Species Identification using Deep Learning Techniques, CLEF 2016 working notes, Elias Sprengel, Martin Jaggi, Yannic Kilcher, Thomas Hofmann, LifeCLEF 2016 working notes, Evora, Portugal</a></p>
 <p>A direct link to the overview of the task:<br/>
 <a href="http://ceur-ws.org/Vol-1609/16090440.pdf">LifeCLEF Bird Identification Task 2016: The arrival of Deep learning, CLEF 2016 working notes, Hervé Goëau, Hervé Glotin, Willem-Pier Vellinga, Robert Planqué, Alexis Joly, LifeCLEF 2016 working notes, Evora, Portugal</a></p>
-<p>A total of 6 participating groups submitted 18 runs. Thanks to all of you for your efforts and your constructive feedbacks regarding the organization. </p>
+<p>The 6 participating groups submitted 18 runs. </p>
 <p><a href="../files/e769ab5e91-OfficialMAPBackgroundSpecies.png"> <img alt="BirdMAPOfficial" loading="lazy" src="../files/e769ab5e91-OfficialMAPBackgroundSpecies.png"/> </a></p>
 <p><a href="../files/0f6c8f8573-BirdCLEF2016ResultsTab.png"> <img alt="BirdMAPOfficialTab" loading="lazy" src="../files/0f6c8f8573-BirdCLEF2016ResultsTab.png"/> </a></p>
 <p><a href="../files/06c3a354b1-MAPMainSpeciesQueries2015.png"> <img alt="BirdMAPMainSpecies2015" loading="lazy" src="../files/06c3a354b1-MAPMainSpeciesQueries2015.png"/> </a></p>
 <p><a href="../files/8f2fd02b09-MAPSoundscape.png"> <img alt="BirdMAPSoundscape2016" loading="lazy" src="../files/8f2fd02b09-MAPSoundscape.png"/> </a></p>
-<p><a href="../files/b97cf00026-BirdCLEF2016AllInOne.png"> <img alt="BirdCLEF2016AllInOne" loading="lazy" src="../files/b97cf00026-BirdCLEF2016AllInOne.png"/> </a></p></div>
-<h2>Challenge summary</h2><dl id="facts" aria-label="Challenge summary"><div><dt>Dataset</dt><dd>Xeno-canto supplied 24,607 training recordings of 999 species. New soundscapes supplemented 8,596 test recordings from 2015.</dd></div><div><dt>Evaluation</dt><dd>Mean average precision across recordings, including species in the background.</dd></div><div><dt>Results</dt><dd>Cube Run 4 led with 0.555 mAP overall. It scored 0.072 on the new soundscapes.</dd></div></dl>
-<h2 id="edition-details">Additional information</h2><div class="legacy"><div class="scroll-table" tabindex="0"><table>
+<p><a href="../files/b97cf00026-BirdCLEF2016AllInOne.png"> <img alt="BirdCLEF2016AllInOne" loading="lazy" src="../files/b97cf00026-BirdCLEF2016AllInOne.png"/> </a></p>
+<h3 id="edition-details">Task reports and resources</h3><div class="scroll-table" tabindex="0"><table>
 <tbody>
 <tr>
 <td> In a nutshell </td>
 </tr>
 <tr>
-<td><em>A direct link to the best performing system (reference missing in the overview of the task):<br/>
+<td><em>Best-performing system (omitted from the task overview)<br/>
 <a href="http://ceur-ws.org/Vol-1609/16090547.pdf">Audio Based Bird Species Identification using Deep Learning Techniques, CLEF 2016 working notes, Elias Sprengel, Martin Jaggi, Yannic Kilcher, Thomas Hofmann, LifeCLEF 2016 working notes, Evora, Portugal</a><br/>
 </em></td>
 </tr>
@@ -110,8 +113,8 @@ where k is the rank in the sequence of returned species, n is the total number o
 </article>
 </div>
 <div class="wrap adjacent" role="navigation" aria-label="Adjacent editions">
-<a href="../2015/index.html">← LifeCLEF 2015</a>
-<a href="../2017/index.html">LifeCLEF 2017 →</a>
+<a href="../../archive/2015/index.html">← LifeCLEF 2015</a>
+<a href="../../archive/2017/index.html">LifeCLEF 2017 →</a>
 </div></main>
-<footer><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/lifeclef-white.svg" width="86" height="55" alt="LifeCLEF home"></a> <a href="../../publications.html">Publications</a> <a href="https://www.imageclef.org/LifeCLEF2027">Original LifeCLEF site <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="#main">Back to top ↑</a></div></footer>
+<footer><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../assets/lifeclef-white.svg" width="86" height="55" alt="LifeCLEF home"></a> <a href="../../publications.html">Publications</a> <a href="https://www.imageclef.org/LifeCLEF2027">Original LifeCLEF site <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a> <a href="#top">Back to top ↑</a></div></footer>
 </body></html>

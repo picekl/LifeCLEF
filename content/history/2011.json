@@ -1,0 +1,21 @@
+{
+  "year": 2011,
+  "source": "https://www.imageclef.org/2011/plants",
+  "summary": "The first ImageCLEF plant task asked teams to identify 71 tree species from their leaves.",
+  "tasks": [
+    {
+      "name": "PlantCLEF",
+      "source": "https://www.imageclef.org/2011/plants",
+      "summary": "Identify the tree species from a leaf scan, a photograph against a plain background or a photograph taken in the field.",
+      "dataset": "Pl@ntLeaves contained 5,436 images from Mediterranean France. Organizers split the data by individual tree into 4,004 training images and 1,432 test images.",
+      "metric": "Score each first choice as correct or incorrect. Average first by plant, then by contributor, giving each contributor equal weight.",
+      "results": "Eight groups submitted 21 runs. IFSC USP_run2 achieved the highest mean across the three image types (0.496).",
+      "resources": [
+        {
+          "label": "Final dataset, ground truth and scoring tool (ZIP)",
+          "url": "https://lab.plantnet.org/LifeCLEF/PlantCLEF2011/ImageCLEF2011FinalPackage.zip"
+        }
+      ]
+    }
+  ]
+}
